@@ -1,0 +1,90 @@
+[
+ {
+  "section": "threat",
+  "title": "College Board and RuneScape report data breaches affecting user accounts",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "OpenAI Files Countersuit Claiming Apple Misappropriated Trade Secrets and Pressured Suppliers",
+  "verdict": "PUBLISH",
+  "truth": 67,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Streaming services roll out Black Friday and Cyber Monday discounts",
+  "verdict": "PUBLISH",
+  "truth": 55,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "World Liberty Financial's WLFI token falls 50% as Binance closes futures positions",
+  "verdict": "PUBLISH",
+  "truth": 47,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Draft states World Liberty Financial sold Ethereum to meet obligations as fact, but source 1 attributes this to the newsletter Citation Needed (reported)."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA launches Northrop Grumman CRS-25 resupply mission to the ISS",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor: Date 'Nov. 29, 2026' is not supported by sources; source states launch was 'Sunday' and lists arrival as 'Tuesday, Dec. 1' without specifying the year."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Barnard 68 Dark Cloud Measured at 500 Light-Years, May Birth New Stars",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Jersey police report over £5.7 million lost to fraud in 2026",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Draft mentions a 'new police-impersonation scheme' which is not supported by the sources.",
+   "editor: What_to_do section includes specific action advice about forwarding emails to police that is not explicitly stated in the sources."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Video of alleged human carcasses on spit identified as AI-generated",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

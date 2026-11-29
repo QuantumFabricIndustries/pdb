@@ -1,0 +1,734 @@
+{
+ "date": "2026-11-29",
+ "built_at": "2026-11-29T21:21:22.994637+00:00",
+ "stories": [
+  {
+   "id": "2026-11-29-college-board-and-runescape-report-data-breaches-affecting-u-11447",
+   "date": "2026-11-29",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "College Board and RuneScape report data breaches affecting user accounts",
+   "in_brief": "College Board confirmed a breach after unauthorized password changes, and Jagex disclosed a breach that exposed millions of RuneScape player emails and credential data. Both incidents highlight the need for immediate password changes and stronger account security.",
+   "so_what": "The College Board breach involved threat actors exploiting a vulnerability in the professional‑account signup page, allowing them to reset passwords and view basic registration data. While the organization says only a small portion of users were affected and test scores remain secure, the incident underscores the risk of AI‑driven attacks on educational platforms that store sensitive personal and financial information. Separately, Jagex’s breach of RuneScape and Old School RuneScape compromised email addresses, hashed passwords and authenticator tokens for millions of players, prompting the company to disable two‑factor authentication temporarily and advise users to reset passwords. These events illustrate how attackers target both academic and gaming services, leveraging credential‑related weaknesses to gain access. Organizations should audit account‑creation flows, apply security patches promptly, and ensure multi‑factor authentication is robust. Users should treat any unexpected login prompts as potential phishing and monitor accounts for suspicious activity.",
+   "what_to_do": "- Change passwords for affected services immediately.\n- Enable or re‑enable two‑factor authentication where available.\n- IT admins should review and patch signup page vulnerabilities and monitor for unauthorized password reset activity.",
+   "hype_flag": "low",
+   "hype_reason": "straightforward reporting of confirmed breaches",
+   "claims": [
+    {
+     "claim": "College Board confirmed it suffered a data breach after students reported unexpected password changes",
+     "source": 1,
+     "quote": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Threat actors used AI‑powered tools to discover a vulnerability in the signup page for professional accounts",
+     "source": 1,
+     "quote": "College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts, which they exploited to gain access to its systems",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Jagex confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information",
+     "source": 2,
+     "quote": "It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "published": "Sat, 28 Nov 2026 12:45:59 -0500",
+     "published_iso": "2026-11-28T17:45:59+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+     "published": "2026-11-29T15:02:26-05:00",
+     "published_iso": "2026-11-29T20:02:26+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://www.theverge.com/tech/1045947/runescape-breach"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Vox Media, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-11-29-openai-files-countersuit-claiming-apple-misappropriated-trad-14ff0",
+   "date": "2026-11-29",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI Files Countersuit Claiming Apple Misappropriated Trade Secrets and Pressured Suppliers",
+   "in_brief": "OpenAI filed a countersuit in California federal court alleging Apple stole its trade secrets and coerced hardware vendors. The filing follows Apple’s July lawsuit accusing former Apple staff of taking confidential information to OpenAI.",
+   "so_what": "The legal clash highlights the intensifying competition between leading AI developers and smartphone makers to control emerging AI hardware. OpenAI’s claim that Apple not only accessed its confidential plans but also pressured shared suppliers to block OpenAI’s projects underscores the high stakes of securing supply‑chain partnerships in the AI era. Apple’s earlier suit, which alleges that former Apple engineers transferred proprietary hardware data to OpenAI, sets the stage for a broader dispute over trade‑secret protection and contract interference. The outcome could shape how tech firms manage talent mobility, enforce non‑compete clauses, and collaborate with common manufacturers, potentially influencing future product roadmaps and market dynamics. Observers will watch court filings and any interim rulings that may affect both companies’ hardware strategies.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "OpenAI filed a countersuit in California on Friday alleging Apple stole its trade secrets and coerced hardware suppliers",
+     "source": 3,
+     "quote": "OpenAI countersued Apple on Friday in California federal court, accusing the iPhone maker of stealing its trade secrets and “coercing and threatening” hardware suppliers that work with both companies.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The countersuit alleges Apple pressured vendors not to work with OpenAI",
+     "source": 2,
+     "quote": "the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI’s access to talented engineers.”",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Apple sued OpenAI in July, alleging former Apple employees transferred confidential hardware information to OpenAI",
+     "source": 1,
+     "quote": "In a federal lawsuit filed in July, Apple sued the artificial intelligence (AI) company and two of its employees who previously worked for Apple, claiming it had engaged in a \"pattern of theft\" of proprietary information.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "decrypt.co"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 28 Nov 2026 11:35:34 GMT",
+     "published_iso": "2026-11-28T11:35:34+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+     "published_iso": "2026-11-28T17:46:47+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
+     "published": "Fri, 27 Nov 2026 21:46:03 +0000",
+     "published_iso": "2026-11-27T21:46:03+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 67,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Yahoo, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-11-28-openai-files-countersuit-accusing-apple-of-trade-secret-thef-8a3d4",
+    "date": "2026-11-28",
+    "label": "Well-sourced",
+    "score": 67
+   }
+  },
+  {
+   "id": "2026-11-29-streaming-services-roll-out-black-friday-and-cyber-monday-di-d0004",
+   "date": "2026-11-29",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Streaming services roll out Black Friday and Cyber Monday discounts",
+   "in_brief": "Major platforms such as Apple TV, Disney+, Hulu, HBO Max and Peacock announced reduced subscription rates for the holiday shopping period. The offers target new or returning customers and vary from a few months to a full year of service at lower prices.",
+   "so_what": "The discounts give consumers a chance to lower entertainment costs during the traditionally high‑spending holiday season, while providers aim to attract or reacquire subscribers amid intense competition. Deals like Peacock’s $6‑per‑month six‑month plan and Disney+/Hulu’s $4.99‑per‑month year‑long bundle can make premium content more accessible, potentially boosting subscriber numbers and retention rates. Watch for how long each promotion remains active—many expire at the end of Cyber Monday on November 30—and whether providers extend or adjust pricing after the holiday window.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Most of the biggest streaming services are offering Black Friday deals this year, as they do every year.",
+     "source": 1,
+     "quote": "Most of the biggest streaming services are offering Black Friday deals this year, as they do every year.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Peacock’s Black Friday offer is $6 per month for six months, billed monthly.",
+     "source": 1,
+     "quote": "Current offer: $6/month for six months, billed monthly",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The ad‑supported Disney Plus and Hulu bundle is $4.99 per month for a year, saving $96.",
+     "source": 2,
+     "quote": "you can get a year of the ad-supported Disney Plus and Hulu bundle for $4.99 a month, saving you $96",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/",
+     "published": "Sun, 29 Nov 2026 14:47:40 +0000",
+     "published_iso": "2026-11-29T14:47:40+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+     "published": "2026-11-29T12:12:12-05:00",
+     "published_iso": "2026-11-29T17:12:12+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/",
+    "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, Vox Media"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-11-29-world-liberty-financial-s-wlfi-token-falls-50-as-binance-clo-da3b9",
+   "date": "2026-11-29",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "World Liberty Financial's WLFI token falls 50% as Binance closes futures positions",
+   "in_brief": "The WLFI cryptocurrency, linked to World Liberty Financial, dropped about half its value in one night and hit record lows. Binance said it automatically closed the token’s perpetual futures positions amid extreme volatility.",
+   "so_what": "The sharp decline of WLFI highlights the volatility inherent in newer, politically linked crypto projects and the risks they pose to investors and lenders. World Liberty Financial has reportedly attempted to secure a loan backed by WLFI, with the token suffering a loss of more than 95% from its peak. Binance’s automatic closure of both long and short futures positions underscores how exchanges may intervene during extreme market swings. Stakeholders should monitor WLFI’s price stability, the status of the loan, and any further actions by Binance.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The WLFI token lost about 50% of its value overnight.",
+     "source": 1,
+     "quote": "The cryptocurrency token of World Liberty Financial... took a sharp drop late Friday, losing about 50% of its value overnight.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The token has lost more than 95% of its value from its all‑time high.",
+     "source": 1,
+     "quote": "the WLFI token, which has lost more than 95% of the value from its all-time high.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Binance automatically closed WLFI perpetual futures positions on both the long and short sides.",
+     "source": 1,
+     "quote": "World Liberty Financial said that cryptoexchange Binance “automatically closed WLFI perpetual futures positions on both the long and short sides.”",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+     "published": "Sun, 29 Nov 2026 18:38:49 +0000",
+     "published_iso": "2026-11-29T18:38:49+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+     "published": "Sat, 28 Nov 2026 09:32:51 +0000",
+     "published_iso": "2026-11-28T09:32:51+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+    "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, coindesk.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Draft states World Liberty Financial sold Ethereum to meet obligations as fact, but source 1 attributes this to the newsletter Citation Needed (reported)."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-11-29-nasa-launches-northrop-grumman-crs-25-resupply-mission-to-th-65d59",
+   "date": "2026-11-29",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA launches Northrop Grumman CRS-25 resupply mission to the ISS",
+   "in_brief": "NASA launched the Northrop Grumman CRS-25 resupply mission to the International Space Station on Sunday. The Cygnus XL cargo vehicle, named S.S. James “Jim” A. Lovell, will stay on the station until May 2027 before deorbiting.",
+   "so_what": "The launch adds roughly 11,000 pounds of scientific investigations, technology demonstrations and crew supplies to the orbiting laboratory, supporting ongoing research into drug delivery, cancer spread, muscle loss, radiation sensing and food production for long‑duration missions. By delivering these experiments, the mission helps advance knowledge that could improve health outcomes on Earth and enable sustainable human presence on the Moon and Mars. The spacecraft’s capture by the station’s Canadarm2 and its planned stay until May 2027 illustrate the continued reliance on commercial partners for routine logistics, freeing NASA resources for deeper exploration. After its stay, the vehicle will depart with disposal items and burn up in the atmosphere, safely removing waste from the station. Future resupply flights will build on this schedule, maintaining the ISS as a critical platform for science and technology development.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straight factual report",
+   "claims": [
+    {
+     "claim": "The Cygnus XL spacecraft launched at 10:47 a.m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral.",
+     "source": 1,
+     "quote": "The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Northrop Grumman named the spacecraft the S.S. James “Jim” A. Lovell in honor of the late NASA astronaut.",
+     "source": 1,
+     "quote": "Northrop Grumman named the spacecraft the S.S. James “Jim” A. Lovell in honor of the late NASA astronaut.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Cygnus XL is scheduled to remain at the orbital outpost until May 2027, then depart and burn up during re‑entry.",
+     "source": 1,
+     "quote": "Cygnus XL is scheduled to remain at the orbital outpost until May 2027, then depart with several thousand pounds of disposal items and other unneeded cargo, harmlessly burning up during re-entry.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+     "published": "Sun, 29 Nov 2026 20:17:39 +0000",
+     "published_iso": "2026-11-29T20:17:39+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor: Date 'Nov. 29, 2026' is not supported by sources; source states launch was 'Sunday' and lists arrival as 'Tuesday, Dec. 1' without specifying the year."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-11-29-barnard-68-dark-cloud-measured-at-500-light-years-may-birth-47f8f",
+   "date": "2026-11-29",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Barnard 68 Dark Cloud Measured at 500 Light-Years, May Birth New Stars",
+   "in_brief": "Astronomers report that the dark molecular cloud Barnard 68 lies about 500 light‑years from Earth and spans roughly half a light‑year. The cloud’s dense dust and gas are expected to collapse, potentially forming a new star system.",
+   "so_what": "Barnard 68, a well‑known dark absorption nebula in Ophiuchus, provides a rare laboratory for studying the earliest stages of star formation. Its proximity—about 500 light‑years away—allows detailed observation of the cold, dense material that blocks visible light from background stars. Understanding how such clouds collapse informs models of how stars and planetary systems originate throughout the galaxy. As the cloud is predicted to begin collapsing, future infrared observations could capture the birth of a new stellar system, offering insights into the timeline and conditions of star birth. Researchers will monitor Barnard 68 for signs of contraction and emerging protostars, which could refine theories of molecular cloud evolution.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure scientific observation",
+   "claims": [
+    {
+     "claim": "Barnard 68 is about 500 light‑years away and half a light‑year across.",
+     "source": 1,
+     "quote": "measurements placing it about 500 light-years away and half a light-year across.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The cloud contains a high concentration of dust and molecular gas that absorbs nearly all visible light from background stars.",
+     "source": 1,
+     "quote": "a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Barnard 68 is likely to collapse and form a new star system.",
+     "source": 1,
+     "quote": "Barnard 68 itself has been found likely to collapse and form a new star system.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+     "published": "Sun, 29 Nov 2026 05:05:00 +0000",
+     "published_iso": "2026-11-29T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+    "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.mtu.edu/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.mtu.edu/"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-11-28-nasa-releases-apollo-17-vip-site-anaglyph-on-apod-f80df",
+    "date": "2026-11-28",
+    "label": "Developing",
+    "score": 48
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 242,
+  "stories_considered": 8,
+  "published": 6,
+  "outlets": 26
+ }
+}
