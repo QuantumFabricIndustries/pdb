@@ -1,0 +1,1283 @@
+{
+ "date": "2026-12-01",
+ "built_at": "2026-12-01T03:58:42.860408+00:00",
+ "stories": [
+  {
+   "id": "2026-12-01-college-board-suspends-new-account-creation-after-ai-assiste-95b2f",
+   "date": "2026-12-01",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "College Board suspends new account creation after AI‑assisted breach",
+   "in_brief": "The nonprofit behind the SAT and AP exams confirmed that hackers used sophisticated AI tools to access user accounts and trigger password resets. The breach led to the suspension of new account creation and temporary shutdown of the CSS Profile service.",
+   "so_what": "The incident highlights the growing risk of AI‑driven cyberattacks targeting large educational organizations that store personal data for millions of students. While the College Board says there is no evidence that test scores or exam content were accessed, attackers obtained basic account information such as names and email addresses and were able to initiate password resets, potentially exposing users to phishing scams. The organization has responded by disabling compromised accounts, adding two‑factor authentication, and notifying law enforcement and affected institutions. Stakeholders should monitor further updates for any indication of deeper data exposure, especially financial‑aid details, and watch for guidance on additional security measures. The breach also underscores the need for broader industry vigilance as AI tools become more prevalent in cyber‑intrusion tactics.",
+   "what_to_do": "1. Verify any College Board communications by visiting CollegeBoard.org directly; do not click links in unsolicited emails.\n2. Enable two‑factor authentication on your College Board account.\n3. Monitor your email for unexpected password reset notices and report suspicious activity to College Board support.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Hackers used sophisticated AI tools to gain access to College Board systems",
+     "source": 1,
+     "quote": "Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The breach exposed basic account information such as names and email addresses",
+     "source": 3,
+     "quote": "Confirmed exposed: Basic account information from registration, including names and email addresses",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "College Board suspended creation of new accounts and disabled the CSS Profile service",
+     "source": 2,
+     "quote": "The non-profit announced that hackers had accessed certain College Board products and user accounts, such as the systems used for account creation and financial aid application submissions",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/cyberattack-college-board-ai",
+     "published": "Mon, 30 Nov 2026 16:45:00 GMT",
+     "published_iso": "2026-11-30T16:45:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+     "published": "Mon, 30 Nov 2026 18:27:07 +0000",
+     "published_iso": "2026-11-30T18:27:07+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
+     "published": "Mon, 30 Nov 2026 12:16:32 GMT",
+     "published_iso": "2026-11-30T12:16:32+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/cyberattack-college-board-ai",
+    "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Recorded Future, malwarebytes.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-01-jagex-confirms-data-breach-affecting-runescape-accounts-2b993",
+   "date": "2026-12-01",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Jagex confirms data breach affecting RuneScape accounts",
+   "in_brief": "Jagex detected unauthorized access to some of its systems on Nov. 28 and temporarily took login servers offline. The company reset authentication tokens and urges players to change passwords and re‑enable MFA.",
+   "so_what": "The breach exposed email addresses, hashed passwords and authenticator token data for players of RuneScape and Old School RuneScape, two of the longest‑running MMORPGs with hundreds of millions of accounts. While Jagex says no payment or game‑specific data were compromised, the exposure of login credentials creates a risk of credential‑stuffing attacks and phishing campaigns targeting the disclosed email addresses. Users should treat any unexpected communications with caution and verify requests through the official Jagex website. The incident highlights the importance of multi‑factor authentication and unique passwords for gaming accounts, especially when hashed passwords may be vulnerable to cracking. Watch for further details from Jagex on the forensic review and any additional security measures they implement.",
+   "what_to_do": "1. Change your Jagex Account password and any other accounts where the same password was used. 2. Re‑enable multi‑factor authentication on your Jagex Account. 3. Remain vigilant for phishing emails referencing the disclosed email addresses.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Jagex detected unauthorized access to some of its systems on November 28",
+     "source": 3,
+     "quote": "It detected unauthorized access to some systems on November 28, according to a blog post.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Attackers may have accessed email addresses, hashed passwords, and authenticator token information",
+     "source": 1,
+     "quote": "attackers may have accessed email addresses, authenticator token information, and hashed passwords",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Jagex reset all authentication tokens and took login servers offline as a precaution",
+     "source": 1,
+     "quote": "After detecting the incident, Jagex reset all authentication tokens and took down login servers to prevent attackers from compromising player accounts",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+     "published": "Mon, 30 Nov 2026 05:10:14 -0500",
+     "published_iso": "2026-11-30T10:10:14+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+     "published": "Mon, 30 Nov 2026 10:58:13 +0000",
+     "published_iso": "2026-11-30T10:58:13+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/",
+     "published": "Mon, 30 Nov 2026 19:03:23 +0000",
+     "published_iso": "2026-11-30T19:03:23+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+    "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 64,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Yahoo, bleepingcomputer.com, helpnetsecurity.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-11-29-college-board-and-runescape-report-data-breaches-affecting-u-11447",
+    "date": "2026-11-29",
+    "label": "Developing",
+    "score": 51
+   }
+  },
+  {
+   "id": "2026-12-01-google-authenticator-update-crashes-on-ios-27-locking-users-a967a",
+   "date": "2026-12-01",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Google Authenticator update crashes on iOS 27, locking users out",
+   "in_brief": "A Google Authenticator version 5.2.2 update crashes on iPhones running iOS 27, preventing access to 2FA codes. The problem affects users who rely on locally stored codes and can block sign‑ins to online services.",
+   "so_what": "The crash disables a primary method of two‑factor authentication for hundreds of iOS 27 users, including business owners and individuals accessing banking, government, and corporate accounts. Because the app stores codes locally when not synced to a Google account, the crash can cause permanent loss of those codes if the app is deleted. Until Google releases a fix, affected users must rely on backup codes, alternative authentication methods, or another device to obtain their 2FA tokens. IT administrators should advise users not to uninstall the app and to verify that backup codes are securely stored. Monitoring Google’s support channels for a patch and informing users of the hold‑off on version 5.2.2 are essential steps to mitigate access disruptions.",
+   "what_to_do": "1. Advise users to avoid deleting Google Authenticator until a fix is released. 2. Ensure backup codes or alternative 2FA methods are enabled for critical accounts. 3. Hold off on installing Authenticator version 5.2.2 on iOS 27 devices.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Google Authenticator version 5.2.2 crashes immediately on iPhones running iOS 27, locking users out of accounts",
+     "source": 1,
+     "quote": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The crash occurs across multiple iOS 27 sub‑versions and iPhone models",
+     "source": 1,
+     "quote": "users report experiencing the crashes across various iPhone models running iOS 27.0, iOS 27.2.1, and the iOS 27.3 beta.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Over 300 users reported the issue in a Google support topic",
+     "source": 1,
+     "quote": "At the time of writing, over 300 users had reported the same issue in one of the Google support topics.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+     "published": "Mon, 30 Nov 2026 18:16:29 -0500",
+     "published_iso": "2026-11-30T23:16:29+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+     "published": "Mon, 30 Nov 2026 21:00:00 +0000",
+     "published_iso": "2026-11-30T21:00:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+    "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-01-google-adds-opt-out-setting-so-search-history-can-stay-on-wh-f436a",
+   "date": "2026-12-01",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google adds opt‑out setting so search history can stay on while blocking AI training",
+   "in_brief": "Google announced a new setting that lets users keep their Search Services History on but opt out of having that data used to train generative AI models. The change will be rolled out worldwide over the next several months.",
+   "so_what": "The update addresses criticism that Google required users to turn off search history to prevent their data from being used in AI model training. By decoupling history retention from AI training consent, Google aims to give users finer control over personal data while maintaining the functionality of services like Search, Maps and Shopping. The move follows scrutiny from privacy advocates and a class‑action investigation into whether Google used search histories without affirmative consent. Observers will watch how the new control is implemented across regions and whether it satisfies regulatory inquiries and consumer‑rights groups. Future reporting will track adoption rates and any further policy adjustments.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward policy update",
+   "claims": [
+    {
+     "claim": "Google will no longer force users to disable their search history to prevent AI training use",
+     "source": 1,
+     "quote": "Google on Monday announced it will no longer force users to disable their search history if they want to keep the tech company from using it to train AI models.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A new setting lets users keep Search Services History on while opting out of AI training",
+     "source": 2,
+     "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The new opt‑out setting will be rolled out globally over the coming months",
+     "source": 3,
+     "quote": "The setting will be rolling out globally over the months ahead, the company added.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google",
+      "Recorded Future"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+     "published": "Mon, 30 Nov 2026 21:30:00 GMT",
+     "published_iso": "2026-11-30T21:30:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Google AI Blog",
+     "owner": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "published": "Mon, 30 Nov 2026 15:00:00 +0000",
+     "published_iso": "2026-11-30T15:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+     "published": "Mon, 30 Nov 2026 16:44:41 +0000",
+     "published_iso": "2026-11-30T16:44:41+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+    "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+   ],
+   "primary": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Google AI Blog"
+    }
+   ],
+   "truth": {
+    "total": 80,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Google, Recorded Future, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-01-nvidia-ceo-jensen-huang-to-testify-before-congress-amid-nati-5f5be",
+   "date": "2026-12-01",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO Jensen Huang to testify before Congress amid national‑security concerns",
+   "in_brief": "Jensen Huang, reinstated as Nvidia chief after resigning, will appear before House and Senate committees this week. Lawmakers will question him about his relationship with Alice Huang and the alleged diversion of advanced chips to China.",
+   "so_what": "Huang’s testimony comes as lawmakers scrutinize possible breaches of export controls on Nvidia’s high‑performance AI chips. The inquiry focuses on whether his personal relationship with Alice Huang, a former Megaspeed executive accused of spying for China, facilitated the transfer of restricted technology to Chinese entities. The outcome could shape future enforcement of export restrictions that have been in place since 2022.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Jensen Huang was reinstated as Nvidia CEO 11 days after resigning amid scandal",
+     "source": 2,
+     "quote": "Jensen Huang was reinstated to the top job at Nvidia just 11 days after resigning in disgrace",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Huang will testify before both House and Senate committees this week",
+     "source": 3,
+     "quote": "Jensen Huang is now due to appear behind closed doors before the top Republicans and Democrats from two House committees on Tuesday and publicly before the Senate Banking Committee on Thursday",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Alice Huang, a former Megaspeed executive, is alleged to be a Chinese spy and linked to chip diversion",
+     "source": 3,
+     "quote": "Jensen Huang was romantically involved with Alice Huang, whom U.S. intelligence officials believe is a spy for China's Ministry of State Security",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Condé Nast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+     "published": "Mon, 30 Nov 2026 18:28:09 +0000",
+     "published_iso": "2026-11-30T18:28:09+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 30 Nov 2026 10:17:10 GMT",
+     "published_iso": "2026-11-30T10:17:10+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+     "published": "Mon, 30 Nov 2026 18:52:15 GMT",
+     "published_iso": "2026-11-30T18:52:15+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+    "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.reed.senate.gov/news/releases/reed-statement-on-trump-intervening-to-reinstate-ousted-nvidia-ceo",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.reed.senate.gov/news/releases/reed-statement-on-trump-intervening-to-reinstate-ousted-nvidia-ceo"
+    },
+    {
+     "url": "https://jeffries.house.gov/2026/11/23/speaker-designate-jeffries-statement-on-the-reinstatement-of-jensen-huang-as-ceo-of-nvidia/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://jeffries.house.gov/2026/11/23/speaker-designate-jeffries-statement-on-the-reinstatement-of-jensen-huang-as-ceo-of-nvidia/"
+    }
+   ],
+   "truth": {
+    "total": 77,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Comcast, Condé Nast"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Export restrictions date incorrectly stated as 2002 instead of 2022 in the so_what section."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-11-24-nvidia-board-reinstates-jensen-huang-as-ceo-26e7e",
+    "date": "2026-11-24",
+    "label": "Developing",
+    "score": 52
+   }
+  },
+  {
+   "id": "2026-12-01-teaser-released-for-disney-s-upcoming-star-wars-starfighter-c257d",
+   "date": "2026-12-01",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Teaser released for Disney's upcoming Star Wars: Starfighter starring Ryan Gosling",
+   "in_brief": "Disney unveiled a teaser trailer for the new film Star Wars: Starfighter, confirming Ryan Gosling as lead Kade Auberon and a May 28, 2027 theatrical release. The movie is set several years after the sequel trilogy, marking the franchise’s first post‑sequel era theatrical entry.",
+   "so_what": "The teaser provides the first look at Disney's upcoming Star Wars film, introducing Ryan Gosling as protagonist Kade Auberon. Directed by Shawn Levy, the movie is set five or six years after The Rise of Skywalker. The May 28, 2027 release places the film in a competitive theatrical window as the franchise continues to expand.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual announcement",
+   "claims": [
+    {
+     "claim": "The teaser trailer for Star Wars: Starfighter was released, showing Ryan Gosling as Kade Auberon.",
+     "source": 1,
+     "quote": "The teaser gives us our first look at Ryan Gosling in action.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Star Wars: Starfighter is scheduled to open in theaters on May 28, 2027.",
+     "source": 2,
+     "quote": "Star Wars: Starfighter hits theaters on May 28, 2027",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The film is set five or six years after The Rise of Skywalker, after the sequel trilogy.",
+     "source": 1,
+     "quote": "The film takes place five or six years after The Rise of Skywalker",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Shawn Levy is directing Star Wars: Starfighter.",
+     "source": 2,
+     "quote": "Star Wars: Starfighter is directed by Shawn Levy",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+     "published": "Mon, 30 Nov 2026 18:18:28 +0000",
+     "published_iso": "2026-11-30T18:18:28+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
+     "published": "Mon, 30 Nov 2026 18:09:15 +0000",
+     "published_iso": "2026-11-30T18:09:15+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+    "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 53,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      5,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Source 1 explicitly states the story is 'not related to the three trilogies that make up the Skywalker Saga,' but draft states it is set 'several years after the sequel trilogy'. Wait, Source 1 also says 'takes place five or six years after The Rise of Skywalker' (which is the sequel trilogy), but says it's not related to the three trilogies. Actually, the draft's statement about post-sequel era is supported by Source 2 ('set after the events of the recent sequel trilogy'), but Source 1 contains a contradiction or nuanced phrasing ('not related to the three trilogies that make up the Skywalker Saga' vs 'five or six years after The Rise of Skywalker'). Let's adjust so_what to align strictly with sources without generating hype."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-01-hubble-telescope-captures-barred-spiral-galaxy-ngc-4394-rese-96d96",
+   "date": "2026-12-01",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Hubble Telescope Captures Barred Spiral Galaxy NGC 4394 Resembling the Milky Way",
+   "in_brief": "NASA and ESA released a Hubble Space Telescope image of galaxy NGC 4394 on 24 Nov 2026. The galaxy’s bar and spiral structure make it a close visual analogue to our own Milky Way when viewed face‑on.",
+   "so_what": "The new Hubble image provides astronomers with a nearby example of a barred spiral galaxy that mirrors the Milky Way’s morphology, offering a laboratory for studying galactic dynamics, star formation, and central bar evolution under conditions we can observe directly. By comparing NGC 4394’s structure and stellar populations with models of our own galaxy, researchers can refine theories about how bars influence gas inflow, star‑birth rates, and the growth of central supermassive black holes. Ongoing analyses will focus on high‑resolution spectroscopy and multi‑wavelength observations to map the galaxy’s composition and motion, potentially informing future surveys of similar galaxies across the local universe. Watch for forthcoming papers from the MAUVE‑HST team detailing these comparative studies.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual scientific release",
+   "claims": [
+    {
+     "claim": "NASA and ESA released a Hubble Space Telescope image of galaxy NGC 4394 on 24 Nov 2026.",
+     "source": 1,
+     "quote": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "NGC 4394 displays a distinct galactic bar and graceful spiral arms.",
+     "source": 1,
+     "quote": "With its graceful spiral arms and central bar of stars, NGC 4394...",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The galaxy closely resembles what astronomers think the Milky Way would look like from a face‑on view.",
+     "source": 1,
+     "quote": "NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able to view it from a similar face-on vantage point.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+     "published": "Mon, 30 Nov 2026 16:16:57 +0000",
+     "published_iso": "2026-11-30T16:16:57+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-11-24-hubble-captures-detailed-image-of-nearby-barred-spiral-galax-4c5ac",
+    "date": "2026-11-24",
+    "label": "Confirmed",
+    "score": 83
+   }
+  },
+  {
+   "id": "2026-12-01-astronaut-captures-golden-alpenglow-over-himalayas-from-iss-d75c1",
+   "date": "2026-12-01",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Astronaut Captures Golden Alpenglow Over Himalayas from ISS",
+   "in_brief": "An astronaut on the International Space Station photographed the Nepal‑China border region on 13 Nov 2026 as the station approached Earth’s terminator, showing the Himalayas bathed in alpenglow. The image illustrates how the station’s rapid orbit lets crew members observe twilight phenomena unavailable to most ground observers.",
+   "so_what": "The photograph provides a clear visual of alpenglow, an optical effect that occurs when the Sun is just below the horizon and longer wavelengths dominate the sky. Because the International Space Station orbits Earth roughly every 90 minutes at about 28,000 km/h, astronauts experience up to 16 sunrises and 16 sunsets each day, giving them frequent opportunities to document such transient lighting. These observations help scientists study atmospheric scattering and surface reflectivity, especially on snow‑covered peaks that amplify the glow. The image, taken with an iPhone 17 Pro Max camera and later enhanced for contrast, is freely available for research and public education through NASA’s Earth observation portals. Future monitoring of alpenglow can aid climate studies by tracking changes in snow cover and atmospheric composition across high‑altitude regions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "The photograph was taken on 13 Nov 2026 at 5:03 p.m. Nepal Standard Time (11:18 UT) as the ISS approached the terminator",
+     "source": 1,
+     "quote": "Taken on November 13, 2026, at 5:03 p.m. Nepal Standard Time (11:18 Universal Time), the image shows part of the Tibetan Plateau about 10 minutes before sunset.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The ISS completes an orbit about every 90 minutes and travels at roughly 28,000 km/h, giving astronauts 16 sunrises and 16 sunsets per day",
+     "source": 1,
+     "quote": "Because the station completes an orbit around Earth approximately every 90 minutes and travels at about 28,000 kilometers (17,500 miles) per hour, astronauts typically witness 16 sunrises and 16 sunsets every 24 hours.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Alpenglow is less common at sunrise than at sunset, with evening displays favoring oranges and reds",
+     "source": 1,
+     "quote": "According to the American Meteorological Society, alpenglow is less common at sunrise than sunset, with evening displays favoring oranges and reds and morning displays featuring more pinks and purples.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+     "published": "Mon, 30 Nov 2026 05:01:00 +0000",
+     "published_iso": "2026-11-30T05:01:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+   ],
+   "primary": [
+    {
+     "url": "https://cloudatlas.wmo.int/alpengluhen.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://cloudatlas.wmo.int/alpengluhen.html"
+    },
+    {
+     "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-01-anthropic-ai-research-reveals-significant-post-quantum-crypt-559f6",
+   "date": "2026-12-01",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic AI research reveals significant post‑quantum cryptanalysis, but major cryptocurrencies remain unaffected",
+   "in_brief": "Applied cryptographer Nadim Kobeissi says Anthropic will publish a very significant cryptanalytic result that does not impact Bitcoin or Ethereum as they are deployed today. The finding concerns lattice‑based, post‑quantum encryption and is viewed as theoretical by industry sources.",
+   "so_what": "The announcement highlights ongoing AI‑driven research into the mathematical foundations of post‑quantum cryptography, a field governments and companies are adopting to protect data against future quantum computers. While the result is described as “very significant,” experts stress it does not threaten the security of Bitcoin, Ethereum, or other deployed cryptos, limiting immediate market impact. Industry commentary, such as Cloudflare’s post, reinforces that the research remains theoretical and that practical attacks would require quantum hardware far beyond current capabilities. Observers will watch for Anthropic’s formal publication and any subsequent peer review to assess whether the theoretical advances could translate into practical risks for lattice‑based standards like ML‑DSA and ML‑KEM.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting from multiple independent sources",
+   "claims": [
+    {
+     "claim": "Nadim Kobeissi said the result is “very significant” and does not affect major cryptocurrencies like Bitcoin or Ethereum as they are deployed today.",
+     "source": 1,
+     "quote": "He says it doesn’t involve RSA and doesn’t affect Bitcoin or Ethereum as deployed today.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic plans to publish the cryptanalytic result this week, related to post‑quantum encryption.",
+     "source": 1,
+     "quote": "Anthropic plans to publish this week, apparently discovered by prompting Claude.",
+     "status": "verified",
+     "corroborated_by": [
+      "cloudflare.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Cloudflare states the research is purely theoretical and does not impact the security of deployed cryptosystems.",
+     "source": 2,
+     "quote": "This research is purely theoretical, and does not impact the security of deployed cryptosystems.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+     "published": "Mon, 30 Nov 2026 16:36:27 +0000",
+     "published_iso": "2026-11-30T16:36:27+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "cloudflare.com",
+     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+     "published": "Tue, 01 Dec 2026 01:34:31 +0000",
+     "published_iso": "2026-12-01T01:34:31+00:00",
+     "kind": "community",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+     "published": "Mon, 30 Nov 2026 20:38:01 +0000",
+     "published_iso": "2026-11-30T20:38:01+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+    "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+    "https://blog.cloudflare.com/pq-is-still-safe/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: cloudflare.com, coindesk.com, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-01-bitcoin-trades-near-60-000-as-coinbase-ceo-suggests-market-c-b0bb1",
+   "date": "2026-12-01",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Bitcoin Trades Near $60,000 as Coinbase CEO Suggests Market Cycle Bottomed",
+   "in_brief": "Bitcoin hovered around $59,400 on Monday, facing a decline of over 23% for November and heading toward its steepest monthly drop since mid-2022. Coinbase CEO Brian Armstrong stated that the digital asset has likely reached the low point of its current cycle.",
+   "so_what": "The monthly pullback follows a period of heavy ETF withdrawals, with U.S. spot Bitcoin funds logging eight consecutive days of net outflows totaling $5.78 billion in November. While market analysts observe that oversold conditions point to reduced forced selling, some caution that lower highs on daily charts signal a period of stabilization rather than an immediate bullish reversal. Armstrong expressed optimism regarding the cryptocurrency's multi-year trajectory, though traders continue to monitor key resistance thresholds for signs of renewed momentum.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Bitcoin has fallen more than 23% in November, putting it on course for its worst month since June 2022.",
+     "source": 1,
+     "quote": "Bitcoin traded near $59,200, down 23.5% so far in November, putting it on course for its worst month since June 2022.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "U.S. spot Bitcoin ETFs recorded $389 million in net outflows on Friday, their eighth straight trading day of withdrawals, bringing November’s total outflows to $5.78 billion.",
+     "source": 1,
+     "quote": "U.S. spot Bitcoin ETFs recorded $389 million in net outflows on Friday, their eighth straight trading day of withdrawals, according to SoSoValue data. That brings November's net outflows to $5.78 billion.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Coinbase CEO Brian Armstrong said Bitcoin has \"probably seen the bottom\" of the current cycle.",
+     "source": 1,
+     "quote": "Coinbase CEO Brian Armstrong said Bitcoin has \"probably seen the bottom\" of the current cycle",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+     "published": "Mon, 30 Nov 2026 12:42:26 +0000",
+     "published_iso": "2026-11-30T12:42:26+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+     "published": "Mon, 30 Nov 2026 11:30:00 +0000",
+     "published_iso": "2026-11-30T11:30:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+    "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+    "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: coindesk.com, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Copied phrasing word-for-word from source."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 421,
+  "stories_considered": 16,
+  "published": 10,
+  "outlets": 35
+ }
+}

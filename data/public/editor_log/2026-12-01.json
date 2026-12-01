@@ -1,0 +1,176 @@
+[
+ {
+  "section": "threat",
+  "title": "College Board suspends new account creation after AI‑assisted breach",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Jagex confirms data breach affecting RuneScape accounts",
+  "verdict": "PUBLISH",
+  "truth": 64,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Google Authenticator update crashes on iOS 27, locking users out",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Google adds opt‑out setting so search history can stay on while blocking AI training",
+  "verdict": "PUBLISH",
+  "truth": 80,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Nvidia CEO Jensen Huang to testify before Congress amid national‑security concerns",
+  "verdict": "PUBLISH",
+  "truth": 77,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Export restrictions date incorrectly stated as 2002 instead of 2022 in the so_what section."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Teaser released for Disney's upcoming Star Wars: Starfighter starring Ryan Gosling",
+  "verdict": "PUBLISH",
+  "truth": 53,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Source 1 explicitly states the story is 'not related to the three trilogies that make up the Skywalker Saga,' but draft states it is set 'several years after the sequel trilogy'. Wait, Source 1 also says 'takes place five or six years after The Rise of Skywalker' (which is the sequel trilogy), but says it's not related to the three trilogies. Actually, the draft's statement about post-sequel era is supported by Source 2 ('set after the events of the recent sequel trilogy'), but Source 1 contains a contradiction or nuanced phrasing ('not related to the three trilogies that make up the Skywalker Saga' vs 'five or six years after The Rise of Skywalker'). Let's adjust so_what to align strictly with sources without generating hype."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Hubble Telescope Captures Barred Spiral Galaxy NGC 4394 Resembling the Milky Way",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Astronaut Captures Golden Alpenglow Over Himalayas from ISS",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "Anthropic AI research reveals significant post‑quantum cryptanalysis, but major cryptocurrencies remain unaffected",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "money",
+  "title": "Bitcoin Trades Near $60,000 as Coinbase CEO Suggests Market Cycle Bottomed",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Copied phrasing word-for-word from source."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Android malware 'Godfather Tech' targets 182 banks using AI",
+  "verdict": "HOLD",
+  "truth": 34,
+  "reasons": [
+   "truth score 34 below publish bar 35"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Critical Erlang/OTP TLS Flaw Allows Server Impersonation",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: copied verbatim phrase from source in fixed versions list"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Malwarebytes urges users to download protection software",
+  "verdict": "HOLD",
+  "truth": 47,
+  "reasons": [
+   "only 1 verified claim(s); need 2"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated Hannah Arendt video debunked as non‑historical",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated video of England flags on flats is fake",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Snopes finds no evidence Secretary Hegseth rejected “no‑blast” lead‑azide solution",
+  "verdict": "HOLD",
+  "truth": 20,
+  "reasons": [
+   "truth score 20 below publish bar 35"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 1
+ }
+]
