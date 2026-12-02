@@ -1,0 +1,151 @@
+[
+ {
+  "section": "threat",
+  "title": "Canadian government reports AI‑assisted cyberattack and data theft",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Canada’s export permit system breached in AI‑enabled cyberattack",
+  "verdict": "PUBLISH",
+  "truth": 69,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "CISA alerts on AI-driven attack tools and orders patch for Rejetto HFS flaw",
+  "verdict": "HOLD",
+  "truth": 64,
+  "reasons": [
+   "only 1 verified claim(s); need 2"
+  ],
+  "edits": [
+   "removed 2 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Docker Sandboxes vulnerability (CVE‑2026‑136998) allows API key leakage via malicious kit updates",
+  "verdict": "PUBLISH",
+  "truth": 55,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Google adds opt‑out setting for AI training while keeping search history active",
+  "verdict": "PUBLISH",
+  "truth": 87,
+  "reasons": [],
+  "edits": [],
+  "owners": 6
+ },
+ {
+  "section": "ai",
+  "title": "Anthropic AI model uncovers theoretical flaws in post‑quantum lattice encryption",
+  "verdict": "PUBLISH",
+  "truth": 60,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote so_what",
+   "editor: fixed the incorrect qubit number '104' to '21,000' or 'at least 21000' based on sources"
+  ],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "Amazon launches Ergo, a 1.1‑trillion‑parameter open‑weight AI model",
+  "verdict": "PUBLISH",
+  "truth": 70,
+  "reasons": [],
+  "edits": [],
+  "owners": 7
+ },
+ {
+  "section": "science",
+  "title": "Princeton team creates 3D computer using living brain cells",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Hera spacecraft images impact crater on Dimorphos after DART mission",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "Warren Buffett, 96, dies; leaders and family issue tributes and pledges",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "Anthropic reports theoretical lattice cryptography breakthrough with no immediate security impact",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "FBI warns U.S. tech startups of cryptocurrency investment scams posing as European VCs",
+  "verdict": "PUBLISH",
+  "truth": 70,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "Satirical TikTok video about immigrants misrepresented as genuine",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Video of Colorado arrest miscaptioned as ICE detention",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Walmart gift‑card giveaway claim debunked as AI‑generated scam",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

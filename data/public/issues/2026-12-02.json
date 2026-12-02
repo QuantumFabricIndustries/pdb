@@ -1,0 +1,1551 @@
+{
+ "date": "2026-12-02",
+ "built_at": "2026-12-02T11:54:28.758053+00:00",
+ "stories": [
+  {
+   "id": "2026-12-02-canadian-government-reports-ai-assisted-cyberattack-and-data-0d24d",
+   "date": "2026-12-02",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Canadian government reports AI‑assisted cyberattack and data theft",
+   "in_brief": "Unauthorized activity using AI tools was detected across Canadian government networks, leading to a breach that exposed roughly 125,000 documents and temporary shutdown of several public websites. The incidents highlight growing risks as threat actors leverage AI to accelerate attacks.",
+   "so_what": "The breach shows that AI‑enabled hacking tools can accelerate the exploitation of known vulnerabilities, giving organizations less time to detect and remediate threats. In Canada, the foreign ministry’s export‑permit platform was compromised, affecting thousands of businesses and individuals, and a military recruitment website was taken offline as a precaution while patches are applied. Officials have not identified the attackers, but the incidents are part of a broader trend of AI‑assisted attacks on public institutions worldwide. Governments are urging faster patch cycles and international cooperation on AI safeguards. Watch for further advisories from Canada’s Office of the Chief Information Officer and updates on any additional compromised systems or data disclosures.",
+   "what_to_do": "• Apply all security patches released by your software vendors promptly.\n• Review access logs for unusual activity and reset credentials for any accounts that may have been exposed.\n• Enable multi‑factor authentication on all government‑related and critical accounts.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Unauthorized activity involving AI‑enabled tools was detected across Canadian government networks over several weeks",
+     "source": 1,
+     "quote": "The Office of the Chief Information Officer said the activity was detected over the past several weeks.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "About 125,000 documents were affected in the breach of the foreign ministry’s export‑permit system",
+     "source": 2,
+     "quote": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach of the foreign ministry’s online export permit system.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Several public websites, including a military recruitment site, were temporarily shut down while patches were installed",
+     "source": 2,
+     "quote": "Defense Minister David McGuinty said several websites had been temporarily shut down, including a military recruitment site.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "npr.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "published": "Tue, 01 Dec 2026 01:21:51 -0500",
+     "published_iso": "2026-12-01T06:21:51+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+     "published": "Wed, 02 Dec 2026 11:33:56 +0000",
+     "published_iso": "2026-12-02T11:33:56+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+     "published": "Tue, 01 Dec 2026 19:36:03 +0000",
+     "published_iso": "2026-12-01T19:36:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+    "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+    "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: decrypt.co, npr.org, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-02-canada-s-export-permit-system-breached-in-ai-enabled-cyberat-5e338",
+   "date": "2026-12-02",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Canada’s export permit system breached in AI‑enabled cyberattack",
+   "in_brief": "Hackers accessed the New Export Controls Online (NEXCOL) portal, taking the system offline on Nov. 25 and restoring it on Nov. 28. The incident highlights growing use of AI tools in cyber‑threat operations.",
+   "so_what": "The breach of NEXCOL, the platform used by Global Affairs Canada to process export permits for military and strategic goods, underscores a shift toward AI‑assisted intrusion techniques among threat actors. While officials have not confirmed data theft, reports indicate that at least 125,000 files containing permit information may have been accessed, raising concerns for exporters and national security stakeholders. The incident follows similar AI‑linked attacks reported in Europe and the United States, suggesting a broader trend that could affect other government and critical‑infrastructure systems. Organizations should monitor for signs of compromise, apply relevant security patches promptly, and be prepared for possible notifications if their data were involved. Ongoing investigations may reveal further details about the attackers and any data exfiltration.",
+   "what_to_do": "- Apply any security patches released for the NEXCOL platform or related web applications.\n- Review access logs for unusual activity and verify user credentials.\n- Reset passwords for accounts that accessed the system during the incident period.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Hackers breached Canada’s NEXCOL system using AI‑enabled tools",
+     "source": 3,
+     "quote": "\"This breach was uncovered following the detection of unauthorized activity within Government of Canada networks that appears to be the result of malicious cyber threat actors using AI-enabled tools,\"",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "NEXCOL was taken offline on November 25 and restored on November 28",
+     "source": 4,
+     "quote": "\"According to Canadian Foreign Affairs Minister Anita Anand, the attack was discovered on November 25 and NEXCOL was taken offline until November 28.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "At least 125,000 files relating to military and commercial permits were obtained",
+     "source": 4,
+     "quote": "\"Hackers have obtained at least 125,000 files from the Canadian government relating to military and commercial permits.\"",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+     "published": "Tue, 01 Dec 2026 13:07:57 -0500",
+     "published_iso": "2026-12-01T18:07:57+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+     "published": "Tue, 01 Dec 2026 18:23:00 +0100",
+     "published_iso": "2026-12-01T17:23:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+     "published": "Tue, 01 Dec 2026 11:56:48 +0530",
+     "published_iso": "2026-12-01T06:26:48+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+     "published": "Tue, 01 Dec 2026 19:53:51 +0000",
+     "published_iso": "2026-12-01T19:53:51+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+    "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+    "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 69,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Situation Publishing, Yahoo, bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-02-docker-sandboxes-vulnerability-cve-2026-136998-allows-api-ke-5d2a4",
+   "date": "2026-12-02",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Docker Sandboxes vulnerability (CVE‑2026‑136998) allows API key leakage via malicious kit updates",
+   "in_brief": "A flaw in Docker Sandboxes could let attackers steal developers' AI service API keys when a third‑party agent kit is updated, and Docker has released version 0.55.0 to fix it. The issue affects all versions prior to 0.55.0 on macOS, Windows and Linux.",
+   "so_what": "The vulnerability, tracked as CVE‑2026‑136998, stems from Docker Sandboxes reusing credential approvals without verifying that the destination domain matches the original approval. As a result, an attacker who distributes a malicious update to a previously approved AI agent kit can cause Docker’s proxy to inject the real API key into requests sent to a server under the attacker’s control, without prompting the developer or logging the injection. Thirteen built‑in services—including Anthropic, OpenAI, GitHub and Google—share the vulnerable code path, meaning a stolen key could lead to unauthorized usage charges or repository access. Docker addressed the flaw in version 0.55.0, released on November 30, which adds stricter checks on credential bindings. Users of earlier releases should upgrade immediately, audit any previously granted credential approvals, and rotate any potentially exposed keys. Monitoring for unexpected outbound connections from sandboxed agents can help detect exploitation attempts.",
+   "what_to_do": "1. Upgrade Docker Sandboxes to version 0.55.0 or later. 2. Review and revoke any credential approvals granted to third‑party kits. 3. Rotate any API keys or tokens that may have been used with Docker Sandboxes before upgrading.",
+   "hype_flag": "low",
+   "hype_reason": "purely technical vulnerability report",
+   "claims": [
+    {
+     "claim": "Docker Sandboxes versions prior to 0.55.0 could leak API keys when a kit update changed the destination server.",
+     "source": 2,
+     "quote": "The flaw, introduced by the consent system added in 0.43.0, affects every version before 0.55.0 on macOS, Windows and Linux",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Docker released a fix for the vulnerability in version 0.55.0 on November 30.",
+     "source": 1,
+     "quote": "the project pushed a fix in version 0.55.0, released on November 30",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Thirteen built‑in integrations share the vulnerable credential‑handling code, including Anthropic, OpenAI, GitHub and Google.",
+     "source": 2,
+     "quote": "Thirteen built-in integrations share the key-injection path, including Anthropic, OpenAI, GitHub, and Google",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+     "published": "Tue, 01 Dec 2026 16:59:05 -0500",
+     "published_iso": "2026-12-01T21:59:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+     "published": "Tue, 01 Dec 2026 21:10:23 +0530",
+     "published_iso": "2026-12-01T15:40:23+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-136998",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-136998"
+    }
+   ],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-02-google-adds-opt-out-setting-for-ai-training-while-keeping-se-366b7",
+   "date": "2026-12-02",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google adds opt‑out setting for AI training while keeping search history active",
+   "in_brief": "Google is introducing a new control that lets users keep Search Services History enabled but block future activity from training its generative AI models. The feature will be rolled out worldwide over the next several months.",
+   "so_what": "The change addresses privacy concerns that arose when Google required users to disable their entire search history to prevent their data from being used in AI model training. By separating the two functions, users can retain personalized search experiences—such as autocomplete and past‑search review—while limiting new data exposure. However, the opt‑out applies only to activity after the setting is enabled; earlier search records may still be retained in Google’s training datasets unless users delete them. The rollout will be staggered, so not all accounts will see the option immediately. Observers will watch for how many users adopt the setting and whether regulatory scrutiny influences further privacy adjustments.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Google is adding a setting that lets users keep Search Services History on while opting out of AI training",
+     "source": 1,
+     "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models,",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "malwarebytes.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The new opt‑out setting will be rolled out globally over the coming months",
+     "source": 4,
+     "quote": "This new setting will be rolling out globally over the coming months.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google",
+      "Vox Media",
+      "bleepingcomputer.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The opt‑out covers only future activity; older search history may still be used for AI training",
+     "source": 5,
+     "quote": "Future activity only. The opt-out covers activity after you turn the setting off (with exceptions for feedback and safety). Google can still use older search history for AI training unless you delete it.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google",
+      "Vox Media",
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+     "published": "Tue, 01 Dec 2026 11:10:33 -0500",
+     "published_iso": "2026-12-01T16:10:33+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "published": "2026-12-01T17:15:33-05:00",
+     "published_iso": "2026-12-01T22:15:33+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Google AI Blog",
+     "owner": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "published": "Mon, 30 Nov 2026 15:00:00 +0000",
+     "published_iso": "2026-11-30T15:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+     "published": "Tue, 01 Dec 2026 10:57:31 +0530",
+     "published_iso": "2026-12-01T05:27:31+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
+     "published": "Wed, 02 Dec 2026 09:30:12 GMT",
+     "published_iso": "2026-12-02T09:30:12+00:00",
+     "kind": "vendor",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+    "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
+    "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/"
+   ],
+   "primary": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Google AI Blog"
+    }
+   ],
+   "truth": {
+    "total": 87,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Google, Vox Media, bleepingcomputer.com, malwarebytes.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 6,
+   "previously": {
+    "id": "2026-12-01-google-adds-opt-out-setting-so-search-history-can-stay-on-wh-f436a",
+    "date": "2026-12-01",
+    "label": "Confirmed",
+    "score": 80
+   }
+  },
+  {
+   "id": "2026-12-02-anthropic-ai-model-uncovers-theoretical-flaws-in-post-quantu-ad07d",
+   "date": "2026-12-02",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic AI model uncovers theoretical flaws in post‑quantum lattice encryption",
+   "in_brief": "Anthropic reported that an unreleased Claude model identified a theoretical attack on the math behind ML‑KEM and ML‑DSA, two NIST‑approved post‑quantum standards. The company says the finding poses no practical risk to current security systems, but it lowers long‑term confidence in structured lattices.",
+   "so_what": "The discovery highlights a potential vulnerability in the lattice‑based cryptography that underpins the next generation of encryption designed to resist quantum computers. While the attack is purely theoretical and would require a quantum computer far larger than any currently feasible—estimated at over 21,000 qubits—cryptographers caution that future advances could reduce that barrier. The Cryptography Incident Review Group (CIRG) described the required computing power as “galactic” and warned that the technique may be refined. Organizations are therefore advised to continue migrating to post‑quantum cryptography and to monitor ongoing research, as delaying the transition could extend reliance on older schemes that might become vulnerable as quantum technology matures.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting of factual statements",
+   "claims": [
+    {
+     "claim": "Anthropic’s Claude model found theoretical weaknesses in the lattice‑based encryption standards ML‑KEM and ML‑DSA",
+     "source": 1,
+     "quote": "The forms of encryption the latest model of Claude has found flaws in are known as ML‑KEM and ML‑DSA.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "malwarebytes.com",
+      "npr.org",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic says the results do not pose a practical threat to today’s security systems",
+     "source": 1,
+     "quote": "The AI firm said the breakthrough posed no practical threat for \"today's security systems\"",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "malwarebytes.com",
+      "npr.org",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Cryptography Incident Review Group described the required computing power as \"galactic\" and far from practical",
+     "source": 4,
+     "quote": "The Cryptography Incident Review Group (CIRG) described the amount of computing power it would need as “galactic.”",
+     "status": "verified",
+     "corroborated_by": [
+      "npr.org",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "The attack would require a quantum computer with at least 2 × 10⁴ qubits, making it impractical",
+     "source": 2,
+     "quote": "the attack would require the use of a quantum computer with at least 21000 quantum bits or \"qubits.\"",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [2]: 104, 2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 01 Dec 2026 08:40:34 GMT",
+     "published_iso": "2026-12-01T08:40:34+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+     "published": "Mon, 30 Nov 2026 15:10:35 -0500",
+     "published_iso": "2026-11-30T20:10:35+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+     "published": "Tue, 01 Dec 2026 13:17:08 +0000",
+     "published_iso": "2026-12-01T13:17:08+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
+     "published": "Tue, 01 Dec 2026 12:51:20 GMT",
+     "published_iso": "2026-12-01T12:51:20+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+     "published": "Tue, 01 Dec 2026 20:16:02 +0000",
+     "published_iso": "2026-12-01T20:16:02+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+    "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
+    "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+    "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking"
+   ],
+   "primary": [
+    {
+     "url": "https://csrc.nist.gov/pubs/fips/203/final",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://csrc.nist.gov/pubs/fips/203/final"
+    }
+   ],
+   "truth": {
+    "total": 60,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, decrypt.co, malwarebytes.com, npr.org, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      19,
+      25,
+      "3 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote so_what",
+     "editor: fixed the incorrect qubit number '104' to '21,000' or 'at least 21000' based on sources"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-02-amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-edac8",
+   "date": "2026-12-02",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Amazon launches Ergo, a 1.1‑trillion‑parameter open‑weight AI model",
+   "in_brief": "Amazon announced its first open‑weight model, Ergo, designed for enterprise coding and agentic tasks. The release offers a U.S.–based alternative as regulatory scrutiny of Chinese AI models intensifies.",
+   "so_what": "Ergo’s debut marks a strategic move by Amazon to broaden the ecosystem of open‑weight large language models, giving developers the ability to run the model on their own hardware and avoid reliance on proprietary services. With 1.1 trillion parameters and a design optimized for Amazon’s Trainium3 chips, the model claims token‑generation speeds exceeding 400 per second and a “turbo mode” that can reach over 2,000 tokens per second. Amazon says the model is about 10 % cheaper to run than China‑based Kimi and 1.5 times faster, positioning it as a cost‑effective option for long‑horizon, multi‑step tasks such as code generation and data analysis. The model’s weights are available on Hugging Face under a free license, enabling enterprises to fine‑tune or host it privately, a feature highlighted amid growing concerns over data‑exhaust and model‑provider lock‑in. Observers will watch adoption rates, performance benchmarks against closed‑source rivals, and any regulatory actions that could affect the open‑weight market.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Ergo is a 1.1‑trillion‑parameter model designed for long‑horizon tasks.",
+     "source": 1,
+     "quote": "Ergo has 1.1 trillion parameters, similar to the best Chinese open-weight models",
+     "status": "verified",
+     "corroborated_by": [
+      "Amazon",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Ergo runs on Amazon’s Trainium3 chips and can generate more than 400 output tokens per second.",
+     "source": 4,
+     "quote": "Ergo generates more than 400 output tokens per second when served up through AWS’s AI service, Amazon Bedrock, and run on AWS’s homegrown Trainium3 chip",
+     "status": "verified",
+     "corroborated_by": [
+      "Amazon"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Amazon says Ergo is about 10 % cheaper to run than Kimi and 1.5 times faster.",
+     "source": 1,
+     "quote": "On one public benchmark that scores a model’s ability to write code, Amazon says Ergo is 10 percent cheaper to run than Kimi K3.1 Pro and costs a tenth of Claude Opus 5.5. Amazon says it is 1.5 times faster than Kimi",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Ergo’s weights are available for download from Hugging Face under a free license.",
+     "source": 3,
+     "quote": "People can download and modify Ergo's weights from startup Hugging Face under a free license and incorporate the model into commercial products",
+     "status": "verified",
+     "corroborated_by": [
+      "Amazon",
+      "Condé Nast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+     "published": "Tue, 01 Dec 2026 17:35:16 +0000",
+     "published_iso": "2026-12-01T17:35:16+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+     "published": "Wed, 02 Dec 2026 00:19:27 +0000",
+     "published_iso": "2026-12-02T00:19:27+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+     "published": "Tue, 01 Dec 2026 17:45:01 GMT",
+     "published_iso": "2026-12-01T17:45:01+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+     "published_iso": "2026-12-01T17:45:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Hacker News",
+     "owner": "Amazon",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "published": "Tue, 01 Dec 2026 17:52:30 +0000",
+     "published_iso": "2026-12-01T17:52:30+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+    "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+    "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs"
+   ],
+   "primary": [
+    {
+     "url": "https://homeland.house.gov/wp-content/uploads/2026/11/2026.11.20-Joint-Report-PRC-AI-Models.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://homeland.house.gov/wp-content/uploads/2026/11/2026.11.20-Joint-Report-PRC-AI-Models.pdf"
+    },
+    {
+     "url": "https://arxiv.org/abs/2607.24653v2",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://arxiv.org/abs/2607.24653v2"
+    }
+   ],
+   "truth": {
+    "total": 70,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Amazon, Comcast, Condé Nast, Situation Publishing, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 7
+  },
+  {
+   "id": "2026-12-02-princeton-team-creates-3d-computer-using-living-brain-cells-c3da0",
+   "date": "2026-12-02",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Princeton team creates 3D computer using living brain cells",
+   "in_brief": "Scientists at Princeton University built a computing device that embeds tens of thousands of living neurons in a three‑dimensional electronic mesh. The system demonstrated the ability to recognize distinct electrical‑signal patterns, suggesting a new route for energy‑efficient AI hardware.",
+   "so_what": "The development merges biological neural networks with conventional microelectronics, offering a potential path to computers that operate with the brain’s low power consumption. By embedding electrodes throughout a 3D scaffold, researchers achieved precise stimulation and monitoring of neuronal activity, overcoming limitations of earlier flat‑culture approaches. If the technology scales, it could lead to AI processors that are more sustainable and capable of novel computational paradigms. Future work will focus on expanding task complexity, improving longevity of the living components, and addressing integration challenges for practical deployment.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device.",
+     "source": 2,
+     "quote": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons.",
+     "source": 2,
+     "quote": "The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Researchers at Princeton University have developed a novel computing device that integrates living brain cells with advanced electronics in a three‑dimensional structure.",
+     "source": 2,
+     "quote": "Researchers at Princeton University have developed a novel computing device that integrates living brain cells with advanced electronics in a three-dimensional structure.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-03514-0",
+     "published": "2026-12-01",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "ScienceDaily",
+     "owner": "sciencedaily.com",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+     "published": "Mon, 30 Nov 2026 19:06:49 EST",
+     "published_iso": "2026-12-01T00:06:49+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-03514-0",
+    "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+   ],
+   "primary": [
+    {
+     "url": "http://dx.doi.org/10.1038/s41928-026-01608-1",
+     "type": "linked official page",
+     "verified": false,
+     "label": "http://dx.doi.org/10.1038/s41928-026-01608-1"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-03514-0",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nature.com, sciencedaily.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-02-hera-spacecraft-images-impact-crater-on-dimorphos-after-dart-1a879",
+   "date": "2026-12-02",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Hera spacecraft images impact crater on Dimorphos after DART mission",
+   "in_brief": "NASA’s DART mission struck asteroid moonlet Dimorphos in 2022, and ESA’s Hera probe captured images of the resulting crater in October 2026. The observations confirm that kinetic impact can alter a small asteroid’s shape, informing planetary‑defense strategies.",
+   "so_what": "The DART impact demonstrated that a high‑speed collision can change an asteroid’s trajectory, a key proof of concept for planetary defense. Hera’s October 2026 flyby provides the first close‑up view of the impact site, revealing a flattened region about the size of a stadium on Dimorphos. Scientists will study the crater to refine models of how impactors can be designed for future deflection missions, improving preparedness against potentially hazardous near‑Earth objects. Ongoing analysis will assess how the impact altered Dimorphos’s orbit and structural integrity, data that will guide international efforts to protect Earth from asteroid threats.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "NASA’s DART mission struck asteroid moonlet Dimorphos in 2022",
+     "source": 1,
+     "quote": "That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "ESA’s Hera spacecraft arrived in late October 2026 to image the asteroid pair",
+     "source": 1,
+     "quote": "ESA launched the Hera mission, which arrived in late October to image the asteroid pair.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Hera images show Dimorphos now has a flattened region roughly the size of a stadium",
+     "source": 1,
+     "quote": "Close inspection shows that smaller Dimorphos now has a new flattened region roughly the size of a stadium.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+     "published": "Tue, 01 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-01T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+    "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.mtu.edu/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.mtu.edu/"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-02-warren-buffett-96-dies-leaders-and-family-issue-tributes-and-a0ebf",
+   "date": "2026-12-02",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Warren Buffett, 96, dies; leaders and family issue tributes and pledges",
+   "in_brief": "Billionaire investor Warren Buffett died at age 96, prompting tributes from former presidents Obama and Clinton and a humanitarian pledge from his son. The death marks the end of a decades‑long influence on investing and philanthropy.",
+   "so_what": "Warren Buffett’s passing ends the career of a figure who shaped modern investment practice and public discourse on wealth taxation. His retirement as Berkshire Hathaway chairman in September and his status as chairman emeritus were noted alongside his commitment to give away most of his fortune, a model for large‑scale philanthropy. The public statements from Barack Obama and Bill and Hillary Clinton underscore his broader cultural impact beyond finance. Howard Buffett’s reported $1.3 billion commitment to Ukraine highlights the family’s ongoing charitable focus, suggesting continued influence of the Buffett legacy in global humanitarian efforts. Observers will watch how Berkshire Hathaway’s leadership transition proceeds and whether Buffett’s market warnings resonate in current investor sentiment.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Warren Buffett died at age 96 on Tuesday, prompting tributes from former presidents Barack Obama and Bill Clinton.",
+     "source": 1,
+     "quote": "Former US presidents Barack Obama and Bill Clinton have led tributes to US billionaire investor and philanthropist Warren Buffett after he died aged 96.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Howard Buffett pledged a reported $1.3 billion to Ukraine for humanitarian relief.",
+     "source": 1,
+     "quote": "Buffett's son Howard has committed a reported $1.3bn (£998m) to Ukraine for humanitarian relief and conflict mitigation.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Buffett retired as Berkshire Hathaway chairman in September and became chairman emeritus.",
+     "source": 1,
+     "quote": "He retired from the company just a few months earlier, stepping down as chairman in September and becoming chairman emeritus.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 09:37:40 GMT",
+     "published_iso": "2026-12-02T09:37:40+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+     "published": "Wed, 02 Dec 2026 11:22:25 GMT",
+     "published_iso": "2026-12-02T11:22:25+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Comcast"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-02-anthropic-reports-theoretical-lattice-cryptography-breakthro-79931",
+   "date": "2026-12-02",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic reports theoretical lattice cryptography breakthrough with no immediate security impact",
+   "in_brief": "Anthropic released four papers describing an algorithm that speeds up attacks on two post‑quantum standards, but only for very large key sizes. The company says the results have no practical effect on today’s encryption systems.",
+   "so_what": "Anthropic’s findings relate to lattice‑based cryptography, the class of algorithms being adopted to replace RSA in anticipation of quantum computers. While the new method can solve certain mathematical problems underlying the ML‑KEM and ML‑DSA standards faster than previous attacks, it requires key sizes far larger than those used in real‑world deployments and computational resources described as “galactic.” Independent cryptographers and the Cryptography Incident Review Group agree that the attack is far beyond practical reach, meaning current communications, financial systems, and cryptocurrencies such as Bitcoin and Ethereum remain secure. The announcement eases market concerns that a sudden break in post‑quantum encryption could disrupt digital infrastructure, but it also highlights ongoing research into the long‑term robustness of structured lattices. Observers will watch for further academic analysis and any future refinements that might reduce the computational gap.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Anthropic discovered an algorithm that can solve some of the math problems behind ML‑KEM and ML‑DSA faster than previously known methods, but only for very large key sizes",
+     "source": 1,
+     "quote": "Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic says the results have no practical, real‑world consequences for today’s security systems",
+     "source": 1,
+     "quote": "“The results do not have practical, real‑world consequences for today’s security systems,” the company said.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Independent experts describe the computational requirements of the new attack as “galactic” and far beyond practical reach",
+     "source": 2,
+     "quote": "The independent Cryptography Incident Review Group described the computational requirements as “galactic.” Even 21000 quantum operations would fall well short of what's needed to attack the weakest standardized configurations using Anthropic's method.",
+     "status": "verified",
+     "corroborated_by": [
+      "technologyreview.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "MIT Tech Review",
+     "owner": "technologyreview.com",
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "published": "Tue, 01 Dec 2026 10:25:16 +0000",
+     "published_iso": "2026-12-01T10:25:16+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+     "published": "Tue, 01 Dec 2026 17:00:54 +0000",
+     "published_iso": "2026-12-01T17:00:54+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+    "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: decrypt.co, technologyreview.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-01-anthropic-ai-research-reveals-significant-post-quantum-crypt-559f6",
+    "date": "2026-12-01",
+    "label": "Well-sourced",
+    "score": 59
+   }
+  },
+  {
+   "id": "2026-12-02-fbi-warns-u-s-tech-startups-of-cryptocurrency-investment-sca-2e9b9",
+   "date": "2026-12-02",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "FBI warns U.S. tech startups of cryptocurrency investment scams posing as European VCs",
+   "in_brief": "The FBI announced that criminals are impersonating European venture capitalists to lure U.S. technology startups into fraudulent investment deals and steal cryptocurrency. The scheme involves unsolicited emails, lengthy negotiations, and requests for private keys or crypto transfers as proof of funds.",
+   "so_what": "The fraud targets early‑stage companies seeking capital, exploiting the high demand for venture funding and the growing use of cryptocurrency in transactions. By masquerading as legitimate investors and even arranging in‑person meetings in cities such as Amsterdam or Barcelona, the scammers build credibility before demanding proof of crypto holdings—often at least 10% of the proposed investment—and then exfiltrate the assets. The FBI’s alert highlights specific red flags, including requests for private keys, escrow‑type justifications, and unusually generous terms paid only in crypto. Startups that ignore these warnings risk losing significant capital and operational funds. Ongoing monitoring of investor communications, verification through independent third parties, and prompt reporting to the Internet Crime Complaint Center (IC3) are essential to mitigate further losses.",
+   "what_to_do": "1. Verify any investor’s identity through an independent third‑party service before sharing information or meeting in person. 2. Never provide private keys, transfer cryptocurrency, or connect your wallet to unknown sites as proof of funds. 3. Report suspected scams to the FBI’s Internet Crime Complaint Center (IC3) with all relevant communications and transaction details.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Criminals are posing as European venture capitalists to target U.S. technology startups and steal cryptocurrency.",
+     "source": 1,
+     "quote": "FBI warns of scammers impersonating European venture capitalists...the main goal of this investment fraud scheme is to steal victims' cryptocurrency.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Scammers request startups to prove they hold cryptocurrency worth at least 10% of the proposed investment, often by providing private keys.",
+     "source": 2,
+     "quote": "The scammers typically ask startups to show they hold cryptocurrency worth at least 10% of the proposed investment as collateral...the criminal actors direct the victim to provide their private keys, transfer the cryptocurrency to a wallet controlled by the criminal actors",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The FBI advises startups to use independent third parties to confirm investor identity and to avoid providing private keys or transferring cryptocurrency.",
+     "source": 1,
+     "quote": "To defend against such fraud schemes, American startups should use independent third parties to confirm the investors' identity...The FBI also advised against providing private keys or transferring cryptocurrency to prove the company has funds",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+     "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+     "published_iso": "2026-12-02T10:16:28+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/",
+     "published": "Wed, 02 Dec 2026 09:56:51 +0000",
+     "published_iso": "2026-12-02T09:56:51+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+    "https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.ic3.gov/PSA/2026/PSA261201",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.ic3.gov/PSA/2026/PSA261201"
+    }
+   ],
+   "truth": {
+    "total": 70,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, helpnetsecurity.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 543,
+  "stories_considered": 15,
+  "published": 11,
+  "outlets": 35
+ }
+}

@@ -8933,5 +8933,159 @@
    "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
    "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
   ]
+ },
+ {
+  "id": "2026-12-02-canadian-government-reports-ai-assisted-cyberattack-and-data-0d24d",
+  "date": "2026-12-02",
+  "section": "threat",
+  "headline": "Canadian government reports AI‑assisted cyberattack and data theft",
+  "label": "Well-sourced",
+  "score": 65,
+  "also_covered_urls": [
+   "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+   "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+   "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+   "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+  ]
+ },
+ {
+  "id": "2026-12-02-canada-s-export-permit-system-breached-in-ai-enabled-cyberat-5e338",
+  "date": "2026-12-02",
+  "section": "threat",
+  "headline": "Canada’s export permit system breached in AI‑enabled cyberattack",
+  "label": "Well-sourced",
+  "score": 69,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+   "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+   "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+  ]
+ },
+ {
+  "id": "2026-12-02-docker-sandboxes-vulnerability-cve-2026-136998-allows-api-ke-5d2a4",
+  "date": "2026-12-02",
+  "section": "threat",
+  "headline": "Docker Sandboxes vulnerability (CVE‑2026‑136998) allows API key leakage via malicious kit updates",
+  "label": "Well-sourced",
+  "score": 55,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+  ]
+ },
+ {
+  "id": "2026-12-02-google-adds-opt-out-setting-for-ai-training-while-keeping-se-366b7",
+  "date": "2026-12-02",
+  "section": "ai",
+  "headline": "Google adds opt‑out setting for AI training while keeping search history active",
+  "label": "Confirmed",
+  "score": 87,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
+   "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/"
+  ]
+ },
+ {
+  "id": "2026-12-02-anthropic-ai-model-uncovers-theoretical-flaws-in-post-quantu-ad07d",
+  "date": "2026-12-02",
+  "section": "ai",
+  "headline": "Anthropic AI model uncovers theoretical flaws in post‑quantum lattice encryption",
+  "label": "Well-sourced",
+  "score": 60,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
+   "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking"
+  ]
+ },
+ {
+  "id": "2026-12-02-amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-ai-edac8",
+  "date": "2026-12-02",
+  "section": "ai",
+  "headline": "Amazon launches Ergo, a 1.1‑trillion‑parameter open‑weight AI model",
+  "label": "Well-sourced",
+  "score": 70,
+  "also_covered_urls": [
+   "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+   "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "https://www.aboutamazon.com/amazon-ergo",
+   "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+   "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs"
+  ]
+ },
+ {
+  "id": "2026-12-02-princeton-team-creates-3d-computer-using-living-brain-cells-c3da0",
+  "date": "2026-12-02",
+  "section": "science",
+  "headline": "Princeton team creates 3D computer using living brain cells",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://www.nature.com/articles/d41586-026-03514-0",
+   "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+  ]
+ },
+ {
+  "id": "2026-12-02-hera-spacecraft-images-impact-crater-on-dimorphos-after-dart-1a879",
+  "date": "2026-12-02",
+  "section": "science",
+  "headline": "Hera spacecraft images impact crater on Dimorphos after DART mission",
+  "label": "Well-sourced",
+  "score": 59,
+  "also_covered_urls": [
+   "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+   "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+  ]
+ },
+ {
+  "id": "2026-12-02-warren-buffett-96-dies-leaders-and-family-issue-tributes-and-a0ebf",
+  "date": "2026-12-02",
+  "section": "money",
+  "headline": "Warren Buffett, 96, dies; leaders and family issue tributes and pledges",
+  "label": "Developing",
+  "score": 48,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+   "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+  ]
+ },
+ {
+  "id": "2026-12-02-anthropic-reports-theoretical-lattice-cryptography-breakthro-79931",
+  "date": "2026-12-02",
+  "section": "money",
+  "headline": "Anthropic reports theoretical lattice cryptography breakthrough with no immediate security impact",
+  "label": "Well-sourced",
+  "score": 57,
+  "also_covered_urls": [
+   "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+   "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography"
+  ]
+ },
+ {
+  "id": "2026-12-02-fbi-warns-u-s-tech-startups-of-cryptocurrency-investment-sca-2e9b9",
+  "date": "2026-12-02",
+  "section": "scam",
+  "headline": "FBI warns U.S. tech startups of cryptocurrency investment scams posing as European VCs",
+  "label": "Well-sourced",
+  "score": 70,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/"
+  ]
  }
 ]
