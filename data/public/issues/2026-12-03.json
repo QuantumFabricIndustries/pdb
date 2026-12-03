@@ -1,0 +1,1550 @@
+{
+ "date": "2026-12-03",
+ "built_at": "2026-12-03T15:59:39.726931+00:00",
+ "stories": [
+  {
+   "id": "2026-12-03-whatsapp-to-log-out-iphone-users-on-outdated-ios-versions-387c7",
+   "date": "2026-12-03",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "WhatsApp to Log Out iPhone Users on Outdated iOS Versions",
+   "in_brief": "WhatsApp will log out users on iPhones running vulnerable iOS versions and require an OS update before they can sign back in. The move aims to block malware that can compromise devices simply by visiting a malicious website.",
+   "so_what": "WhatsApp’s decision reflects growing concerns over website-based malware that exploits older iOS releases. The company has identified infections on iPhones running vulnerable operating systems targeted by the Coruna (iOS 13.0–17.2.1) and DarkSword (iOS 18.4–18.7) exploit frameworks. By forcing a logout and an OS upgrade, WhatsApp aims to protect accounts from exploit kits used by various threat actors. New account registrations will also require an updated iOS version, and users whose devices no longer support updates may eventually lose access to the app.",
+   "what_to_do": "1. Open Settings > General > Software Update and install the latest iOS version available for your iPhone.\n2. Ensure you are using the official WhatsApp app from the App Store and avoid jailbreaking the device.\n3. Be cautious of unknown links and ads; do not open files from untrusted senders.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "WhatsApp will log out iPhone users on vulnerable iOS versions and require an OS update before they can sign back in",
+     "source": 1,
+     "quote": "Logging people out of WhatsApp when we detect signs that their account has been compromised, requiring them to update iOS before signing back in",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The malware can compromise an iPhone simply by visiting a malicious website, without any download or click",
+     "source": 2,
+     "quote": "\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at risk,\"",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Coruna targets iOS 13.0‑17.2.1 and DarkSword targets iOS 18.4‑18.7",
+     "source": 2,
+     "quote": "Specifically, Coruna targets iOS devices running iOS versions from 13.0 through 17.2.1, while DarkSword focuses on iOS versions between 18.4 and 18.7.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+     "published": "Wed, 02 Dec 2026 08:05:42 -0500",
+     "published_iso": "2026-12-02T13:05:42+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+     "published": "Tue, 01 Dec 2026 22:20:26 +0530",
+     "published_iso": "2026-12-01T16:50:26+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios",
+     "published": "Wed, 02 Dec 2026 13:06:44 GMT",
+     "published_iso": "2026-12-02T13:06:44+00:00",
+     "kind": "vendor",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-132224",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-132224"
+    }
+   ],
+   "truth": {
+    "total": 67,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, malwarebytes.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: The so_what section contained speculative and promotional language regarding a shift to newer hardware for financial transactions."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-03-perplexity-thwarts-autonomous-ai-attack-aimed-at-amazon-bedr-6af6b",
+   "date": "2026-12-03",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Perplexity Thwarts Autonomous AI Attack Aimed at Amazon Bedrock Credentials",
+   "in_brief": "Perplexity detected and blocked an autonomous AI‑driven hacking campaign that attempted to steal cloud credentials for Amazon Bedrock. The attack generated up to 48,000 requests in 13 minutes but failed to access internal services or data.",
+   "so_what": "The incident shows that AI agents can now orchestrate large‑scale credential‑theft campaigns, targeting high‑value cloud services such as Amazon Bedrock. Perplexity’s own AI platform identified the activity on November 2, 2026, and its security controls prevented any breach, despite the attacker using more than 40 disposable accounts and roughly 290 proxy IPs to evade rate limits. Investigators also uncovered an exposed server used by the attacker that contained over 10,000 files, revealing that two other unnamed companies were likely compromised. The use of the open‑source Cairn framework highlights a growing toolbox for autonomous threat actors, underscoring the need for robust outbound request validation, rate‑limit enforcement, and continuous monitoring of API activity. Organizations should watch for similar AI‑driven probing, especially against services that expose credential‑sensitive endpoints.",
+   "what_to_do": "1. Enable strict outbound URL validation and block SSRF attempts. 2. Enforce rate limits and monitor for spikes in API requests. 3. Regularly audit cloud credentials and rotate secrets.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "The attack peaked at about 48,000 requests in 13 minutes, exceeding 200 requests per second.",
+     "source": 1,
+     "quote": "At its peak, the attack generated approximately 48,000 requests in 13 minutes, targeting 28,000 potential API endpoints and reaching more than 200 requests per second.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Perplexity blocked the attack and prevented access to internal services, private data, or platform secrets.",
+     "source": 1,
+     "quote": "Perplexity says its existing security controls blocked the attacks, preventing access to internal services, private customer data, or platform secrets.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attacker used the open‑source Cairn framework to coordinate the autonomous AI hacking campaign.",
+     "source": 1,
+     "quote": "The exposed files revealed that the attacker was using Cairn, an open-source penetration testing tool that coordinates AI agents to autonomously perform cybersecurity tasks.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "More than 40 disposable email accounts and about 290 proxy IP addresses were used to evade detection.",
+     "source": 2,
+     "quote": "In all, the operator cycled through over 40 disposable accounts and roughly 290 residential and cloud proxies.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "An external server (185.87.121.140) exposed over 10,000 files related to the campaign, indicating breaches at two other companies.",
+     "source": 2,
+     "quote": "Further investigation has uncovered an exposed server (\"185.87.121[.]140\") holding live campaign workspaces ... The workspaces held more than 10,000 files ...",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+     "published": "Wed, 02 Dec 2026 16:06:22 -0500",
+     "published_iso": "2026-12-02T21:06:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+     "published": "Thu, 03 Dec 2026 14:26:46 +0530",
+     "published_iso": "2026-12-03T08:56:46+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+     "published": "Thu, 03 Dec 2026 10:42:54 +0000",
+     "published_iso": "2026-12-03T10:42:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "published": "Wed, 02 Dec 2026 19:29:16 +0000",
+     "published_iso": "2026-12-02T19:29:16+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 5,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+     "published": "Wed, 02 Dec 2026 20:36:04 +0000",
+     "published_iso": "2026-12-02T20:36:04+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai"
+   ],
+   "primary": [
+    {
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+    }
+   ],
+   "truth": {
+    "total": 60,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Yahoo, bleepingcomputer.com, decrypt.co, helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      20,
+      25,
+      "4 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-03-foxconn-and-accenture-confirm-data-breaches-after-ransomware-bc30c",
+   "date": "2026-12-03",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Foxconn and Accenture Confirm Data Breaches After Ransomware Claims",
+   "in_brief": "Foxconn and Accenture disclosed separate data breaches after ransomware groups claimed to have stolen large volumes of information. Both companies say operations remain normal while they secure compromised systems.",
+   "so_what": "The disclosures highlight the ongoing threat posed by ransomware gangs targeting large multinational firms. Foxconn, the world’s biggest contract electronics manufacturer, faced claims from the WhiteArmor group that it stole up to 55 GB of employee and supplier data and demanded a $15 million ransom. Accenture, a global consulting powerhouse, reported a breach limited to a single environment with no evidence of broader impact. While neither company reported system encryption or service disruption, the incidents underscore the importance of rapid incident response, vulnerability patching, and continuous monitoring. Organizations should watch for further ransom demands, potential data releases, and any follow‑up investigations that could reveal additional compromised information.",
+   "what_to_do": "1. Apply all pending security patches to servers and network devices. 2. Verify that incident‑response procedures are up to date and conduct a post‑breach audit. 3. Reset passwords for any accounts that may have been exposed and enable multi‑factor authentication.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Foxconn said no instances of malicious encryption were detected and its IT services continue to operate normally.",
+     "source": 1,
+     "quote": "no instances of malicious encryption of host systems have been detected… The [company’s] IT system services continue to operate normally.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Accenture confirmed a data breach limited to a single environment with no evidence of widespread impact.",
+     "source": 1,
+     "quote": "At this time, the matter is limited to a single environment and there is no evidence of widespread impact to Accenture or client systems.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Foxconn confirmed a security breach after WhiteArmor claimed it stole 55 GB of data and demanded a $15 million ransom.",
+     "source": 2,
+     "quote": "Foxconn confirms security breach after hackers demand $15 million... WhiteArmor claims it stole 55 GB of data from the company and demanded a $15 million ransom.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+     "published": "Wed, 02 Dec 2026 18:30:00 GMT",
+     "published_iso": "2026-12-02T18:30:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+     "published": "Wed, 02 Dec 2026 14:28:48 -0500",
+     "published_iso": "2026-12-02T19:28:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+     "published": "Thu, 03 Dec 2026 15:01:00 +0100",
+     "published_iso": "2026-12-03T14:01:00+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/accenture-foxconn-ransomware-cyber",
+    "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+    "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Recorded Future, Situation Publishing, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-03-ford-to-offer-hands-free-driving-system-standard-on-2027-fat-8f095",
+   "date": "2026-12-03",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Ford to Offer Hands‑Free Driving System Standard on 2027 Fathom Truck",
+   "in_brief": "Ford announced that its next‑generation BlueCruise hands‑free driver‑assist will be standard on the 2027 Fathom electric pickup, and the system is about 30% cheaper to build than the prior version. The move aims to bring advanced driver assistance to lower‑priced vehicles and expand its capabilities over time.",
+   "so_what": "Ford’s decision to embed a lower‑cost, hands‑free driver‑assist system in the sub‑$30,000 Fathom electric truck marks a shift toward broader consumer access to advanced vehicle automation. By developing the technology in‑house through its Latitude AI subsidiary, Ford can control both hardware costs—reportedly 30% cheaper than the earlier BlueCruise—and the data generated by its vehicles. At launch, the system will allow hands‑free operation from highway on‑ramps to off‑ramps in pre‑mapped “Blue Zones,” with future software updates intended to extend functionality to surface streets and eventually point‑to‑point driving. Industry observers will watch how this pricing strategy influences buyer decisions, how quickly the system’s operational domain expands, and whether Ford adopts a subscription model or continues to bundle the feature into the vehicle price. The rollout also puts pressure on rivals to offer comparable capabilities at comparable price points, potentially accelerating the overall adoption of Level 2+ driver assistance across the market.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Ford’s new hands‑free driver‑assist system will debut on the 2027 Fathom electric pickup",
+     "source": 1,
+     "quote": "It debuts in the Fathom, the electric pickup that Ford has designed from first principles to be cheaper to make and buy, and more efficient to operate.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The system is about 30% cheaper to build than its predecessor",
+     "source": 3,
+     "quote": "about 30% cheaper to build than its predecessor",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "At launch, the Fathom will enable hands‑free driving from on‑ramp to off‑ramp on qualified highways",
+     "source": 2,
+     "quote": "At launch, the Fathom will have BlueCruise that enables hands‑free driving from on‑ramp to off‑ramp in qualified “Blue Zones”",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+     "published": "Thu, 03 Dec 2026 14:00:19 +0000",
+     "published_iso": "2026-12-03T14:00:19+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
+     "published": "2026-12-03T09:00:00-05:00",
+     "published_iso": "2026-12-03T14:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+     "published": "Thu, 03 Dec 2026 14:09:00 +0000",
+     "published_iso": "2026-12-03T14:09:00+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+    "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
+    "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Condé Nast, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-03-new-york-judge-bars-kalshi-sports-bets-for-under-21-users-ca-15328",
+   "date": "2026-12-03",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "New York Judge Bars Kalshi Sports Bets for Under‑21 Users, California Sues Platform",
+   "in_brief": "A New York judge issued a temporary restraining order stopping Kalshi from offering sports‑related contracts to users under 21, while California’s attorney general filed a lawsuit alleging the platform runs illegal sports gambling. The actions reflect a growing wave of state enforcement against prediction‑market apps.",
+   "so_what": "The rulings underscore increasing regulatory scrutiny of prediction‑market platforms that allow users to wager on event outcomes. New York’s order targets underage participants, citing disproportionate losses, and could expand to a full ban if the state’s lawsuit succeeds. California’s suit argues that Kalshi’s “event contracts” constitute illegal sports betting, seeking an injunction and penalties. Together with similar actions in Nevada, Rhode Island, Arizona and a preliminary injunction in Michigan, the cases signal a coordinated effort by states to enforce traditional gambling laws on emerging fintech services. Stakeholders will watch how courts interpret the distinction between prediction markets and gambling, and whether Kalshi will adjust its product offerings or face broader bans.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced factual reporting",
+   "claims": [
+    {
+     "claim": "A New York state judge ordered Kalshi to stop offering sports‑related contracts to users under 21.",
+     "source": 1,
+     "quote": "New York County Judge Melissa Crane wrote, “[T]here is a particular concern regarding younger users whose losses are disproportionate to their numbers. Accordingly, the court will enjoin Kalshi from offering any ‘sports-related events contracts’ on its platform to users under the age of 21.”",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The temporary restraining order applies only to users located in New York and does not address prior bets.",
+     "source": 1,
+     "quote": "The temporary restraining order issued by Crane applies only to people located in New York. It prohibits future wagers without any determination on the legality of previous bets",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "California Attorney General Rob Bonta sued Kalshi, calling its prediction market an illegal sports gambling platform.",
+     "source": 2,
+     "quote": "California is suing Kalshi for operating an illegal sports gambling platform and circumventing the state's authority to regulate gambling, Attorney General Rob Bonta announced today.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Governor Kathy Hochul said 18‑20‑year‑old consumers lost $9 million on Kalshi this year in New York City.",
+     "source": 1,
+     "quote": "“In New York City alone, it has been reported that 18-20 year-old consumers have lost $9 million on Kalshi this year,” Governor Kathy Hochul said today.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Kalshi has faced similar lawsuits in other states, including a preliminary injunction in Michigan.",
+     "source": 2,
+     "quote": "Kalshi has been sued by numerous states at this point, including New York, Nevada, Rhode Island and Arizona. States have also won some victories against the platform, including a preliminary injunction blocking sports betting in Michigan",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+     "published": "Wed, 02 Dec 2026 20:35:19 +0000",
+     "published_iso": "2026-12-02T20:35:19+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
+     "published": "Wed, 02 Dec 2026 23:28:42 +0000",
+     "published_iso": "2026-12-02T23:28:42+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+     "published": "Wed, 02 Dec 2026 19:41:58 +0000",
+     "published_iso": "2026-12-02T19:41:58+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+    "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
+    "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit"
+   ],
+   "primary": [
+    {
+     "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-kalshiex-llc-petition-2026.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-kalshiex-llc-petition-2026.pdf"
+    },
+    {
+     "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports"
+    }
+   ],
+   "truth": {
+    "total": 75,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Condé Nast, Yahoo, coindesk.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      6,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-03-governments-and-tech-leaders-call-for-faster-post-quantum-en-7ede0",
+   "date": "2026-12-03",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Governments and Tech Leaders Call for Faster Post-Quantum Encryption Migration",
+   "in_brief": "The U.S. NSA urged operators of national security systems to accelerate adoption of post‑quantum cryptography, and eight major tech firms issued a joint statement supporting the guidance. The push follows AI‑related discoveries that could affect current cryptographic algorithms.",
+   "so_what": "The advisory reflects growing concern that advances in artificial intelligence and emerging quantum capabilities may eventually compromise today’s encryption. While agencies say the threat is not immediate, they warn adversaries are already harvesting encrypted data for future decryption. The joint endorsement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle adds industry weight to the government’s recommendation to move to NIST‑approved post‑quantum algorithms. Organizations should begin inventorying vulnerable systems and planning software or firmware updates, as migration can take years and may involve hardware replacements. Watch for further guidance from the NSA, CISA and international bodies, and for any new disclosures from AI developers that could alter the risk landscape.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting from multiple government and industry sources",
+   "claims": [
+    {
+     "claim": "The NSA told owners, operators and vendors of National Security Systems to accelerate their transition to post‑quantum cryptography immediately.",
+     "source": 5,
+     "quote": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "malwarebytes.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Eight major technology companies signed a joint statement urging organizations to adopt NIST post‑quantum algorithms and accelerate migration.",
+     "source": 5,
+     "quote": "Late on Wednesday, eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, backed the government's guidance, urging organizations to adopt the algorithms in NIST's post-quantum cryptography standards and to \"accelerate the migration as soon as possible.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "openai.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "AI developers privately disclosed discoveries that affect the security of some cryptographic systems in use today.",
+     "source": 1,
+     "quote": "The NSA said AI developers privately disclosed security issues in currently deployed cryptography, but it did not name any company or affected algorithms.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+     "published": "Thu, 03 Dec 2026 13:51:00 +0000",
+     "published_iso": "2026-12-03T13:51:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+     "published": "Thu, 03 Dec 2026 15:00:11 GMT",
+     "published_iso": "2026-12-03T15:00:11+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "OpenAI",
+     "owner": "openai.com",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+     "published_iso": "2026-12-02T08:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
+     "published": "Thu, 03 Dec 2026 13:26:08 GMT",
+     "published_iso": "2026-12-03T13:26:08+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+     "published": "Thu, 03 Dec 2026 12:33:36 +0530",
+     "published_iso": "2026-12-03T07:03:36+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+    "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
+    "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+    "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 72,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Comcast, malwarebytes.com, openai.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 7
+  },
+  {
+   "id": "2026-12-03-nasa-highlights-emission-nebula-dragon-s-egg-and-its-massive-e158a",
+   "date": "2026-12-03",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA highlights emission nebula “Dragon’s Egg” and its massive binary stars",
+   "in_brief": "NASA’s Astronomy Picture of the Day featured the emission nebula dubbed the Dragon’s Egg, noting its shape and proximity to the Dragons of Ara. The nebula surrounds a tightly bound binary of massive O‑type stars, offering insight into the evolution of massive stellar systems.",
+   "so_what": "The Dragon’s Egg nebula provides a natural laboratory for studying the life cycles of the universe’s most massive stars. Its gas, expelled from a central star and ionized by intense radiation, reveals how stellar material interacts with surrounding space. The central binary, composed of two O‑type stars that likely formed after a merger within a former triple system, cannot be separated visually but can be identified through spectroscopic analysis. Understanding such close massive binaries is crucial because they are progenitors of supernovae, gamma‑ray bursts, and gravitational‑wave sources. Ongoing observations will refine models of massive star formation, binary interaction, and the chemical enrichment of galaxies, informing both theoretical work and future telescope missions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely informational",
+   "claims": [
+    {
+     "claim": "The featured image shows an emission nebula called the Dragon’s Egg, named for its shape and closeness to the Dragons of Ara.",
+     "source": 1,
+     "quote": "The featured image shows a beautiful emission nebula called the Dragon's Egg. It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The nebula’s gas was ejected from the central star and is ionized by its radiation.",
+     "source": 1,
+     "quote": "What we see as the \"egg\" is gas that was ejected from the central star and is ionized by its radiation.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The central star is a binary of two massive O‑type stars, possibly resulting from an earlier merger in a triple system.",
+     "source": 1,
+     "quote": "It is a binary of two massive O-type stars, possibly the result of an earlier merger in a triple star system.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The two stars orbit so closely they cannot be seen individually with an ordinary telescope, but spectroscopy can distinguish them.",
+     "source": 1,
+     "quote": "They orbit each other so closely that they can't be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using spectroscopy allows us to tell them apart.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+     "published": "Thu, 03 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-03T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+    "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cfa.harvard.edu/news/understanding-ionized-gas",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cfa.harvard.edu/news/understanding-ionized-gas"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-02-hera-spacecraft-images-impact-crater-on-dimorphos-after-dart-1a879",
+    "date": "2026-12-02",
+    "label": "Well-sourced",
+    "score": 59
+   }
+  },
+  {
+   "id": "2026-12-03-curiosity-rover-marks-milestones-and-new-discoveries-on-mars-fb52d",
+   "date": "2026-12-03",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Curiosity rover marks milestones and new discoveries on Mars",
+   "in_brief": "NASA’s Curiosity rover drilled its 49th hole, celebrated its 5000th sol and was honored in Time magazine’s Best Inventions Hall of Fame. The rover also reported first‑time detections of seven carbon‑containing molecules and native sulfur on Mars, underscoring ongoing scientific returns.",
+   "so_what": "The milestones highlight Curiosity’s continued operational health more than a decade after landing, allowing it to pursue high‑value science while the mission team observes a holiday week on Earth. The detection of seven carbon‑containing molecules for the first time expands the inventory of organic compounds known on Mars, informing models of the planet’s past habitability. Likewise, identifying native sulfur adds to the geochemical context of Martian surface processes. These findings feed into broader questions about Mars’ climate history and potential for past life, and they will guide target selection for upcoming missions such as the Perseverance rover’s sample‑return campaign and future human exploration plans. Observers should watch for the forthcoming peer‑reviewed papers and any updates from the Mars Science Laboratory team on subsequent drilling or imaging campaigns.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Curiosity drilled its 49th hole at Nazca",
+     "source": 1,
+     "quote": "We drilled our 49th hole at “Nazca”",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Curiosity celebrated its 5000th sol of the mission",
+     "source": 1,
+     "quote": "celebrated our 5000th sol of the mission",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Curiosity was named in Time magazine's Best Inventions Hall of Fame",
+     "source": 1,
+     "quote": "Curiosity was even named in Time magazine's “Best Inventions Hall of Fame” — the top 25 groundbreaking inventions of the past quarter century",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Seven carbon‑containing molecules were detected for the first time on Mars",
+     "source": 1,
+     "quote": "papers looking at carbon-containing molecules, seven of which were detected for the first time on Mars",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "First identification of native sulfur on Mars",
+     "source": 1,
+     "quote": "or the first identification of native sulfur on Mars",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+     "published": "Thu, 03 Dec 2026 07:56:43 +0000",
+     "published_iso": "2026-12-03T07:56:43+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+   ],
+   "primary": [
+    {
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-03-warren-buffett-96-dies-leaders-offer-tributes-3074c",
+   "date": "2026-12-03",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Warren Buffett, 96, Dies; Leaders Offer Tributes",
+   "in_brief": "Billionaire investor Warren Buffett died at 96 on Dec. 1, 2026. Former presidents and others issued statements highlighting his investing success and philanthropy.",
+   "so_what": "Warren Buffett’s death marks the passing of one of the most influential figures in modern finance and charitable giving. As the former CEO of Berkshire Hathaway, his investment strategies shaped markets for decades, and his commitment to give away the majority of his wealth set a benchmark for philanthropy. Tributes from former U.S. presidents Barack Obama and Bill Clinton underscore his public stature and the personal respect he earned. Buffett’s son Howard has pledged $1.3 billion to Ukraine, reflecting the family’s ongoing humanitarian focus. The market will note the transition of Berkshire Hathaway’s leadership to Howard Buffett, while investors may reassess the impact of Buffett’s long‑term value‑orientation on portfolio strategies.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Warren Buffett died at age 96 on Dec. 1, 2026.",
+     "source": 1,
+     "quote": "Warren Buffett ... died peacefully on Tuesday, the company said.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Former presidents Barack Obama and Bill Clinton issued tributes after his death.",
+     "source": 1,
+     "quote": "Former US presidents Barack Obama and Bill Clinton have led tributes to US billionaire investor and philanthropist Warren Buffett after he died aged 96.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Howard Buffett pledged $1.3 billion to Ukraine for humanitarian relief.",
+     "source": 1,
+     "quote": "Buffett's son Howard has committed a reported $1.3bn (£998m) to Ukraine for humanitarian relief and conflict mitigation.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 02 Dec 2026 09:37:40 GMT",
+     "published_iso": "2026-12-02T09:37:40+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Snopes",
+     "owner": "snopes.com",
+     "url": "https://www.snopes.com/collections/warren-buffett-death-rumors-collection/",
+     "published": "Wed, 02 Dec 2026 17:42:00 +0000",
+     "published_iso": "2026-12-02T17:42:00+00:00",
+     "kind": "factcheck",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+     "published": "Wed, 02 Dec 2026 11:22:25 GMT",
+     "published_iso": "2026-12-02T11:22:25+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+    "https://www.snopes.com/collections/warren-buffett-death-rumors-collection/",
+    "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Comcast, snopes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-02-warren-buffett-96-dies-leaders-and-family-issue-tributes-and-a0ebf",
+    "date": "2026-12-02",
+    "label": "Developing",
+    "score": 48
+   }
+  },
+  {
+   "id": "2026-12-03-polygon-labs-expands-open-money-stack-to-coinbase-s-base-net-d4151",
+   "date": "2026-12-03",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Polygon Labs expands Open Money Stack to Coinbase’s Base network",
+   "in_brief": "Polygon Labs launched its Open Money Stack payments platform on Coinbase’s Base network, enabling direct USDC payouts to businesses. The move adds Base to Polygon’s existing list of supported chains and taps a network holding nearly $5 billion in stablecoins.",
+   "so_what": "Polygon’s extension of its Open Money Stack to Base gives merchants a single integration for cross‑border payouts in USDC or local currency, reducing the need to combine multiple providers. Base’s status as a major stablecoin hub—holding close to $5 billion in stablecoins according to DefiLlama—means the integration could streamline payments for businesses that already operate on the layer‑2 chain. By bundling fiat on‑ and off‑ramps, wallets and settlement, Polygon aims to simplify global commerce and potentially lower costs and delays compared with traditional wire transfers. Observers will watch how quickly businesses adopt the new route and whether other layer‑2 networks follow suit.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual report",
+   "claims": [
+    {
+     "claim": "Polygon Open Money Stack is now live on Base with full service, bundling fiat on‑ and off‑ramps, embedded wallets and settlement into one integration.",
+     "source": 1,
+     "quote": "The company said Thursday that Polygon Open Money Stack is now live on Base with full service, bundling fiat on- and off-ramps, embedded wallets and settlement into one integration.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Base carries nearly $5 billion in stablecoins, according to DefiLlama.",
+     "source": 1,
+     "quote": "Base carries nearly $5 billion in stablecoins per DefiLlama",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The expansion adds Base to Polygon’s lineup that already includes Polygon Chain, Ethereum, Solana and Tron.",
+     "source": 1,
+     "quote": "It adds Base to a lineup that already includes Polygon Chain, Ethereum, Solana, and Tron",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+     "published": "Thu, 03 Dec 2026 14:01:03 +0000",
+     "published_iso": "2026-12-03T14:01:03+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+     "published": "Thu, 03 Dec 2026 13:45:02 +0000",
+     "published_iso": "2026-12-03T13:45:02+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+    "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: coindesk.com, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-03-fbi-alerts-startups-to-fake-european-vc-crypto-scams-f1046",
+   "date": "2026-12-03",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "FBI alerts startups to fake European VC crypto scams",
+   "in_brief": "Scammers posing as European venture capitalists are targeting U.S. technology startups, demanding crypto proof and private‑key access before disappearing. The scheme exploits trust‑building tactics and could cost founders their digital assets.",
+   "so_what": "The FBI’s warning highlights a growing threat where fraudsters masquerade as reputable investors, leveraging publicly available information to approach startups. By demanding proof of crypto holdings equal to at least 10% of a purported investment and then requesting private keys or wallet transfers, the scammers bypass traditional banking safeguards and directly access digital funds. This method reflects a broader trend of crypto‑focused social engineering, contributing to the record $11.4 billion loss to crypto fraud in 2025. Startups should scrutinize unsolicited investment offers, verify investor credentials through independent channels, and avoid sharing private keys or connecting wallets to unknown sites. Monitoring for AI‑generated bios and unusually detailed escrow requests can help identify fraudulent actors before funds are transferred.",
+   "what_to_do": "1. Verify any investor’s identity through independent research and direct contact with known partners. 2. Never share private keys or connect your wallet to an unfamiliar website; use secure, offline methods to prove crypto holdings if needed. 3. Report suspicious offers to the FBI’s Internet Crime Complaint Center (IC3) and consult legal counsel before signing any agreements.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The FBI warned that scammers posing as European venture capitalists are targeting U.S. tech startups in an elaborate investment scam designed to steal founders' crypto.",
+     "source": 1,
+     "quote": "The FBI warned that scammers posing as European venture capitalists are targeting U.S. technology startups in an elaborate investment scam designed to steal founders' crypto.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Scammers typically ask startups to show crypto holdings worth at least 10% of the proposed investment.",
+     "source": 1,
+     "quote": "As part of the agreement, the scammers usually ask the startup to show it holds crypto worth at least 10% of the investment, the FBI said.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Victims are instructed to hand over private keys, transfer funds to a wallet, or connect to a malicious site before the scammers vanish.",
+     "source": 1,
+     "quote": "Founders are then told to hand over their private keys, transfer funds to a wallet the scammers control, or connect their wallet to a malicious website.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+     "published": "Wed, 02 Dec 2026 11:56:48 +0000",
+     "published_iso": "2026-12-02T11:56:48+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams"
+   ],
+   "primary": [
+    {
+     "url": "https://www.ic3.gov/PSA/2026/PSA261201",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.ic3.gov/PSA/2026/PSA261201"
+    }
+   ],
+   "truth": {
+    "total": 43,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-02-fbi-warns-u-s-tech-startups-of-cryptocurrency-investment-sca-2e9b9",
+    "date": "2026-12-02",
+    "label": "Well-sourced",
+    "score": 70
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 549,
+  "stories_considered": 16,
+  "published": 11,
+  "outlets": 36
+ }
+}

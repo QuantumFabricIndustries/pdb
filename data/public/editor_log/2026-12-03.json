@@ -1,0 +1,175 @@
+[
+ {
+  "section": "threat",
+  "title": "WhatsApp to Log Out iPhone Users on Outdated iOS Versions",
+  "verdict": "PUBLISH",
+  "truth": 67,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: The so_what section contained speculative and promotional language regarding a shift to newer hardware for financial transactions."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Perplexity Thwarts Autonomous AI Attack Aimed at Amazon Bedrock Credentials",
+  "verdict": "PUBLISH",
+  "truth": 60,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 5
+ },
+ {
+  "section": "threat",
+  "title": "Foxconn and Accenture Confirm Data Breaches After Ransomware Claims",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Ford to Offer Hands‑Free Driving System Standard on 2027 Fathom Truck",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "New York Judge Bars Kalshi Sports Bets for Under‑21 Users, California Sues Platform",
+  "verdict": "PUBLISH",
+  "truth": 75,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Governments and Tech Leaders Call for Faster Post-Quantum Encryption Migration",
+  "verdict": "PUBLISH",
+  "truth": 72,
+  "reasons": [],
+  "edits": [],
+  "owners": 7
+ },
+ {
+  "section": "science",
+  "title": "NASA highlights emission nebula “Dragon’s Egg” and its massive binary stars",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Curiosity rover marks milestones and new discoveries on Mars",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "Warren Buffett, 96, Dies; Leaders Offer Tributes",
+  "verdict": "PUBLISH",
+  "truth": 58,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "money",
+  "title": "Polygon Labs expands Open Money Stack to Coinbase’s Base network",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Google will stop making you turn off search history to opt out of AI training",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'list' object has no attribute 'setdefault'"
+  ],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Meta Account Links Facebook, Instagram, Threads, and WhatsApp",
+  "verdict": "HOLD",
+  "truth": 31,
+  "reasons": [
+   "truth score 31 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Source states Meta Account launched in March 2026, not April 2026.",
+   "editor: Source states Meta Account replaces Accounts Center, but source date of launch is March 2026, and April is unsupported."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "FBI alerts startups to fake European VC crypto scams",
+  "verdict": "PUBLISH",
+  "truth": 43,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Video of man netting pigeons filmed in Mexico, not the UK",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word phrase from source."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "ICE’s targeted social‑media monitoring plan clarified",
+  "verdict": "HOLD",
+  "truth": 20,
+  "reasons": [
+   "truth score 20 below publish bar 35"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Video of Madrid encampment predates 2026 election, contains AI watermark",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
