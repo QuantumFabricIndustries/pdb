@@ -9235,5 +9235,159 @@
   "also_covered_urls": [
    "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams"
   ]
+ },
+ {
+  "id": "2026-12-04-chrome-to-block-ecdsa-p-256-ca-certificates-in-march-2027-29111",
+  "date": "2026-12-04",
+  "section": "threat",
+  "headline": "Chrome to block ECDSA P-256 CA certificates in March 2027",
+  "label": "Well-sourced",
+  "score": 69,
+  "also_covered_urls": [
+   "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+   "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+   "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin"
+  ]
+ },
+ {
+  "id": "2026-12-04-acronis-backup-plugins-for-cpanel-whm-and-plesk-targeted-in-d2312",
+  "date": "2026-12-04",
+  "section": "threat",
+  "headline": "Acronis Backup plugins for cPanel, WHM and Plesk targeted in active exploits",
+  "label": "Confirmed",
+  "score": 98,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
+  ]
+ },
+ {
+  "id": "2026-12-04-doordash-reports-ai-assisted-breach-that-exposed-user-contac-31ae9",
+  "date": "2026-12-04",
+  "section": "threat",
+  "headline": "DoorDash reports AI‑assisted breach that exposed user contact data",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+   "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+  ]
+ },
+ {
+  "id": "2026-12-04-nvidia-ceo-jensen-huang-testifies-before-congress-amid-scrut-993cc",
+  "date": "2026-12-04",
+  "section": "ai",
+  "headline": "Nvidia CEO Jensen Huang testifies before Congress amid scrutiny",
+  "label": "Confirmed",
+  "score": 80,
+  "also_covered_urls": [
+   "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+   "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+   "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+   "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+   "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
+  ]
+ },
+ {
+  "id": "2026-12-04-emergent-launches-ai-agent-to-create-and-manage-google-ads-c-aac0a",
+  "date": "2026-12-04",
+  "section": "ai",
+  "headline": "Emergent launches AI agent to create and manage Google Ads campaigns",
+  "label": "Developing",
+  "score": 46,
+  "also_covered_urls": [
+   "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+  ]
+ },
+ {
+  "id": "2026-12-04-nvidia-ceo-jensen-huang-acknowledges-chip-smuggling-to-china-44413",
+  "date": "2026-12-04",
+  "section": "ai",
+  "headline": "Nvidia CEO Jensen Huang acknowledges chip smuggling to China in Senate hearing",
+  "label": "Well-sourced",
+  "score": 57,
+  "also_covered_urls": [
+   "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+   "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+   "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+  ]
+ },
+ {
+  "id": "2026-12-04-nasa-finds-volunteer-tracking-networks-effective-for-artemis-4ef77",
+  "date": "2026-12-04",
+  "section": "science",
+  "headline": "NASA Finds Volunteer Tracking Networks Effective for Artemis II",
+  "label": "Confirmed",
+  "score": 83,
+  "also_covered_urls": [
+   "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html"
+  ]
+ },
+ {
+  "id": "2026-12-04-nasa-and-italy-to-provide-update-on-moon-base-plans-at-itali-fe17f",
+  "date": "2026-12-04",
+  "section": "science",
+  "headline": "NASA and Italy to Provide Update on Moon Base Plans at Italian Space Day",
+  "label": "Well-sourced",
+  "score": 59,
+  "also_covered_urls": [
+   "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+  ]
+ },
+ {
+  "id": "2026-12-04-bitcoin-drops-below-50-000-amid-ai-related-encryption-concer-7af8b",
+  "date": "2026-12-04",
+  "section": "money",
+  "headline": "Bitcoin drops below $50,000 amid AI‑related encryption concerns",
+  "label": "Developing",
+  "score": 47,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+   "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low"
+  ]
+ },
+ {
+  "id": "2026-12-04-us-november-jobs-report-shows-unexpected-loss-of-6-000-posit-844ec",
+  "date": "2026-12-04",
+  "section": "money",
+  "headline": "US November jobs report shows unexpected loss of 6,000 positions as unemployment falls to 4%",
+  "label": "Developing",
+  "score": 48,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+  ]
+ },
+ {
+  "id": "2026-12-04-eu-regulator-warns-meta-of-up-to-6-turnover-fine-over-scam-a-08cf0",
+  "date": "2026-12-04",
+  "section": "scam",
+  "headline": "EU regulator warns Meta of up to 6% turnover fine over scam ads on Facebook and Instagram",
+  "label": "Well-sourced",
+  "score": 58,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+  ]
  }
 ]

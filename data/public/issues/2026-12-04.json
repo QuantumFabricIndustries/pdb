@@ -1,0 +1,1601 @@
+{
+ "date": "2026-12-04",
+ "built_at": "2026-12-04T21:34:26.939455+00:00",
+ "stories": [
+  {
+   "id": "2026-12-04-chrome-to-block-ecdsa-p-256-ca-certificates-in-march-2027-29111",
+   "date": "2026-12-04",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Chrome to block ECDSA P-256 CA certificates in March 2027",
+   "in_brief": "Google announced Chrome will stop trusting certificates that chain to CA keys using ECDSA P-256 on March 15, 2027. Site operators must replace affected certificates and consider post‑quantum key upgrades to avoid full‑page warnings.",
+   "so_what": "The change affects a sizable portion of the web’s TLS ecosystem, with roughly a quarter of new certificates issued in November 2026 signed by P‑256 CAs. When Chrome encounters a site whose certificate chain includes such a key after the deadline, it will display a full‑page security warning, potentially disrupting user access and eroding trust. Google’s guidance urges certificate authorities, website owners, and hosting providers to issue replacement certificates that use algorithms compliant with the Commercial National Security Algorithm Suite and to migrate server keys to hybrid ML‑KEM schemes. The move accelerates the industry’s shift toward post‑quantum cryptography, aligning with U.S. government recommendations and preparing for future quantum‑computing threats. Organizations should monitor their certificate chains now, plan migrations, and test compatibility before the March cutoff to ensure uninterrupted service.",
+   "what_to_do": "1. Check your site’s certificate chain for any ECDSA P‑256 CA keys. 2. Coordinate with your certificate authority or hosting provider to acquire a replacement certificate using a non‑P‑256 algorithm. 3. Plan to migrate your server’s own keys to a hybrid ML‑KEM configuration.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual announcement",
+   "claims": [
+    {
+     "claim": "Chrome will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027.",
+     "source": 1,
+     "quote": "Chrome will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "decrypt.co",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys.",
+     "source": 1,
+     "quote": "it is estimated that 27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Google advises website operators to move their own server keys away from ECDSA P-256 and adopt hybrid ML‑KEM key agreement.",
+     "source": 4,
+     "quote": "We strongly encourage website operators to migrate their own server’s keys away from ECDSA P-256, and to adopt hybrid ML‑KEM key agreement (X25519MLKEM768) to ensure your website’s traffic is secure from emerging attacks.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "bleepingcomputer.com",
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "published": "Fri, 04 Dec 2026 20:09:20 +0000",
+     "published_iso": "2026-12-04T20:09:20+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+     "published": "Fri, 04 Dec 2026 13:09:49 -0500",
+     "published_iso": "2026-12-04T18:09:49+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+     "published": "Fri, 04 Dec 2026 15:26:39 +0530",
+     "published_iso": "2026-12-04T09:56:39+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+     "published": "Fri, 04 Dec 2026 11:43:14 +0000",
+     "published_iso": "2026-12-04T11:43:14+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+     "published": "Fri, 04 Dec 2026 16:57:10 +0000",
+     "published_iso": "2026-12-04T16:57:10+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+    "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 69,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Condé Nast, bleepingcomputer.com, decrypt.co, helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote what_to_do"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-04-acronis-backup-plugins-for-cpanel-whm-and-plesk-targeted-in-d2312",
+   "date": "2026-12-04",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Acronis Backup plugins for cPanel, WHM and Plesk targeted in active exploits",
+   "in_brief": "Acronis disclosed that its backup plugins for cPanel, WHM and Plesk are being exploited in the wild via CVE‑2026‑87887. The company and U.S. agencies urge immediate patching or downgrade to mitigate the risk.",
+   "so_what": "The vulnerability, tracked as CVE‑2026‑87887, allows unauthenticated remote attackers to obtain sensitive information from web‑hosting control panels, a common vector for cyber‑crime. Because the flaw affects widely used backup extensions, exploitation could expose client data across many hosting providers and managed service environments. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added the issue to its Known Exploited Vulnerabilities catalog and mandated federal agencies to remediate by Dec. 17 under Binding Operational Directive 26‑04, while also urging the private sector to act quickly. Acronis has released hotfixes for the affected versions and recommends checking backup configurations for signs of compromise. Ongoing monitoring of CISA advisories and Acronis updates will be essential as additional patches are prepared for newer builds.",
+   "what_to_do": "1. Apply the hotfix: update cPanel/WHM plugin to version 1.9.3.1031 and Plesk extension to 1.8.12‑659. 2. If running version 1.9.4, downgrade to 1.9.3 using the provided rpm command. 3. Review backup plans and pre/post‑command settings for unexpected changes.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based advisory without promotional language",
+   "claims": [
+    {
+     "claim": "Acronis Backup plugins for cPanel, WHM and Plesk are being exploited in the wild.",
+     "source": 1,
+     "quote": "\"Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,\" Acronis warned.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The vulnerability (CVE‑2026‑87887) is an incorrect authorization flaw that can disclose sensitive information.",
+     "source": 3,
+     "quote": "\"Acronis Backup plugin for cPanel and WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure,\" CISA said.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "CISA added CVE‑2026‑87887 to its KEV catalog and required federal agencies to patch by Dec. 17, 2026.",
+     "source": 2,
+     "quote": "On Thursday, the US cybersecurity agency CISA added CVE-2026-87887 to its Known Exploited Vulnerabilities (KEV) catalog, urging federal agencies to patch it by December 17, in line with BOD 26-04 requirements.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Acronis provides a hotfix for version 1.9.3.1031 and advises downgrading from 1.9.4 until a fix is released.",
+     "source": 4,
+     "quote": "Users on version 1.9.4 don’t have a fix to install. … the company advises them to downgrade to 1.9.3, “for which a hotfix has already been published.”",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Administrators should check for unexpected changes to protection plans and unknown pre/post commands in Backup Options.",
+     "source": 1,
+     "quote": "Acronis also advised customers to check for unexpected changes to protection plans and unknown pre/post commands configured in Backup Options as signs of potential compromise.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+     "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+     "published_iso": "2026-12-04T07:37:14+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+     "published": "Fri, 04 Dec 2026 08:02:45 +0000",
+     "published_iso": "2026-12-04T08:02:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+     "published": "Fri, 04 Dec 2026 09:49:14 +0530",
+     "published_iso": "2026-12-04T04:19:14+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+     "published": "Fri, 04 Dec 2026 10:56:23 +0000",
+     "published_iso": "2026-12-04T10:56:23+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-87887",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-87887"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+    }
+   ],
+   "truth": {
+    "total": 98,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: bleepingcomputer.com, helpnetsecurity.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "5 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-04-doordash-reports-ai-assisted-breach-that-exposed-user-contac-31ae9",
+   "date": "2026-12-04",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "DoorDash reports AI‑assisted breach that exposed user contact data",
+   "in_brief": "DoorDash disclosed that attackers used automated AI tools to access customer and Dasher contact information in a breach discovered in November. The company says it shut down the intrusion, patched the systems and warned users to watch for phishing.",
+   "so_what": "The incident shows how AI can be weaponized to find and exploit vulnerabilities in large consumer platforms, raising concerns for other services that handle personal data. DoorDash, the largest U.S. food‑delivery app, confirmed that names, email addresses, phone numbers, and delivery addresses were accessed, while financial details and passwords remained safe. Although no evidence yet links the stolen data to fraud, the breach underscores the need for heightened vigilance against AI‑driven attacks. Regulators and industry groups have recently issued alerts about similar AI‑enabled threats, suggesting this may become a broader security challenge. Watch for further disclosures on the scope of affected users and any follow‑up actions by law enforcement or cybersecurity firms.",
+   "what_to_do": "1. Review any unexpected emails, texts or calls referencing DoorDash and avoid clicking links or providing credentials. 2. Ensure your DoorDash account password is strong and consider enabling two‑factor authentication. 3. Apply any security updates or patches recommended by DoorDash or your device’s operating system.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Attackers used automated AI tools to gain unauthorized access to DoorDash systems.",
+     "source": 2,
+     "quote": "DoorDash says it discovered the unauthorized activity in November and immediately launched an investigation, shut down the attackers' access, and patched the affected systems.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "Vox Media",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The breach exposed contact information such as names, email addresses, phone numbers and delivery addresses.",
+     "source": 4,
+     "quote": "The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "No full bank account information, payment card details, passwords, or government ID numbers were accessed.",
+     "source": 5,
+     "quote": "The company stresses that “no full bank account information, payment card information or passwords were accessed during this incident.”",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+     "published": "Fri, 04 Dec 2026 16:47:00 GMT",
+     "published_iso": "2026-12-04T16:47:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+     "published": "Thu, 03 Dec 2026 20:08:48 -0500",
+     "published_iso": "2026-12-04T01:08:48+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+     "published": "Fri, 04 Dec 2026 11:50:11 +0000",
+     "published_iso": "2026-12-04T11:50:11+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "published": "2026-12-04T08:57:34-05:00",
+     "published_iso": "2026-12-04T13:57:34+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+     "published": "Fri, 04 Dec 2026 09:35:54 +0000",
+     "published_iso": "2026-12-04T09:35:54+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+    "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Recorded Future, Vox Media, bleepingcomputer.com, helpnetsecurity.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 6
+  },
+  {
+   "id": "2026-12-04-nvidia-ceo-jensen-huang-testifies-before-congress-amid-scrut-993cc",
+   "date": "2026-12-04",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO Jensen Huang testifies before Congress amid scrutiny",
+   "in_brief": "Jensen Huang appeared before congressional committees, including the Senate Banking Committee, following a marathon closed‑door hearing. Lawmakers heard him repeatedly say he does not recall key details.",
+   "so_what": "The hearings mark the first congressional appearance of Nvidia’s chief executive since his brief ouster and reinstatement, highlighting intense legislative interest in the company’s ties to China and its compliance with U.S. export controls. Huang’s repeated “I don’t recall” responses have drawn criticism from members of both parties, raising questions about Nvidia’s transparency and the effectiveness of its recent governance changes, such as appointing a chief compliance officer. Observers will watch for any follow‑up actions, including potential subpoenas or further hearings, as Congress continues to examine the broader AI industry’s national‑security implications.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of factual testimony",
+   "claims": [
+    {
+     "claim": "The closed‑door hearing lasted nearly 11 hours and lawmakers reported hearing Huang say “I don’t recall” most often.",
+     "source": 1,
+     "quote": "Yesterday's closed-door hearing in front of two House committees went on for nearly 11 hours, and lawmakers say that the phrase they heard the most from Nvidia's recently reinstated CEO was, \"I don't recall.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Huang testified before the Senate Banking Committee on Thursday morning.",
+     "source": 3,
+     "quote": "On Thursday morning, Huang will face the Senate Banking Committee.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "In a prepared statement, Huang said he did not believe he shared sensitive information with Alice Huang and that Nvidia complied with national‑security laws.",
+     "source": 3,
+     "quote": "In a prepared statement ahead of closed door testimony to a different Congressional committee this week, Huang said he didn't believe he had shared sensitive information with Alice Huang. He said he believed NVIDIA had complied with national security laws.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+     "published": "Thu, 03 Dec 2026 21:35:43 +0000",
+     "published_iso": "2026-12-03T21:35:43+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+     "published": "2026-12-04T10:03:43-05:00",
+     "published_iso": "2026-12-04T15:03:43+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+     "published": "Thu, 03 Dec 2026 11:00:00 +0000",
+     "published_iso": "2026-12-03T11:00:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+    "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+    "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+    "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
+   ],
+   "primary": [
+    {
+     "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+    },
+    {
+     "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+    }
+   ],
+   "truth": {
+    "total": 80,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Condé Nast, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor: Draft mentions 'two House committees' which is not explicitly supported by the provided sources (only House Foreign Affairs is named)."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-01-nvidia-ceo-jensen-huang-to-testify-before-congress-amid-nati-5f5be",
+    "date": "2026-12-01",
+    "label": "Confirmed",
+    "score": 77
+   }
+  },
+  {
+   "id": "2026-12-04-emergent-launches-ai-agent-to-create-and-manage-google-ads-c-aac0a",
+   "date": "2026-12-04",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Emergent launches AI agent to create and manage Google Ads campaigns",
+   "in_brief": "Emergent introduced an AI-driven tool that builds, runs and optimizes Google Ads for its users, initially limited to sites built on its platform. The move highlights growing revenue ambitions for vibe‑coding startups while raising concerns about automated ad spam.",
+   "so_what": "The launch marks a shift for AI‑focused development platforms, which are expanding from code generation into advertising services. By handling campaign creation and optimization, Emergent aims to become an \"operating system for small businesses\" and generate revenue from both ad spend and AI token usage. However, experts warn that automating ad buying without new fraud‑prevention signals could increase waste and promote low‑quality, AI‑generated sites that already consume a large share of programmatic budgets. Google stands to gain more advertisers, but it will not share revenue with Emergent under the current partnership. Observers will watch how the tool scales beyond Emergent’s own customers and whether industry safeguards evolve to curb potential spam and ad fraud.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of facts",
+   "claims": [
+    {
+     "claim": "Emergent launched an AI agent that creates, runs, and optimizes Google Ads campaigns",
+     "source": 1,
+     "quote": "Emergent, which counts Google among its early investors, on Thursday launched an AI agent that creates, runs, and optimizes Google Ads campaigns.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The startup plans to charge users for running ad campaigns and from AI token consumption",
+     "source": 1,
+     "quote": "The startup ... plans to charge users for running ad campaigns while also making money from the AI tokens its agents consume when analyzing campaign performance and optimizing websites.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Emergent will not initially share revenue with Google under the partnership",
+     "source": 1,
+     "quote": "Emergent will not initially share revenue with Google under the partnership, Jha told TechCrunch.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Experts warn that automated ad systems can increase waste and promote low‑quality AI‑generated sites",
+     "source": 1,
+     "quote": "When you automate the buying with no new or improved signals, you’re simply automating the waste of money,",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Google stands to benefit from bringing more advertisers onto its platform",
+     "source": 1,
+     "quote": "Google nonetheless stands to benefit from bringing more advertisers onto its platform.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+     "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+     "published_iso": "2026-12-03T22:22:38+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "dmitryfrank.com",
+     "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+     "published": "Fri, 04 Dec 2026 16:33:53 +0000",
+     "published_iso": "2026-12-04T16:33:53+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, dmitryfrank.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-04-nvidia-ceo-jensen-huang-acknowledges-chip-smuggling-to-china-44413",
+   "date": "2026-12-04",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO Jensen Huang acknowledges chip smuggling to China in Senate hearing",
+   "in_brief": "Jensen Huang told a Senate Banking Committee hearing that he believes Nvidia chips are being smuggled into China. Lawmakers said the admission could prompt tighter export‑control oversight.",
+   "so_what": "Huang's admission marks the first public acknowledgment by Nvidia's chief that its advanced AI chips have been diverted to a U.S. adversary, contradicting earlier denials. The testimony came amid a broader congressional push to tighten semiconductor export controls and scrutinize corporate ties to foreign intelligence. Nvidia responded by highlighting a four‑pillar security strategy, including a new \"Fleet Intelligence\" system that tracks chips in the field, and by placing Megaspeed on a no‑sell list in June 2025. The company also announced expanded compliance roles reporting directly to Huang. The development may lead to further subpoenas of Nvidia's board and Commerce officials, and could influence future legislation on technology exports and supply‑chain transparency.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Huang said he believes Nvidia chips are being smuggled into China",
+     "source": 1,
+     "quote": "Regretfully, I do believe that computers are being smuggled with our chips in it.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Comcast",
+      "Yahoo",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Nvidia announced a \"Fleet Intelligence\" technology introduced in 2025 to track chips",
+     "source": 4,
+     "quote": "Non‑U.S. neocloud providers will be required to implement the tool, which was introduced in 2025 and tracks more than 100,000 data center GPUs in the field",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Nvidia placed Megaspeed on a no‑sell list in June 2025",
+     "source": 3,
+     "quote": "Megaspeed ... was placed on a \"no-sell\" list in June 2025.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [3]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+     "published": "Fri, 04 Dec 2026 21:12:07 +0000",
+     "published_iso": "2026-12-04T21:12:07+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 22:51:27 GMT",
+     "published_iso": "2026-12-03T22:51:27+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+     "published": "Thu, 03 Dec 2026 14:17:02 -0500",
+     "published_iso": "2026-12-03T19:17:02+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "published": "Fri, 04 Dec 2026 01:57:58 GMT",
+     "published_iso": "2026-12-04T01:57:58+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+     "published_iso": "2026-12-04T00:35:52+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+    "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+    "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+    "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+    },
+    {
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    }
+   ],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Comcast, Condé Nast, Yahoo, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5,
+   "previously": {
+    "id": "2026-11-24-nvidia-board-reinstates-jensen-huang-as-ceo-26e7e",
+    "date": "2026-11-24",
+    "label": "Developing",
+    "score": 52
+   }
+  },
+  {
+   "id": "2026-12-04-nasa-finds-volunteer-tracking-networks-effective-for-artemis-4ef77",
+   "date": "2026-12-04",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Finds Volunteer Tracking Networks Effective for Artemis II",
+   "in_brief": "NASA reported that 18 of 34 volunteer groups tracked the Artemis II Orion spacecraft, with 12 providing consistent data, yielding over 500 hours of accurate tracking. The results suggest external groups could augment NASA’s tracking for future lunar missions.",
+   "so_what": "The successful participation of a diverse set of commercial, academic, and amateur organizations demonstrates that relatively small antennas—about 6 meters in size—can reliably monitor crewed spacecraft beyond low Earth orbit. By leveraging this global network, NASA could expand its tracking coverage, improve navigation and communications flexibility, and reduce reliance on a limited set of ground assets for Artemis IV and subsequent Moon Base operations. The agency plans to assess how to integrate these volunteer capabilities into its future mission architecture, potentially lowering costs and increasing resilience. Observers will watch for NASA’s next steps in formalizing partnerships and any policy updates that enable broader use of civilian tracking resources.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "NASA selected 34 volunteer organizations to track Artemis II’s Orion spacecraft.",
+     "source": 1,
+     "quote": "Prior to the Artemis II launch in April, NASA selected 34 volunteer organizations to passively track the mission’s Orion spacecraft on its journey around the Moon and back.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "18 volunteer groups tracked Orion at least once and 12 did so consistently, providing over 500 hours of accurate data.",
+     "source": 1,
+     "quote": "NASA analysis shows 18 volunteer groups successfully tracked Orion at least once and 12 did so consistently – meaning at least 80% of their data matched the spacecraft’s actual trajectory. The information they generated, including more than 500 hours of accurate tracking data...",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Antennas as small as about 6 meters could consistently track the spacecraft throughout the mission.",
+     "source": 1,
+     "quote": "Analysis showed that antennas as small as about 20 feet (6 meters) could consistently track the spacecraft throughout the mission",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+     "published": "Fri, 04 Dec 2026 15:01:22 +0000",
+     "published_iso": "2026-12-04T15:01:22+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html",
+     "published": "Fri, 04 Dec 2026 14:00:04 EST",
+     "published_iso": "2026-12-04T19:00:04+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+    "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html"
+   ],
+   "primary": [
+    {
+     "url": "http://www.nasa.gov/home/index.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "http://www.nasa.gov/home/index.html"
+    },
+    {
+     "url": "https://www.nasa.gov/technology/space-comms/nasa-selects-participants-to-track-artemis-ii-mission/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.nasa.gov/technology/space-comms/nasa-selects-participants-to-track-artemis-ii-mission/"
+    },
+    {
+     "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 83,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nasa.gov, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-04-nasa-and-italy-to-provide-update-on-moon-base-plans-at-itali-fe17f",
+   "date": "2026-12-04",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA and Italy to Provide Update on Moon Base Plans at Italian Space Day",
+   "in_brief": "NASA will join Italy’s Italian Space Day on Dec. 8 to brief partners on its Moon Base program, with agency leaders and Artemis III astronauts participating. The in-person event underscores the role of international cooperation in NASA’s goal of a sustained lunar presence.",
+   "so_what": "The briefing marks an update on NASA’s long-term Moon Base initiative, which aims to establish an enduring human presence on the Moon and lay the groundwork for future missions to Mars. By partnering with the Italian Space Agency and involving international astronauts, the effort relies on multinational cooperation to support sustainable lunar exploration by the end of the decade.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual briefing",
+   "claims": [
+    {
+     "claim": "NASA will participate in Italian Space Day on Tuesday, Dec. 8, to share progress on its Moon Base plans",
+     "source": 1,
+     "quote": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The event will be in‑person only with no streaming coverage",
+     "source": 1,
+     "quote": "This event is in person only with no streaming coverage.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "NASA Administrator Jared Isaacman will lead the agency’s delegation at the event",
+     "source": 1,
+     "quote": "The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+     "published": "Fri, 04 Dec 2026 15:22:27 +0000",
+     "published_iso": "2026-12-04T15:22:27+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: In brief states the event is on Dec. 8, but source does not mention the day of the week or date contradiction except saying Tuesday, Dec. 8 (Dec 8 is fine, but need to ensure accuracy). Wait, the draft says Dec. 8. However, source 1 says 'Tuesday, Dec. 8'. Let's check other problems: Draft mentions Artemis III astronauts speaking, but source says they participate in a panel discussion. Draft so_what includes speculation like 'Observers will watch for details on funding...'. Source doesn't explicitly support 'Observers will watch'. Let's tighten the so_what and in_brief to strictly match the facts."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-04-bitcoin-drops-below-50-000-amid-ai-related-encryption-concer-7af8b",
+   "date": "2026-12-04",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Bitcoin drops below $50,000 amid AI‑related encryption concerns",
+   "in_brief": "Bitcoin fell below $50,000 on Friday, its lowest level since 2024. The slide follows warnings from major AI firms that advanced models could threaten encryption used by cryptocurrencies.",
+   "so_what": "The price decline reflects heightened market anxiety that AI and future quantum computing could weaken the cryptographic safeguards protecting digital assets. Major technology companies, including OpenAI, Anthropic, Microsoft and Google, have called for organisations to upgrade encryption standards, prompting a coordinated effort with the U.S. administration. While no public evidence shows that AI or quantum computers have broken Bitcoin's security, the perception of risk has driven sentiment indexes to historic lows and triggered billions in liquidations. Investors and regulators will be watching for any concrete technical breakthroughs and for further policy actions aimed at establishing quantum‑resistant cryptography, which could stabilize or further unsettle the market.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Bitcoin fell below $50,000, trading as low as $49,546.",
+     "source": 2,
+     "quote": "Bitcoin fell below $50,000 on Friday as cryptocurrency market sentiment plunged... The world's largest cryptocurrency traded as low as $49,546",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Bitcoin was priced at $50,700 at 08:30 GMT on Friday.",
+     "source": 1,
+     "quote": "Bitcoin was priced at $50,700 (£39,107) at 08:30 GMT on Friday according to Bloomberg data",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Eight major tech firms urged organisations to update encryption systems because of AI risks.",
+     "source": 1,
+     "quote": "some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\"",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 10:09:32 GMT",
+     "published_iso": "2026-12-04T10:09:32+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+     "published": "Fri, 04 Dec 2026 18:44:59 +0000",
+     "published_iso": "2026-12-04T18:44:59+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+    "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-04-us-november-jobs-report-shows-unexpected-loss-of-6-000-posit-844ec",
+   "date": "2026-12-04",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "US November jobs report shows unexpected loss of 6,000 positions as unemployment falls to 4%",
+   "in_brief": "The Labor Department said the U.S. economy shed 6,000 jobs in November while the unemployment rate slipped to 4%. The surprise drop comes ahead of the Federal Reserve’s upcoming policy meeting.",
+   "so_what": "The unexpected contraction in employment adds uncertainty to the outlook for the Federal Reserve’s interest‑rate decisions, which are scheduled for next week. Economists had forecast a gain of about 90,000 jobs, suggesting weaker labor market momentum than previously thought. A lower unemployment rate, now 4% versus 4.1% in October, contrasts with the job loss. The Bureau of Labor Statistics also revised job growth for September and October downward by a combined 78,000, further complicating the economic picture for policymakers.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The U.S. economy shed 6,000 jobs in November while the unemployment rate fell to 4%",
+     "source": 1,
+     "quote": "The US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Economists had expected the economy to add about 90,000 jobs in November",
+     "source": 1,
+     "quote": "Economists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs last month.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Bureau of Labor Statistics revised job growth for September and October downward by 78,000",
+     "source": 1,
+     "quote": "The US economy added 78,000 fewer jobs over those two months than previously reported, according to the Bureau of Labor Statistics.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 14:59:42 GMT",
+     "published_iso": "2026-12-04T14:59:42+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+     "published": "Fri, 04 Dec 2026 13:32:32 +0000",
+     "published_iso": "2026-12-04T13:32:32+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, coindesk.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: So_what section contains investment advice/market guidance ('Market participants should monitor...'), which violates rule 4."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-04-eu-regulator-warns-meta-of-up-to-6-turnover-fine-over-scam-a-08cf0",
+   "date": "2026-12-04",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "EU regulator warns Meta of up to 6% turnover fine over scam ads on Facebook and Instagram",
+   "in_brief": "The European Commission says Meta has failed to block millions of scam advertisements on its platforms, risking a fine of up to 6% of its global turnover. The regulator also notes Meta’s own data showing 159 million scam ads were removed in 2025, most before users reported them.",
+   "so_what": "The potential penalty would be one of the largest ever under the Digital Services Act, underscoring the EU’s push for stronger safeguards against deceptive online content. Meta’s alleged shortcomings—such as not adapting tools to detect automated fake accounts and insufficient reporting mechanisms—highlight ongoing challenges for large platforms to balance scale with user protection. The Commission’s preliminary findings give it grounds to issue a non‑compliance decision, which could compel Meta to overhaul its ad‑verification and reporting processes. Observers will watch for Meta’s formal response, any negotiated settlement, and whether the EU proceeds to a final ruling that could reshape how social‑media giants manage scam content across the bloc.",
+   "what_to_do": "1. Before clicking any ad that promises quick profits, verify the website’s URL and look for secure (https) connections. 2. Use Facebook’s or Instagram’s built‑in tools to report ads that appear fraudulent or ask for payment details. 3. Enable two‑factor authentication on your accounts and avoid sharing personal or financial information through unsolicited ad links.",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of regulator findings and company response",
+   "claims": [
+    {
+     "claim": "The Commission could fine Meta up to 6% of its total worldwide annual turnover for failing to protect users from scam ads.",
+     "source": 1,
+     "quote": "could face a fine of up to 6% of its total worldwide annual turnover",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Meta did not sufficiently assess tactics such as AI‑generated content impersonating public figures used in scam ads.",
+     "source": 1,
+     "quote": "Meta did not sufficiently assess specific tactics repeatedly used by scammers.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Meta says it removed more than 159 million scam ads in 2025, 92% before anyone reported them.",
+     "source": 2,
+     "quote": "Meta took down more than 159 million scam ads in 2025, 92% of them before anyone reported them.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+     "published": "Fri, 04 Dec 2026 04:44:22 -0500",
+     "published_iso": "2026-12-04T09:44:22+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
+     "published": "Fri, 04 Dec 2026 13:22:43 +0000",
+     "published_iso": "2026-12-04T13:22:43+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+   ],
+   "primary": [
+    {
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2065",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2065"
+    }
+   ],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, helpnetsecurity.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 512,
+  "stories_considered": 15,
+  "published": 11,
+  "outlets": 33
+ }
+}
