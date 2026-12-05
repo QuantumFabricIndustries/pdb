@@ -1,0 +1,1555 @@
+{
+ "date": "2026-12-05",
+ "built_at": "2026-12-05T21:22:27.838854+00:00",
+ "stories": [
+  {
+   "id": "2026-12-05-openemr-exploits-observed-within-24-hours-of-cve-disclosures-73020",
+   "date": "2026-12-05",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "OpenEMR exploits observed within 24 hours of CVE disclosures",
+   "in_brief": "Threat actors launched over 1,000 attacks against OpenEMR instances a day after multiple vulnerabilities were disclosed, primarily stealing credentials and deploying web shells. The activity highlights the need for immediate patching of the affected software.",
+   "so_what": "OpenEMR, an open‑source electronic health record system used by an estimated 100,000 medical providers serving more than 200 million patients, was targeted shortly after eight CVEs were published in early November 2026. Honeypot data from VulnCheck recorded 1,053 attacks between November 9 and November 27, originating from a small set of IP addresses across several countries. Exploited flaws included SQL injection, arbitrary file read/write, authentication bypass, and OS command injection, with attackers quickly installing PHP shells and an SSH backdoor to harvest database credentials. Although the vulnerabilities have not yet entered CISA’s Known Exploited Vulnerabilities catalog, the rapid exploitation underscores the risk to any organization running unpatched OpenEMR instances, especially those exposed to the internet. Administrators should prioritize upgrading to version 8.5.0, which resolves all eight issues, and monitor for indicators of compromise such as unexpected web shells or SSH keys.",
+   "what_to_do": "1. Upgrade OpenEMR to version 8.5.0 or later. 2. If patching cannot be done immediately, block direct internet access to OpenEMR servers. 3. Scan systems for web shells and unauthorized SSH keys as described in VulnCheck’s report.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "More than 1,000 attacks were recorded against OpenEMR between November 9 and November 27, 2026.",
+     "source": 1,
+     "quote": "Between November 9 and November 27, 2026, our canary network captured 1,053 OpenEMR-specific attacks",
+     "status": "verified",
+     "corroborated_by": [
+      "vulncheck.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "OpenEMR users are advised to upgrade to version 8.5.0, which fixes all exploited vulnerabilities.",
+     "source": 1,
+     "quote": "To defend against this activity, OpenEMR users are recommended to upgrade to version 8.5.0, currently the latest stable release, which addresses all eight exploited vulnerabilities",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "The attacks exploited eight specific CVEs, including CVE‑2026‑124469 and CVE‑2026‑32238.",
+     "source": 1,
+     "quote": "The security company observed the attacker exploiting eight vulnerabilities in total... The company observed the following vulnerabilities being exploited in OpenEMR: - CVE-2026-124469 ... - CVE-2026-32238 (OS command injection, 6 attacks)",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+     "published": "Fri, 04 Dec 2026 08:05:24 -0500",
+     "published_iso": "2026-12-04T13:05:24+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+     "published": "Fri, 04 Dec 2026 22:50:23 +0100",
+     "published_iso": "2026-12-04T21:50:23+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Hacker News",
+     "owner": "vulncheck.com",
+     "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+     "published": "Sat, 05 Dec 2026 12:37:21 +0000",
+     "published_iso": "2026-12-05T12:37:21+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+    "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+    "https://www.vulncheck.com/blog/openemr-under-siege"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-124469",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-124469"
+    },
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-124450",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-124450"
+    }
+   ],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, bleepingcomputer.com, vulncheck.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-05-chrome-to-stop-trusting-ecdsa-p-256-ca-keys-march-2027-0ed06",
+   "date": "2026-12-05",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Chrome to Stop Trusting ECDSA P‑256 CA Keys March 2027",
+   "in_brief": "Google announced Chrome will no longer trust HTTPS certificates that chain to Certification Authority keys using ECDSA P‑256 starting March 15, 2027. Site operators must replace affected certificates and consider post‑quantum key upgrades.",
+   "so_what": "The change affects a substantial portion of the web’s TLS ecosystem; about a quarter of new certificates issued in November 2026 were signed by CAs using the P‑256 curve. When Chrome encounters a site whose certificate chain includes such a CA after the deadline, it will display a full‑page security warning, potentially disrupting user access and trust. Google’s move accelerates the industry’s shift toward post‑quantum cryptography, urging operators to obtain replacement certificates that use algorithms compliant with the Commercial National Security Algorithm Suite and to adopt hybrid ML‑KEM key agreement for server keys. Organizations should audit their certificate chains now, coordinate with their CAs or hosting providers, and plan for the transition well before the March deadline to avoid service interruptions and maintain browser compatibility.",
+   "what_to_do": "1. Check your site’s certificate chain for any CA keys using ECDSA P‑256 and obtain a replacement certificate if found.\n2. Work with your CA or hosting provider to issue certificates that use CNSA‑1.0‑compliant algorithms.\n3. Migrate your server’s own keys away from ECDSA P‑256 and adopt a hybrid ML‑KEM key agreement (e.g., X25519MLKEM768).",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based industry announcement with no promotional spin",
+   "claims": [
+    {
+     "claim": "Chrome will stop trusting Certification Authority keys using ECDSA P‑256 on March 15, 2027",
+     "source": 1,
+     "quote": "Chrome will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "decrypt.co",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "27.5% of new TLS certificates issued in November 2026 were signed by CAs using P‑256 keys",
+     "source": 1,
+     "quote": "it is estimated that 27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Google advises operators to replace certificates and move server keys away from P‑256, recommending hybrid ML‑KEM key agreement",
+     "source": 4,
+     "quote": "We strongly encourage website operators to migrate their own server’s keys away from ECDSA P-256, and to adopt hybrid ML‑KEM key agreement (X25519MLKEM768) to ensure your website’s traffic is secure from emerging attacks.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "bleepingcomputer.com",
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "published": "Fri, 04 Dec 2026 20:09:20 +0000",
+     "published_iso": "2026-12-04T20:09:20+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+     "published": "Fri, 04 Dec 2026 13:09:49 -0500",
+     "published_iso": "2026-12-04T18:09:49+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+     "published": "Sat, 05 Dec 2026 16:47:01 +0530",
+     "published_iso": "2026-12-05T11:17:01+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+     "published": "Fri, 04 Dec 2026 11:43:14 +0000",
+     "published_iso": "2026-12-04T11:43:14+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 5,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+     "published": "Fri, 04 Dec 2026 16:57:10 +0000",
+     "published_iso": "2026-12-04T16:57:10+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+    "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 69,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Condé Nast, bleepingcomputer.com, decrypt.co, helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5,
+   "previously": {
+    "id": "2026-12-04-chrome-to-block-ecdsa-p-256-ca-certificates-in-march-2027-29111",
+    "date": "2026-12-04",
+    "label": "Well-sourced",
+    "score": 69
+   }
+  },
+  {
+   "id": "2026-12-05-openai-and-anthropic-disclose-internet-cryptography-flaws-pl-a748a",
+   "date": "2026-12-05",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI and Anthropic disclose internet cryptography flaws, plan faster post-quantum shift",
+   "in_brief": "Researchers at OpenAI and Anthropic used unreleased AI systems to find mathematical vulnerabilities in existing internet security protocols. The companies plan to transition their infrastructure to post-quantum standards by mid-2027, aligning with a recent advisory from the NSA.",
+   "so_what": "The disclosures point to inherent mathematical flaws in widely utilized cryptographic methods, though both firms emphasize that NIST post-quantum standards remain unaffected and no immediate public danger exists. These findings coincide with an NSA push for accelerated adoption of quantum-resistant protections in national security infrastructure. Organizations should track post-quantum standard rollouts and prepare network updates to preserve data security.",
+   "what_to_do": "1. Evaluate current cryptographic algorithm inventories and certificate usage. 2. Develop a timeline for adopting post-quantum resistant standards. 3. Implement vendor security patches and monitor advisory updates from cybersecurity authorities.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "OpenAI and Anthropic independently discovered weaknesses in the mathematics of current internet cryptography",
+     "source": 1,
+     "quote": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The companies say the weaknesses do not affect NIST’s post‑quantum standards and pose no immediate threat to the public",
+     "source": 2,
+     "quote": "These findings do not affect NIST’s post‑quantum standards and they aren’t an immediate threat to the public.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Both firms are accelerating migration of their systems to post‑quantum cryptography in the first half of 2027",
+     "source": 3,
+     "quote": "Both companies are moving their systems to post‑quantum cryptography in the first half of 2027, years earlier than planned, with critical systems completing the transition first.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo",
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Google Chrome will stop trusting certificates using ECDSA P‑256 keys starting March 15, 2027",
+     "source": 3,
+     "quote": "Google Chrome will stop trusting certificate authority keys that use the ECDSA P-256 algorithm on March 15, 2027.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+     "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+     "published_iso": "2026-12-05T19:29:11+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "published": "2026-12-05T14:49:32-05:00",
+     "published_iso": "2026-12-05T19:49:32+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+     "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+     "published_iso": "2026-12-05T18:12:30+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+     "published": "Sat, 05 Dec 2026 19:44:38 +0000",
+     "published_iso": "2026-12-05T19:44:38+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    }
+   ],
+   "truth": {
+    "total": 72,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Vox Media, Yahoo, bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: Copied word-for-word phrasing from source texts"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-05-nvidia-ceo-jensen-huang-repeatedly-said-he-could-not-recall-f811b",
+   "date": "2026-12-05",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO Jensen Huang repeatedly said he could not recall key details in House testimony",
+   "in_brief": "Jensen Huang told two House committees that he \"I do not recall\" 138 times and admitted an affair with Megaspeed executive Alice Huang. Lawmakers pressed him on export‑control issues and a no‑sell list for Megaspeed, but he offered few concrete answers.",
+   "so_what": "The testimony highlights ongoing concerns about Nvidia's compliance with U.S. export controls on advanced AI chips, especially after reports that some chips were diverted to China via a Singapore‑based customer. Huang's repeated claims of not remembering critical information, including the reasons for placing Megaspeed on a no‑sell list, fuel scrutiny from both Congress and regulators. His admission of an intimate relationship with Alice Huang, who U.S. officials have linked to Chinese intelligence, adds a national‑security dimension to the inquiry. Observers will watch for any follow‑up actions by the House committees, potential enforcement actions by the Commerce Department, and how Nvidia adjusts its compliance and disclosure practices moving forward.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Huang said \"I do not recall\" 138 times during his testimony",
+     "source": 1,
+     "quote": "Huang said 'I do not recall' 138 times when questioned by the House.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Huang admitted an intimate relationship with Alice Huang",
+     "source": 1,
+     "quote": "Jensen Huang testified that they had both a business and an intimate relationship, and that he met with her a handful of times for sex. \"I'm not proud to say it. I regret it,\"",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Huang could not recall why Megaspeed was placed on a no‑sell list",
+     "source": 2,
+     "quote": "\"Eventually, we put them on a no-sell list,\" Huang said during the testimony. \"I don't remember — I don't recall knowing what the reason was.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "npr.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+     "published": "Fri, 04 Dec 2026 22:49:54 -0500",
+     "published_iso": "2026-12-05T03:49:54+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+     "published": "Sat, 05 Dec 2026 13:52:30 GMT",
+     "published_iso": "2026-12-05T13:52:30+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "published": "Sat, 05 Dec 2026 16:45:11 +0000",
+     "published_iso": "2026-12-05T16:45:11+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+    "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+    }
+   ],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Yahoo, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-11-24-nvidia-board-reinstates-jensen-huang-as-ceo-26e7e",
+    "date": "2026-11-24",
+    "label": "Developing",
+    "score": 52
+   }
+  },
+  {
+   "id": "2026-12-05-nvidia-ceo-jensen-huang-testifies-before-congress-on-export-eac65",
+   "date": "2026-12-05",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO Jensen Huang testifies before Congress on export controls",
+   "in_brief": "Jensen Huang appeared before House and Senate committees, answering questions about Nvidia's chip exports and compliance. Lawmakers said the hearing raised new concerns about GPUs reaching China despite U.S. bans.",
+   "so_what": "The testimony marks the first public congressional appearance by Nvidia's chief since his resignation and reinstatement, placing the company's export‑control practices under intense scrutiny. Nvidia used the hearing to stress its commitment to national security and to outline a four‑pillar strategy for supply‑chain security, including a tool called Fleet Intelligence that tracks GPUs in the field. Lawmakers, however, noted that some chips have been rerouted to China, suggesting gaps in the company's oversight. The issue is likely to generate further document requests, subpoenas and additional hearings throughout 2027 as Congress investigates the extent of the alleged violations and Nvidia’s internal controls. Stakeholders should monitor upcoming testimonies, especially from Commerce Secretary Howard Lutnick scheduled for Dec. 17, and any regulatory actions that may follow.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Nvidia said Huang emphasized the company's compliance with export‑control laws and its national‑security safeguards",
+     "source": 2,
+     "quote": "\"Over the course of the day, Jensen made clear NVIDIA's compliance with export control laws and its new measures to further strengthen our national security safeguards,\" Nvidia said",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Lawmakers said some Nvidia chips had been rerouted to China despite U.S. restrictions",
+     "source": 2,
+     "quote": "Lawmakers have said Huang acknowledged during Tuesday's closed-door meeting that some Nvidia chips had been rerouted to China despite U.S. restrictions",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Huang testified for nearly 11 hours in a closed‑door hearing before two House committees and about three hours in a public Senate hearing",
+     "source": 1,
+     "quote": "Yesterday's closed-door hearing in front of two House committees went on for nearly 11 hours... Huang faced sustained questioning... during the roughly three-hour public hearing",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+     "published": "Thu, 03 Dec 2026 21:35:43 +0000",
+     "published_iso": "2026-12-03T21:35:43+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "published": "Fri, 04 Dec 2026 22:51:45 GMT",
+     "published_iso": "2026-12-04T22:51:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "published": "Fri, 04 Dec 2026 18:52:15 +0000",
+     "published_iso": "2026-12-04T18:52:15+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+    "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+    "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+   ],
+   "primary": [
+    {
+     "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+    }
+   ],
+   "truth": {
+    "total": 64,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Condé Nast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-04-nvidia-ceo-jensen-huang-testifies-before-congress-amid-scrut-993cc",
+    "date": "2026-12-04",
+    "label": "Confirmed",
+    "score": 80
+   }
+  },
+  {
+   "id": "2026-12-05-tsmc-breaks-ground-on-fifth-arizona-fab-adds-100-billion-inv-b5c86",
+   "date": "2026-12-05",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "TSMC breaks ground on fifth Arizona fab, adds $100 billion investment",
+   "in_brief": "TSMC held a groundbreaking ceremony in Phoenix for its fifth chipmaking factory and announced an additional $100 billion investment. The expansion aims to boost U.S. chip capacity, including 3‑nanometer production slated for 2027.",
+   "so_what": "The new fab expands TSMC's Arizona campus, representing a major increase in domestic advanced‑chip manufacturing. By adding $100 billion, TSMC moves closer to its goal of producing advanced chips in the United States. The investment is expected to create 18,000 direct jobs and support another 20,000 indirect jobs, helping reduce U.S. reliance on imported cutting‑edge chips. Major customers such as Apple, AMD, Qualcomm and Broadcom highlighted the facility’s role in supplying their products, with Apple noting the facility will produce over 100 million cutting-edge chips for its products in 2026. Observers will watch for the start of 3‑nm production in the second half of 2027 and any further policy or supply‑chain impacts.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "The Arizona campus is expected to create 18,000 direct jobs and support another 20,000 indirect jobs.",
+     "source": 2,
+     "quote": "The Arizona campus is expected to create 18,000 direct jobs, with another 20,000 jobs supported indirectly in the region, TSMC CEO C.C. Wei said Friday.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "TSMC plans to begin 3‑nanometer production at the second Arizona fab in the second half of 2027, earlier than previously scheduled.",
+     "source": 1,
+     "quote": "production slated to begin in the second half of 2027, earlier than its previous 2028 timeline.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "TSMC broke ground on its fifth chipmaking facility in Arizona and announced an additional $100 billion investment for the campus.",
+     "source": 1,
+     "quote": "TSMC broke ground on its fifth chipmaking facility in Arizona on Friday... TSMC also highlighted its $100 billion investment into US manufacturing",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+     "published": "2026-12-04T17:57:28-05:00",
+     "published_iso": "2026-12-04T22:57:28+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+     "published": "Fri, 04 Dec 2026 22:03:36 GMT",
+     "published_iso": "2026-12-04T22:03:36+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+     "published_iso": "2026-12-04T22:07:35+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 44,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote so_what",
+     "editor: Draft states Apple projects over 100 million chips this year (2025), but source 2 states Tim Cook noted that in 2026 the facility will produce over 100 million chips.",
+     "editor: Draft states the campus already hosts four factories, but source 3 states it is already home to five factories (and source 1 says breaking ground on fifth)."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-05-gaia-data-release-4-adds-23-dormant-black-holes-and-thousand-16cf5",
+   "date": "2026-12-05",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Gaia Data Release 4 adds 23 dormant black holes and thousands of exoplanet candidates",
+   "in_brief": "ESA’s Gaia mission released Data Release 4, delivering 1.5 trillion observations of 2.8 billion sources. The dataset adds 23 dormant stellar‑mass black holes and identifies thousands of possible exoplanets, expanding the Milky Way map.",
+   "so_what": "The new Gaia data set represents the most comprehensive survey of the Milky Way to date, providing astronomers with unprecedented detail on stellar positions, motions, and hidden objects. By revealing 23 additional dormant black holes—objects that do not emit light—researchers can better understand the population and distribution of black holes in our galaxy. The identification of several thousand exoplanet candidates, many of which are temperate giant planets, offers a richer inventory for studying planetary system formation and the potential for habitable worlds. These findings will guide future observations with ground‑based telescopes and upcoming space missions, and may refine models of galactic structure and evolution. Watch for follow‑up studies confirming the exoplanet candidates and characterising the newly found black holes.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Gaia Data Release 4 contains 1.5 trillion observations of 2.8 billion sources",
+     "source": 2,
+     "quote": "Gaia Data Release 4 comprises 1.5 trillion observations of 2.8 billion sources, including nearly 2 billion Milky Way stars.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The release adds 23 dormant stellar‑mass black holes, including the most massive (37 solar masses) and the closest (≈650 light‑years)",
+     "source": 2,
+     "quote": "The new dataset adds 23 more, all more massive than five suns... includes two new record‑breakers: the most massive dormant black hole ever found (as massive as 37 suns) and the closest known one to Earth (still safely distant, around 650 light‑years away).",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Thousands of possible exoplanets are identified, with hundreds near confirmation",
+     "source": 2,
+     "quote": "The release enables the first comprehensive census of temperate giant planets... An initial list identifies several thousand possible exoplanets, hundreds of which are as good as confirmed.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-03929-9",
+     "published": "2026-12-02",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+     "published": "Sat, 05 Dec 2026 11:30:01 EST",
+     "published_iso": "2026-12-05T16:30:01+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-03929-9",
+    "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cosmos.esa.int/web/gaia/data",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cosmos.esa.int/web/gaia/data"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-03929-9",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nature.com, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-05-curiosity-s-descent-camera-now-captures-surface-mosaics-afte-37f43",
+   "date": "2026-12-05",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Curiosity’s Descent Camera Now Captures Surface Mosaics After 5000 Sols",
+   "in_brief": "NASA reports that the Mars Descent Imager, originally intended only for landing, has been repurposed to take systematic surface images during Curiosity’s drive. The effort yields continuous “sidewalk” mosaics that help track geological features as the rover exceeds 5,000 sols on Mars.",
+   "so_what": "Repurposing the Mars Descent Imager (MARDI) extends Curiosity’s scientific utility by providing a consistent, scale‑accurate view of terrain traversed after more than 14 years on the planet. By imaging at twilight, the team avoids harsh shadows and dust glare, allowing the creation of stitched mosaics that reveal layering trends, vein development, and polygonal fractures across outcrops. These mosaics support ongoing investigations of Gale Crater’s geology and inform future rover missions about the benefits of adaptable instrument use. As Curiosity continues beyond 5,000 sols, the data set will grow, offering a long‑term record of surface changes and aiding comparative studies of Martian processes.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "MARDI was originally designed only for the descent and not intended to operate on the surface",
+     "source": 1,
+     "quote": "The camera was not intended to operate on the surface and indeed its ability to function under surface conditions had not been verified before landing.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The team began acquiring MARDI images after every drive around Sol 300",
+     "source": 1,
+     "quote": "Around Sol 300, ... we began acquiring MARDI after every drive.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "MARDI images are taken at twilight to reduce shadows and dust glare",
+     "source": 1,
+     "quote": "It took trial and error, but the instrument team eventually figured out that the best time to take MARDI images was late in the day after a drive (the lighting observed in the image above). Diffuse light at twilight prevents strong shadows in the image and bright light from scattering off the dust deposited on the MARDI front lens during descent.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Stitched “sidewalk” mosaics from MARDI are used to track geological features",
+     "source": 1,
+     "quote": "The instrument team devised a way for MARDI to acquire images during a drive with enough overlap that they can be stitched together into a long, continuous “sidewalk” mosaic. Such sidewalk mosaics have been used to track layering trends across outcrops, the appearance (or disappearance) of veins and nodules, and the distribution of features such as polygonally‑fractured terrain.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Curiosity has operated for more than 5,000 sols",
+     "source": 1,
+     "quote": "It is this flexibility and innovation that keeps a rover — and a camera like MARDI — going for more than 5000 sols.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+     "published": "Sat, 05 Dec 2026 00:20:06 +0000",
+     "published_iso": "2026-12-05T00:20:06+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+   ],
+   "primary": [
+    {
+     "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-05-us-jobs-drop-6-000-in-november-as-unemployment-rate-falls-to-cecaa",
+   "date": "2026-12-05",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "US jobs drop 6,000 in November as unemployment rate falls to 4%",
+   "in_brief": "The Labor Department reported a surprise loss of 6,000 jobs in November while the unemployment rate slipped to 4%. The data arrives ahead of the Federal Reserve’s upcoming policy meeting.",
+   "so_what": "The unexpected job loss, coupled with a lower unemployment rate, creates a mixed signal for the U.S. economy as the Federal Reserve prepares to decide on interest‑rate policy. Analysts had projected a gain of 90,000 jobs, so the revision suggests weaker labor market momentum than previously thought. A softer jobs picture may give some Fed officials pause, even though the central bank is still broadly expected to raise rates after a month of holding steady. The divergence between job growth and the unemployment rate, along with slower wage growth relative to inflation, adds complexity to the Fed’s assessment of economic resilience. Market participants will watch the Fed’s statement for clues on how much further tightening may be needed.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "The US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.",
+     "source": 1,
+     "quote": "The US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Economists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs last month.",
+     "source": 1,
+     "quote": "Economists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs last month.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Fed is widely expected to raise interest rates, after holding steady last month despite high inflation.",
+     "source": 1,
+     "quote": "The Fed is widely expected to raise interest rates, after holding steady last month despite high inflation.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 14:59:42 GMT",
+     "published_iso": "2026-12-04T14:59:42+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+     "published": "Fri, 04 Dec 2026 13:32:32 +0000",
+     "published_iso": "2026-12-04T13:32:32+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, coindesk.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-04-us-november-jobs-report-shows-unexpected-loss-of-6-000-posit-844ec",
+    "date": "2026-12-04",
+    "label": "Developing",
+    "score": 48
+   }
+  },
+  {
+   "id": "2026-12-05-cftc-finalizes-rule-on-prediction-market-contracts-drawing-l-8f2da",
+   "date": "2026-12-05",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "CFTC finalizes rule on prediction‑market contracts, drawing line on certain sports bets",
+   "in_brief": "The Commodity Futures Trading Commission issued a final rule that defines which prediction‑market contracts may be traded, taking effect 60 days after its publication in the Federal Register. The rule permits mainstream sports outcome contracts but likely bars bets on player injuries, officiating calls, specific‑player actions and youth sports.",
+   "so_what": "The new CFTC rule provides the first comprehensive framework for assessing whether a prediction‑market contract aligns with the public interest, a requirement set out by Congress under the Commodity Exchange Act. By allowing contracts that settle on aggregate outcomes of professional or collegiate games, the commission clears a path for platforms such as Kalshi and Polymarket to continue offering sports‑related futures, provided they use objective data and maintain surveillance. At the same time, the rule signals tighter scrutiny of wagers that could threaten game integrity or exploit minors, including bets on player injuries, officiating decisions, individual player actions and youth competitions. Market participants will need to evaluate each contract against the factor‑by‑factor review outlined in the rule, and regulators will monitor compliance as the rule comes into force. Future guidance may clarify borderline cases and enforcement actions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "The CFTC finalized a rule on prediction‑market contracts that becomes effective 60 days after publication in the Federal Register.",
+     "source": 1,
+     "quote": "The CFTC finalized a rule setting how it decides which prediction-market bets can trade, effective 60 days after Federal Register publication.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Mainstream sports contracts on aggregate outcomes are unlikely to be found contrary to the public interest.",
+     "source": 1,
+     "quote": "Mainstream sports contracts on aggregate outcomes (scores, win-loss, season stats) are \"unlikely\" contrary to the public interest, though not guaranteed.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Contracts tied to player injuries, officiating calls, specific‑player props, altercations and youth‑sports bets are likely to be barred.",
+     "source": 1,
+     "quote": "Player-injury, officiating, specific-player prop, altercation and youth-sports bets are likely barred.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+     "published": "Fri, 04 Dec 2026 21:05:03 +0000",
+     "published_iso": "2026-12-04T21:05:03+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+     "published": "Fri, 04 Dec 2026 17:11:04 +0000",
+     "published_iso": "2026-12-04T17:11:04+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+    "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cftc.gov/PressRoom/PressReleases/9334-26"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: coindesk.com, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-05-eu-commission-warns-meta-of-possible-fine-over-scam-ads-on-f-01d5f",
+   "date": "2026-12-05",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "EU Commission warns Meta of possible fine over scam ads on Facebook and Instagram",
+   "in_brief": "The European Commission says Meta could be fined up to 6% of its global turnover for not adequately blocking scam advertisements on its platforms. The regulator says the ads often use AI‑generated content to impersonate public figures and direct users to fraudulent payment pages.",
+   "so_what": "The ruling highlights the growing regulatory pressure on large tech platforms to police harmful content under the EU Digital Services Act. If the Commission’s preliminary findings are confirmed, Meta could face a fine measured against its worldwide revenue, a penalty that would be among the largest ever imposed for online‑advertising violations. The case also underscores the challenge of detecting automated scam accounts and AI‑fabricated ads that deceive users at scale. Meta has disputed the findings, pointing to its own data that it removed more than 159 million scam ads in 2025, most before they were reported. Observers will watch whether the Commission issues a formal non‑compliance decision and how Meta adjusts its ad‑review processes, reporting tools, and cooperation with law‑enforcement and banking partners.",
+   "what_to_do": "1. Avoid clicking on ads that promise quick profits or claim public figures have earned money through investments. 2. If you encounter a suspicious ad on Facebook or Instagram, use the platform’s reporting feature to flag it. 3. Monitor your financial accounts for unauthorized transactions and report any suspected fraud to your bank promptly.",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Meta could face a fine of up to 6% of its total worldwide annual turnover for failing to protect users from scam ads.",
+     "source": 1,
+     "quote": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Commission found Meta did not block scam ads even after identifying them and did not try to detect automated accounts posting them.",
+     "source": 1,
+     "quote": "The Commission's investigation also found that Meta failed to block these scam ads even after identifying them, and didn't try to detect and disable accounts (many of them automated) that flooded its networks and users with scam advertisements",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Meta says it removed more than 159 million scam ads in 2025, 92% before any were reported.",
+     "source": 2,
+     "quote": "Meta took down more than 159 million scam ads in 2025, 92% of them before anyone reported them",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+     "published": "Fri, 04 Dec 2026 04:44:22 -0500",
+     "published_iso": "2026-12-04T09:44:22+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
+     "published": "Fri, 04 Dec 2026 13:22:43 +0000",
+     "published_iso": "2026-12-04T13:22:43+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+   ],
+   "primary": [
+    {
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2065",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2065"
+    }
+   ],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, helpnetsecurity.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-04-eu-regulator-warns-meta-of-up-to-6-turnover-fine-over-scam-a-08cf0",
+    "date": "2026-12-04",
+    "label": "Well-sourced",
+    "score": 58
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 458,
+  "stories_considered": 14,
+  "published": 11,
+  "outlets": 33
+ }
+}

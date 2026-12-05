@@ -9389,5 +9389,148 @@
    "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
    "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
   ]
+ },
+ {
+  "id": "2026-12-05-openemr-exploits-observed-within-24-hours-of-cve-disclosures-73020",
+  "date": "2026-12-05",
+  "section": "threat",
+  "headline": "OpenEMR exploits observed within 24 hours of CVE disclosures",
+  "label": "Developing",
+  "score": 47,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+   "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+   "https://www.vulncheck.com/blog/openemr-under-siege"
+  ]
+ },
+ {
+  "id": "2026-12-05-chrome-to-stop-trusting-ecdsa-p-256-ca-keys-march-2027-0ed06",
+  "date": "2026-12-05",
+  "section": "threat",
+  "headline": "Chrome to Stop Trusting ECDSA P‑256 CA Keys March 2027",
+  "label": "Well-sourced",
+  "score": 69,
+  "also_covered_urls": [
+   "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+   "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+   "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin"
+  ]
+ },
+ {
+  "id": "2026-12-05-openai-and-anthropic-disclose-internet-cryptography-flaws-pl-a748a",
+  "date": "2026-12-05",
+  "section": "threat",
+  "headline": "OpenAI and Anthropic disclose internet cryptography flaws, plan faster post-quantum shift",
+  "label": "Well-sourced",
+  "score": 72,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+  ]
+ },
+ {
+  "id": "2026-12-05-nvidia-ceo-jensen-huang-repeatedly-said-he-could-not-recall-f811b",
+  "date": "2026-12-05",
+  "section": "ai",
+  "headline": "Nvidia CEO Jensen Huang repeatedly said he could not recall key details in House testimony",
+  "label": "Well-sourced",
+  "score": 68,
+  "also_covered_urls": [
+   "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+   "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+  ]
+ },
+ {
+  "id": "2026-12-05-nvidia-ceo-jensen-huang-testifies-before-congress-on-export-eac65",
+  "date": "2026-12-05",
+  "section": "ai",
+  "headline": "Nvidia CEO Jensen Huang testifies before Congress on export controls",
+  "label": "Well-sourced",
+  "score": 64,
+  "also_covered_urls": [
+   "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+   "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+   "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+  ]
+ },
+ {
+  "id": "2026-12-05-tsmc-breaks-ground-on-fifth-arizona-fab-adds-100-billion-inv-b5c86",
+  "date": "2026-12-05",
+  "section": "ai",
+  "headline": "TSMC breaks ground on fifth Arizona fab, adds $100 billion investment",
+  "label": "Developing",
+  "score": 44,
+  "also_covered_urls": [
+   "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  ]
+ },
+ {
+  "id": "2026-12-05-gaia-data-release-4-adds-23-dormant-black-holes-and-thousand-16cf5",
+  "date": "2026-12-05",
+  "section": "science",
+  "headline": "Gaia Data Release 4 adds 23 dormant black holes and thousands of exoplanet candidates",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://www.nature.com/articles/d41586-026-03929-9",
+   "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+  ]
+ },
+ {
+  "id": "2026-12-05-curiosity-s-descent-camera-now-captures-surface-mosaics-afte-37f43",
+  "date": "2026-12-05",
+  "section": "science",
+  "headline": "Curiosity’s Descent Camera Now Captures Surface Mosaics After 5000 Sols",
+  "label": "Well-sourced",
+  "score": 59,
+  "also_covered_urls": [
+   "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+  ]
+ },
+ {
+  "id": "2026-12-05-us-jobs-drop-6-000-in-november-as-unemployment-rate-falls-to-cecaa",
+  "date": "2026-12-05",
+  "section": "money",
+  "headline": "US jobs drop 6,000 in November as unemployment rate falls to 4%",
+  "label": "Developing",
+  "score": 48,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+  ]
+ },
+ {
+  "id": "2026-12-05-cftc-finalizes-rule-on-prediction-market-contracts-drawing-l-8f2da",
+  "date": "2026-12-05",
+  "section": "money",
+  "headline": "CFTC finalizes rule on prediction‑market contracts, drawing line on certain sports bets",
+  "label": "Developing",
+  "score": 46,
+  "also_covered_urls": [
+   "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+   "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
+  ]
+ },
+ {
+  "id": "2026-12-05-eu-commission-warns-meta-of-possible-fine-over-scam-ads-on-f-01d5f",
+  "date": "2026-12-05",
+  "section": "scam",
+  "headline": "EU Commission warns Meta of possible fine over scam ads on Facebook and Instagram",
+  "label": "Well-sourced",
+  "score": 58,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+  ]
  }
 ]
