@@ -1,0 +1,934 @@
+{
+ "date": "2026-12-06",
+ "built_at": "2026-12-06T21:22:34.458068+00:00",
+ "stories": [
+  {
+   "id": "2026-12-06-fbi-alerts-to-ai-driven-cyberattacks-using-artex-and-similar-43360",
+   "date": "2026-12-06",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "FBI alerts to AI‑driven cyberattacks using ARTEX and similar frameworks",
+   "in_brief": "The FBI warned that hackers are employing AI‑powered tools such as ARTEX to automate attacks on government and private‑sector targets worldwide. It issued defensive recommendations to help organizations counter the faster, automated threat.",
+   "so_what": "The advisory highlights a shift toward largely autonomous cyber operations, where AI agents can conduct reconnaissance, credential spraying, and data exfiltration with minimal human input. ARTEX, an open‑source penetration‑testing framework released in July, has already been linked to supply‑chain compromises and large‑scale credential‑theft campaigns, prompting its removal from GitHub and the discovery of thousands of publicly exposed consoles. By publishing indicators of compromise and hardening guidance, the FBI aims to help defenders match the speed of these attacks. Organizations should prioritize automating credential revocation, adopting short‑lived tokens, enforcing API rate limits, and limiting internet‑facing services. Monitoring identity logs for unusual activity will be critical as attackers continue to exploit misconfigurations to gain privileged access. Continued vigilance and rapid response automation are essential to mitigate the evolving AI‑driven threat landscape.",
+   "what_to_do": "1. Replace persistent machine credentials with short‑lived tokens and enforce narrow permissions. 2. Implement API rate‑limiting and continuously monitor identity and access logs for anomalous activity. 3. Reduce exposure of internet‑facing services and restrict access to administrative interfaces.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private‑sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.",
+     "source": 1,
+     "quote": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "ARTEX was pulled from GitHub on October 8 after reports of abuse, and crawl data showed 8,427 publicly exposed ARTEX consoles between June 1 and November 24, most appearing after the repository removal.",
+     "source": 2,
+     "quote": "ARTEX itself was pulled from GitHub on October 8 after reports of abuse. Copies kept spreading: a count of publicly exposed ARTEX consoles in crawl data from June 1 to November 24 found 8,427, of which 7,596 first appeared after the repository came down.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The FBI recommends automating revocation of compromised credentials, using short‑lived tokens, monitoring identity logs, applying API rate limits, and reducing internet‑facing services to defend against automated attacks.",
+     "source": 1,
+     "quote": "To defend against automated attacks, the FBI recommends: - Automating the revocation of compromised credentials and isolation of affected systems. - Replacing persistent machine credentials with short-lived tokens and narrowly scoped permissions. - Monitoring identity logs for unexpected credentials, permission changes, and privileged role assignments. - Implementing API rate limits and monitoring for abnormal request volumes. - Reducing internet-facing services and restricting access to administrative interfaces.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+     "published": "Sun, 06 Dec 2026 12:23:14 -0500",
+     "published_iso": "2026-12-06T17:23:14+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+     "published_iso": "2026-12-05T17:28:53+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.ic3.gov/PSA/2026/PSA261205"
+    },
+    {
+     "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.ic3.gov/CSA/2026/261113.pdf"
+    }
+   ],
+   "truth": {
+    "total": 67,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-06-monash-ivf-reports-data-breach-affecting-patient-health-and-69e14",
+   "date": "2026-12-06",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Monash IVF reports data breach affecting patient health and treatment records",
+   "in_brief": "Monash IVF Group said hackers accessed its network and stole personal and medical information of some patients. The breach highlights ongoing cyber risks to healthcare providers handling sensitive data.",
+   "so_what": "The incident underscores the vulnerability of fertility clinics, which store highly personal health information that can be exploited for identity theft, fraud, or blackmail. As healthcare breaches continue to rise, regulators and insurers are watching for increased costs and potential legal actions. Organizations should expect heightened scrutiny from privacy authorities, and patients may receive targeted scams using the exposed data. Monitoring developments around the breach, including any claims of ransom or data publication, will be essential for both the clinic and affected individuals.",
+   "what_to_do": "1. Apply any available security patches to web applications and servers. 2. Review and strengthen multi‑factor authentication for all staff accounts. 3. Monitor personal financial and health records for suspicious activity.",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "Monash IVF confirmed that hackers breached its network and stole health and fertility treatment information about some patients.",
+     "source": 1,
+     "quote": "Monash IVF data breach exposes fertility, patient data. Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attacker exploited a website vulnerability and used social engineering to gain access to Monash IVF’s systems.",
+     "source": 1,
+     "quote": "The firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used social engineering to access its systems.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Monash IVF has notified the Office of the Australian Information Commissioner and the Australian Cyber Security Centre about the breach.",
+     "source": 1,
+     "quote": "Monash IVF has notified the Office of the Australian Information Commissioner as well as the Australian Cyber Security Center, and has set up a dedicated support line for customers.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+     "published": "Sun, 06 Dec 2026 10:13:25 -0500",
+     "published_iso": "2026-12-06T15:13:25+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+     "published": "Sun, 06 Dec 2026 06:00:01 GMT",
+     "published_iso": "2026-12-06T06:00:01+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-06-trump-media-bitcoin-loan-faces-potential-liquidation-risk-as-d7b9b",
+   "date": "2026-12-06",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Trump Media Bitcoin Loan Faces Potential Liquidation Risk as Price Falls",
+   "in_brief": "Bitcoin's drop below estimated thresholds has sparked concerns over Trump Media's $200 million crypto-backed loan, though neither the company nor the lender has confirmed any liquidation actions.",
+   "so_what": "Trump Media & Technology Group secured a $200 million loan from Blockchain.com using Bitcoin as collateral at an initial loan-to-value ratio of 74%. The agreement allows Blockchain.com to liquidate the collateral without a margin call if the LTV reaches 87%, which would occur if the collateral value falls to roughly $229.9 million. With Bitcoin trading as low as $47,560 on Friday, the price breached estimated liquidation thresholds identified by analysts. However, neither Trump Media nor Blockchain.com has publicly confirmed any margin calls or liquidations.",
+   "what_to_do": "- Monitor Bitcoin price movements and assess exposure to crypto-backed loans.\n- Review loan agreements for collateral thresholds and liquidation provisions.",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Bitcoin traded as low as $47,560 on Friday, breaching the $49,200 to $51,500 range identified earlier in the day by CNBC as the potential liquidation threshold for the company's loan from Blockchain.com.",
+     "source": 1,
+     "quote": "Bitcoin traded as low as $47,560 on Friday, breaching the $49,200 to $51,500 range identified earlier in the day by CNBC as the potential liquidation threshold for the company's loan from Blockchain.com.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Trump Media borrowed $200 million against its Bitcoin holdings to secure the loan.",
+     "source": 1,
+     "quote": "Trump Media & Technology Group may have run into trouble with its newly refinanced debt less than a week after borrowing $200 million against its Bitcoin holdings, as the cryptocurrency plunged below the loan’s estimated liquidation price Friday.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Blockchain.com can liquidate the collateral without issuing a margin call if the loan-to-value ratio reaches 87%.",
+     "source": 1,
+     "quote": "Blockchain.com can liquidate the collateral without issuing a margin call if the loan-to-value ratio reaches 87%.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+     "published": "Fri, 04 Dec 2026 22:06:02 +0000",
+     "published_iso": "2026-12-04T22:06:02+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CoinDesk",
+     "owner": "coindesk.com",
+     "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+     "published": "Fri, 04 Dec 2026 23:51:40 +0000",
+     "published_iso": "2026-12-04T23:51:40+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: coindesk.com, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: In_brief states Bitcoin dropped below a range that triggers liquidation and mentions reports of a margin call, but the source notes neither liquidation nor margin calls have been officially confirmed."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-06-openai-and-anthropic-report-cryptographic-weaknesses-urge-fa-c7781",
+   "date": "2026-12-06",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI and Anthropic report cryptographic weaknesses, urge faster post‑quantum migration",
+   "in_brief": "OpenAI and Anthropic said researchers found longstanding mathematical flaws in some internet cryptography while testing unreleased AI models. The firms assert the issues do not threaten the public and are accelerating their shift to post‑quantum standards by early 2027.",
+   "so_what": "The disclosure highlights that current cryptographic algorithms, which secure everyday online communications, contain inherent mathematical weaknesses that have existed since their design. While the companies stress that these flaws do not compromise NIST’s post‑quantum standards or pose an immediate risk, the findings have prompted U.S. security agencies to call for a rapid transition to quantum‑resistant cryptography. By moving their own systems to post‑quantum methods within the first half of 2027, OpenAI and Anthropic aim to set an industry example and reduce the window for potential future decryption of archived data. Observers will watch how other technology firms and critical‑infrastructure operators adjust their cryptographic roadmaps and whether additional vulnerabilities are identified in legacy algorithms.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models",
+     "source": 1,
+     "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The weaknesses do not affect NIST’s post‑quantum standards and pose no immediate threat to the public",
+     "source": 2,
+     "quote": "According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "decrypt.co"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Both companies plan to migrate their systems to post‑quantum cryptography in the first half of 2027",
+     "source": 1,
+     "quote": "the companies also said they are speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.”",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "published": "2026-12-05T14:49:32-05:00",
+     "published_iso": "2026-12-05T19:49:32+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+     "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+     "published_iso": "2026-12-05T18:12:30+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+     "published": "Sun, 06 Dec 2026 11:37:58 +0000",
+     "published_iso": "2026-12-06T11:37:58+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Vox Media, decrypt.co, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-05-openai-and-anthropic-disclose-internet-cryptography-flaws-pl-a748a",
+    "date": "2026-12-05",
+    "label": "Well-sourced",
+    "score": 72
+   }
+  },
+  {
+   "id": "2026-12-06-nvidia-ceo-jensen-huang-repeatedly-states-he-does-not-recall-b3ada",
+   "date": "2026-12-06",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO Jensen Huang repeatedly states he does not recall during closed-door congressional testimony",
+   "in_brief": "During a closed-door hearing with two House committees, Nvidia CEO Jensen Huang repeatedly stated that he could not remember details or lacked knowledge when questioned about his relationship with Alice Huang and Nvidia's chip exports. Committee leaders stated his responses demonstrated a disregard for national security implications.",
+   "so_what": "The transcript release adds to ongoing scrutiny in Washington regarding Nvidia's AI chip exports and its connections to individuals flagged by officials for alleged ties to Chinese intelligence. Huang's repeated uncertainty regarding Megaspeed—a Singapore-based customer facing export-control review—and his confirmation of an affair with former Megaspeed executive Alice Huang have amplified demands for stricter regulatory oversight. Committees intend to hold further proceedings, including an upcoming appearance before the House Intelligence Committee, while Nvidia works through a delayed quarterly report filing.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward reporting of congressional testimony",
+   "claims": [
+    {
+     "claim": "Huang admitted to an affair with Alice Huang, who U.S. officials say had contact with Chinese intelligence",
+     "source": 1,
+     "quote": "Jensen Huang testified that they had both a business and an intimate relationship, and that he met with her a handful of times for sex.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Comcast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Huang could not recall details about Nvidia’s dealings with Megaspeed, including why the company was placed on a \"no‑sell\" list",
+     "source": 3,
+     "quote": "He also couldn't confirm exactly when Nvidia stopped selling chips to Megaspeed, or why it put the company on its \"no-sell\" list, claiming, \"nobody asked me.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "npr.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Huang said \"I do not recall\" 138 times and \"I don’t know\" 122 times during the closed‑door hearing",
+     "source": 2,
+     "quote": "Nvidia boss Jensen Huang said \"I do not recall\" 138 times and \"I don’t know\" 122 times in a closed-door hearing with two congressional committees on Tuesday.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+     "published": "Fri, 04 Dec 2026 22:49:54 -0500",
+     "published_iso": "2026-12-05T03:49:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 05 Dec 2026 03:44:06 GMT",
+     "published_iso": "2026-12-05T03:44:06+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+     "published": "Sat, 05 Dec 2026 13:52:30 GMT",
+     "published_iso": "2026-12-05T13:52:30+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "published": "Sat, 05 Dec 2026 16:45:11 +0000",
+     "published_iso": "2026-12-05T16:45:11+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+    "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+    }
+   ],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Comcast, Yahoo, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Copied word-for-word run from source regarding the 138 and 122 counts."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-05-nvidia-ceo-jensen-huang-repeatedly-said-he-could-not-recall-f811b",
+    "date": "2026-12-05",
+    "label": "Well-sourced",
+    "score": 68
+   }
+  },
+  {
+   "id": "2026-12-06-youtube-to-exclude-fully-ai-generated-tracks-from-subscripti-1fcf3",
+   "date": "2026-12-06",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "YouTube to exclude fully AI‑generated tracks from subscription payouts and add voice‑likeness detection",
+   "in_brief": "YouTube announced it will stop paying subscription revenue for fully AI‑generated music and is launching a tool to detect AI‑imitated singing voices. The move follows similar actions by other streaming services to limit AI music royalties.",
+   "so_what": "YouTube’s policy change means creators of fully AI‑generated songs will no longer receive a share of subscription fees, potentially reducing the financial incentive to produce such content on the platform. By adding a likeness‑detection tool for vocal imitations, YouTube aims to help artists protect their vocal identity and curb unauthorized AI reproductions. The decision aligns with recent steps by services like Tidal, which banned AI music, and reflects growing industry pressure over AI‑generated works. Observers will watch how the new detection system functions, whether it expands to other AI‑generated elements, and how artists and AI developers respond to the altered revenue landscape.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "YouTube will exclude fully AI‑generated tracks from subscription payouts",
+     "source": 2,
+     "quote": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "YouTube is launching a tool to detect AI‑generated simulations of artists’ singing voices",
+     "source": 2,
+     "quote": "YouTube is introducing a tool that will allow artists to scan YouTube for songs that appear to use an AI-generated simulation of their voice and request removal.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "YouTube is demonetizing AI‑generated music across its platforms",
+     "source": 1,
+     "quote": "YouTube is demonetizing AI‑generated music across its platforms.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Other streaming services such as Tidal have removed AI music from their royalty pools",
+     "source": 1,
+     "quote": "The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI‑generated music from their royalty pools.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "published": "2026-12-06T11:21:15-05:00",
+     "published_iso": "2026-12-06T16:21:15+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+     "published_iso": "2026-12-05T18:51:03+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-06-study-ranks-non-drug-therapies-as-most-effective-for-knee-os-64fe9",
+   "date": "2026-12-06",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Study ranks non‑drug therapies as most effective for knee osteoarthritis",
+   "in_brief": "A network meta‑analysis of 139 clinical trials involving almost 10,000 patients identified knee braces, water‑based therapy and exercise as the top non‑drug treatments for knee osteoarthritis. The findings, published in PLOS One, suggest simple, medication‑free options may outperform more advanced interventions.",
+   "so_what": "Knee osteoarthritis affects millions of older adults, causing pain and reduced mobility. Conventional management often relies on anti‑inflammatory drugs, which carry risks such as stomach ulcers, bleeding and cardiovascular problems. The new analysis, covering 139 trials and nearly 10,000 participants, used a network meta‑analysis to compare 12 drug‑free treatments. Knee braces emerged as the strongest overall performer, with hydrotherapy and exercise also ranking highly across pain reduction, function and stiffness measures. By highlighting accessible, low‑cost therapies, the study offers clinicians and patients evidence‑based alternatives that could lessen dependence on medications and their associated side effects. Future research may explore how best to integrate these therapies into standard care pathways and assess long‑term outcomes.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non‑drug treatments for knee osteoarthritis.",
+     "source": 1,
+     "quote": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The findings were published on June 18, 2025, in the open‑access journal PLOS One by Yuan Luo of the First People's Hospital of Neijiang, China, and colleagues.",
+     "source": 1,
+     "quote": "The findings were published on June 18, 2025, in the open-access journal PLOS One by Yuan Luo of the First People's Hospital of Neijiang, China, and colleagues.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Anti‑inflammatory medications can increase the risk of digestive complications, including stomach ulcers and bleeding, as well as cardiovascular problems.",
+     "source": 1,
+     "quote": "Anti-inflammatory medications are commonly used to manage these symptoms. However, they can also increase the risk of digestive complications, including stomach ulcers and bleeding, as well as cardiovascular problems.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "ScienceDaily",
+     "owner": "sciencedaily.com",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+     "published": "Sat, 05 Dec 2026 12:50:11 EST",
+     "published_iso": "2026-12-05T17:50:11+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+   ],
+   "primary": [
+    {
+     "url": "http://dx.doi.org/10.1371/journal.pone.0324864",
+     "type": "related official record",
+     "verified": true,
+     "label": "http://dx.doi.org/10.1371/journal.pone.0324864"
+    }
+   ],
+   "truth": {
+    "total": 44,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: sciencedaily.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 262,
+  "stories_considered": 12,
+  "published": 7,
+  "outlets": 25
+ }
+}

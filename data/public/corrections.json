@@ -603,5 +603,16 @@
   "from_score": 80,
   "to_score": 64,
   "note": "Rating changed from Confirmed (80) to Well-sourced (64) as new evidence came in."
+ },
+ {
+  "date": "2026-12-06",
+  "story_id": "2026-12-06-openai-and-anthropic-report-cryptographic-weaknesses-urge-fa-c7781",
+  "prior_id": "2026-12-05-openai-and-anthropic-disclose-internet-cryptography-flaws-pl-a748a",
+  "headline": "OpenAI and Anthropic report cryptographic weaknesses, urge faster post‑quantum migration",
+  "from": "Well-sourced",
+  "to": "Developing",
+  "from_score": 72,
+  "to_score": 51,
+  "note": "Rating changed from Well-sourced (72) to Developing (51) as new evidence came in."
  }
 ]
