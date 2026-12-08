@@ -1,0 +1,1367 @@
+{
+ "date": "2026-12-08",
+ "built_at": "2026-12-08T03:03:57.537201+00:00",
+ "stories": [
+  {
+   "id": "2026-12-08-doordash-breach-exposes-over-273-million-email-addresses-fol-49566",
+   "date": "2026-12-08",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "DoorDash breach exposes over 273 million email addresses following AI-assisted attack",
+   "in_brief": "Have I Been Pwned confirmed that a recent DoorDash data breach exposed 273.9 million unique email addresses, along with names, phone numbers, and delivery locations. DoorDash confirmed that threat actors used AI tools to exploit a system vulnerability, though passwords, payment details, and drivers' IDs were not compromised.",
+   "so_what": "The scale of the DoorDash breach highlights the growing risk of AI-powered cyberattacks, where automated tools quickly locate and exploit weaknesses in large-scale services. While the company says it has patched the vulnerable systems and shut down unauthorized access, the exposure of personal contact information for millions of users creates a substantial phishing and social-engineering threat. Individuals should be vigilant for suspicious messages referencing deliveries.",
+   "what_to_do": "1. Enable two-factor authentication on DoorDash and linked accounts. 2. Monitor email inboxes for unexpected messages and verify any DoorDash-related communications before clicking links or providing information.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The breach exposed 273.9 million unique email addresses linked to DoorDash.",
+     "source": 1,
+     "quote": "HIBP analyzed the received data and confirmed it contains 273.9 million unique email addresses described to originate from the DoorDash breach.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Hackers used AI tools to gain unauthorized access to DoorDash systems.",
+     "source": 3,
+     "quote": "DoorDash said in a statement that hackers had “used AI tools to gain access to information about our users” during the attack.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Passwords, payment card information, and drivers’ government‑issued IDs were not exposed.",
+     "source": 1,
+     "quote": "Passwords, payment card information, full bank account details, and drivers' government-issued identification numbers were not exposed.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+     "published": "Mon, 07 Dec 2026 09:51:42 -0500",
+     "published_iso": "2026-12-07T14:51:42+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+     "published": "Mon, 07 Dec 2026 18:42:00 +0100",
+     "published_iso": "2026-12-07T17:42:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+     "published": "Mon, 07 Dec 2026 14:33:53 +0000",
+     "published_iso": "2026-12-07T14:33:53+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+    "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 61,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, Yahoo, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: Headline states 'hundreds of millions of email addresses', which is technically plural ('hundreds'), but HIBP verified 273.9 million (just over two hundred million, but commonly phrased, let's make it tighter and strictly accurate to sources: 'over 273 million').",
+     "editor: In-brief says 'accessed data on over 273 million customers', but HIBP verified 273.9 million unique email addresses, and DoorDash has not disclosed the exact number of impacted users (source 1 and 3 note HIBP's figure of 273 million addresses). Let's attribute the 273 million figure properly to HIBP."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-08-lg-energy-solution-resumes-partial-battery-production-after-1507f",
+   "date": "2026-12-08",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "LG Energy Solution resumes partial battery production after cyberattack",
+   "in_brief": "LG Energy Solution halted production at all its factories worldwide after detecting a cyberattack on Dec. 6, 2026, and has begun restarting sites after security checks. The partial restart affects roughly one‑third of its annual revenue.",
+   "so_what": "The shutdown underscores the vulnerability of critical supply chains for electric‑vehicle batteries to cyber threats, potentially disrupting automakers that rely on LG Energy Solution, such as Tesla, GM, Toyota and Volkswagen. The incident appears to be a preemptive network shutdown rather than confirmed ransomware, and no theft of technology or data has been proven. LG Energy Solution reports that 32.4% of its revenue—about $5.8 billion—was tied to the affected plants, highlighting the financial stakes. While the company has resumed operations at several U.S. sites and later at most of its global facilities, investigators are still assessing the cause and whether the attack is linked to activity at LG CNS, the group’s IT arm. Stakeholders should monitor further updates on the full restoration timeline and any regulatory findings.",
+   "what_to_do": "1. Apply all security patches to operating systems and virtualization software. 2. Conduct a full verification of network integrity before reconnecting critical production systems. 3. Reset credentials for virtual desktop infrastructure and enforce multi‑factor authentication.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "LG Energy Solution suspended production at all its global facilities after detecting a cyberattack on Dec. 6, 2026.",
+     "source": 2,
+     "quote": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Seven of the 15 manufacturing facilities, all located in the United States, resumed production after security inspections.",
+     "source": 1,
+     "quote": "LG Energy Solution subsequently confirmed to local media that seven of its 15 manufacturing facilities had completed security inspections and resumed production. All seven are located in the U.S.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The affected facilities represent about $5.8 billion, or 32.4%, of LG Energy Solution’s annual revenue.",
+     "source": 4,
+     "quote": "The company said the affected facilities accounted for about $5.8 billion (7.6 trillion KRW), or 32.4%, of its annual revenue of $18 billion.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/lg-energy-cyberattack-factories",
+     "published": "Mon, 07 Dec 2026 13:00:00 GMT",
+     "published_iso": "2026-12-07T13:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "published": "Mon, 07 Dec 2026 15:30:40 -0500",
+     "published_iso": "2026-12-07T20:30:40+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+     "published": "Mon, 07 Dec 2026 14:15:00 +0100",
+     "published_iso": "2026-12-07T13:15:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+     "published": "Mon, 07 Dec 2026 14:18:44 +0000",
+     "published_iso": "2026-12-07T14:18:44+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/lg-energy-cyberattack-factories",
+    "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+    "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+    "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 66,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Recorded Future, Situation Publishing, Yahoo, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-08-openai-and-anthropic-report-cryptographic-weaknesses-urge-fa-c7781",
+   "date": "2026-12-08",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI and Anthropic report cryptographic weaknesses, urge faster post‑quantum migration",
+   "in_brief": "OpenAI and Anthropic said AI model testing uncovered mathematical flaws in some internet cryptography and that the issues do not affect NIST post‑quantum standards. Both firms are moving their own migrations to post‑quantum algorithms into the first half of 2027 and recommend others do the same.",
+   "so_what": "The disclosures highlight that long‑standing mathematical weaknesses exist in widely used cryptographic primitives, though the companies stress there is no immediate public danger. The findings have prompted U.S. agencies to push for accelerated adoption of post‑quantum cryptography, and major browsers and operating systems are already planning to de‑trust certificates that rely on the vulnerable curves. Organizations should therefore assess their reliance on algorithms such as P‑256, Curve25519 and RSA‑2048, and prepare to transition to stronger classical curves (e.g., P‑384, RSA‑4096) or NIST‑approved post‑quantum schemes before the 2027 deadlines. Watching upcoming guidance from the NSA, CISA and browser vendors will be key to ensuring compliance and maintaining security against future quantum‑capable adversaries.",
+   "what_to_do": "• Monitor official guidance from the U.S. government, CISA, and the NSA regarding post-quantum cryptography migrations. • Review organizational cybersecurity roadmaps to prepare for potential transitions to post-quantum standards ahead of 2027.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The weaknesses do not affect NIST’s post‑quantum standards and do not pose an immediate threat to the public",
+     "source": 3,
+     "quote": "The weaknesses don’t affect NIST’s post‑quantum standards, are unrelated to Anthropic’s recent lattice cryptography papers, and don’t pose an immediate threat to the public",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "decrypt.co",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Both companies are accelerating migration of their systems to post‑quantum cryptography, with critical systems moving in the first half of 2027",
+     "source": 2,
+     "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "OpenAI and Anthropic said AI model testing uncovered weaknesses in some of the cryptography that protects the internet",
+     "source": 1,
+     "quote": "researchers testing their unreleased AI models found weaknesses in some of the cryptography protecting the internet",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+     "published": "Mon, 07 Dec 2026 09:35:00 +0000",
+     "published_iso": "2026-12-07T09:35:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+     "published": "Sun, 06 Dec 2026 10:24:14 GMT",
+     "published_iso": "2026-12-06T10:24:14+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+     "published": "Mon, 07 Dec 2026 12:53:58 +0000",
+     "published_iso": "2026-12-07T12:53:58+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+     "published": "Sun, 06 Dec 2026 11:37:58 +0000",
+     "published_iso": "2026-12-06T11:37:58+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+    "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+    "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+    "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    }
+   ],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Comcast, decrypt.co, helpnetsecurity.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote what_to_do",
+     "editor: What_to_do section includes specific technical advice (updating browsers, changing TLS certificates, modifying Windows roots) not supported by the sources as immediate actionable steps for the general public, and contains advice/directives."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-06-openai-and-anthropic-report-cryptographic-weaknesses-urge-fa-c7781",
+    "date": "2026-12-06",
+    "label": "Developing",
+    "score": 51
+   }
+  },
+  {
+   "id": "2026-12-08-tesla-and-spacex-end-merger-talks-over-valuation-disagreemen-3c19d",
+   "date": "2026-12-08",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Tesla and SpaceX End Merger Talks Over Valuation Disagreements",
+   "in_brief": "Tesla and SpaceX announced they have ended discussions on a proposed merger, citing an inability to agree on valuation. The decision sent Tesla’s shares down roughly 11% and led both firms to dissolve the special committees that had been exploring the deal.",
+   "so_what": "The collapse of the talks removes a potential consolidation of two of Elon Musk’s largest enterprises, keeping their distinct business lines—electric vehicles, AI, rockets and satellites—separate. Investors had priced both companies at over $1 trillion, and a merger would have created one of the biggest corporate combinations in history, raising complex regulatory and governance issues, especially given SpaceX’s defense contracts and Tesla’s operations in China. The split also means Musk’s influence remains divided across two boards, which could affect strategic coordination on shared projects such as the Terafab chip venture. Market participants will watch for any future re‑engagement, as well as how each company proceeds with its independent growth plans.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Tesla and SpaceX ended merger talks because they could not reach agreement on valuation",
+     "source": 1,
+     "quote": "SpaceX's filing cited their inability to reach agreement on pricing and other terms — Tesla's specifically noted an inability to agree on valuation.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Both companies dissolved the special committees set up to explore the merger",
+     "source": 3,
+     "quote": "The filing read... the Tesla Special Committee has been dissolved, and the engagements of advisors to the Tesla Special Committee have been terminated.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "npr.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Tesla's share price fell about 11% after the announcement",
+     "source": 2,
+     "quote": "Following the announcement, Tesla's share price dropped by 11.8%.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [2]: 11"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+     "published": "Mon, 07 Dec 2026 10:38:23 -0500",
+     "published_iso": "2026-12-07T15:38:23+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 07 Dec 2026 14:50:45 GMT",
+     "published_iso": "2026-12-07T14:50:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+     "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+     "published_iso": "2026-12-07T14:09:15+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+    "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 52,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Yahoo, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-08-tesla-and-spacex-end-merger-talks-after-valuation-dispute-86682",
+   "date": "2026-12-08",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Tesla and SpaceX End Merger Talks After Valuation Dispute",
+   "in_brief": "Tesla and SpaceX announced on Monday that they have terminated merger negotiations, citing an inability to agree on price and other terms. The news sent Tesla’s stock down about 10% while both firms dissolved their special exploratory committees.",
+   "so_what": "The collapse of the proposed merger removes the prospect of combining two of Elon Musk’s largest enterprises into a single publicly traded entity, a deal that would have created one of the world’s biggest corporate Bitcoin holdings and potentially reshaped the electric‑vehicle and space‑technology markets. For investors, the immediate impact is a sharp decline in Tesla’s share price, wiping out roughly $168 billion in market value, while SpaceX’s stock saw a modest dip. Analysts had viewed a merger as a possible catalyst for growth amid slowing auto revenue and delayed rollout of Optimus robots and Cybercabs. Without the deal, Tesla must rely on its own product pipeline and autonomous‑driving initiatives to drive future earnings, and SpaceX will continue its independent strategy, including satellite and AI data‑center projects. Market participants will watch upcoming earnings reports and any further statements from the companies about strategic direction, as well as regulatory or valuation factors that could influence future partnership talks.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Tesla and SpaceX ended merger negotiations because they could not agree on valuation and other terms",
+     "source": 2,
+     "quote": "The parties were unable to reach agreement on price and other terms.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Both companies dissolved their special committees that were exploring the merger",
+     "source": 3,
+     "quote": "Both companies dissolved their special committees, with SpaceX confirming in a separate filing that it would pursue its independent business strategy.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Tesla shares fell about 10% to around $368 after the announcement",
+     "source": 1,
+     "quote": "Tesla dropped 10% on Monday to close at $368.12",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [1]: 368"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+     "published": "Mon, 07 Dec 2026 23:36:15 GMT",
+     "published_iso": "2026-12-07T23:36:15+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/",
+     "published": "Mon, 07 Dec 2026 17:13:57 +0000",
+     "published_iso": "2026-12-07T17:13:57+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+     "published": "Mon, 07 Dec 2026 18:16:03 +0000",
+     "published_iso": "2026-12-07T18:16:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+    "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/",
+    "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Yahoo, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-08-cohere-releases-transcribe-2-and-nano-models-with-lower-erro-272a8",
+   "date": "2026-12-08",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Cohere releases Transcribe 2 and Nano models with lower error rates",
+   "in_brief": "Cohere announced the Transcribe 2 speech-recognition model and a smaller Nano version that runs on consumer devices. According to the company, the updates feature reduced word error rates and higher leaderboard rankings, expanding open-source options for developers.",
+   "so_what": "Cohere reports that its 2-billion-parameter Transcribe 2 model has a lower word error rate than its earlier release, making it the top-ranked open model on Hugging Face’s OpenASR leaderboard. Its Nano counterpart, at 450 million parameters, can operate on typical consumer hardware, potentially lowering costs and increasing data-privacy control for applications such as dictation and meeting transcription. By offering Apache 2.0 licensing and on-device capability, Cohere gives developers alternatives to proprietary services, which could shift market dynamics in speech-recognition tooling.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual product announcement",
+   "claims": [
+    {
+     "claim": "Cohere launched Transcribe 2 and a Nano version with 450 million parameters that can run on consumer devices",
+     "source": 1,
+     "quote": "launched a new Nano version of the model with 450 million parameters, which can run on consumer devices.",
+     "status": "verified",
+     "corroborated_by": [
+      "cohere.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Transcribe 2 has a lower word error rate than its predecessor and is the highest‑ranked open model on HuggingFace’s OpenASR leaderboard",
+     "source": 2,
+     "quote": "Transcribe 2 is now the highest-ranked open-weight model on the Hugging Face Open ASR Leaderboard, across both English and multilingual evaluation tracks.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Transcribe 2 achieves the lowest word error rate of any open model across English and multilingual benchmarks",
+     "source": 2,
+     "quote": "Transcribe 2 achieves the lowest word error rate (WER) of any open model across English and multilingual benchmarks",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "published": "Mon, 07 Dec 2026 14:00:00 +0000",
+     "published_iso": "2026-12-07T14:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "cohere.com",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "published": "Mon, 07 Dec 2026 19:49:54 +0000",
+     "published_iso": "2026-12-07T19:49:54+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "https://cohere.com/blog/transcribe-2"
+   ],
+   "primary": [
+    {
+     "url": "https://arxiv.org/abs/1805.04699",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://arxiv.org/abs/1805.04699"
+    },
+    {
+     "url": "https://catalog.ldc.upenn.edu/LDC93S1",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://catalog.ldc.upenn.edu/LDC93S1"
+    }
+   ],
+   "truth": {
+    "total": 53,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, cohere.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Attribution missing for claims about leaderboard rankings and error rates coming from the company / blog post."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-08-nasa-roman-telescope-captures-10-gigapixel-milky-way-mosaic-bd9fa",
+   "date": "2026-12-08",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Roman Telescope Captures 10‑Gigapixel Milky Way Mosaic; Gaia Releases Detailed 3D Galactic Map",
+   "in_brief": "NASA’s Roman Space Telescope released a 10‑gigapixel image of the Mil‑Way’s edge‑on band, while ESA’s Gaia mission published its most detailed three‑dimensional map of the galaxy. Both datasets expand the observational foundation for studying stars, planets and black holes.",
+   "so_what": "The Roman image, captured in under a day, showcases more than 300 million stars and demonstrates the telescope’s ability to combine wide‑field coverage with high resolution, a capability that will underpin its upcoming Galactic Bulge Time‑Domain Survey. That survey will repeatedly image the Mil‑Way’s central region every 12 minutes for 438 days, enabling detection of microlensing events that can reveal planets ranging from Mars‑size to Jupiter‑size. Meanwhile, Gaia’s new 3‑D map, built from 66 months of observations amounting to 400 terabytes and 1.5 trillion measurements of 2.8 billion objects, identifies thousands of candidate exoplanets, millions of multiple‑star systems, and 23 dormant black holes, including the most massive known at 37 solar masses. Together, these complementary datasets provide unprecedented detail on the structure, dynamics and hidden constituents of our galaxy, setting the stage for deeper studies of planetary demographics and black‑hole populations. Future work will focus on refining planet detections from Roman’s microlensing data and exploiting Gaia’s map to trace stellar motions and uncover additional dark objects.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Roman captured a 10‑gigapixel image containing over 300 million stars in under a day.",
+     "source": 1,
+     "quote": "In under a day, we captured a 10-gigapixel image containing over 300 million stars",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Roman will view slices of the Mil‑Way’s center every 12 minutes for 438 days during its primary mission.",
+     "source": 1,
+     "quote": "For 438 days spread across Roman's five-year primary mission, Roman will view slices of the center of our galaxy every 12 minutes",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Gaia’s map is based on 66 months of data, 400 terabytes, 1.5 trillion observations of 2.8 billion stars.",
+     "source": 2,
+     "quote": "The data corresponds to records collected over 66 months... Gaia captured more than 400 terabytes of data, equivalent to nearly 1.5 trillion observations of 2.8 billion stars",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+     "published": "Mon, 07 Dec 2026 20:36:13 +0000",
+     "published_iso": "2026-12-07T20:36:13+00:00",
+     "kind": "primary",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+     "published": "Mon, 07 Dec 2026 11:30:00 +0000",
+     "published_iso": "2026-12-07T11:30:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "https://www.wired.com/story/most-detailed-3d-milky-way-map/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+    },
+    {
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-08-nasa-roman-telescope-captures-new-image-of-orion-nebula-34fd3",
+   "date": "2026-12-08",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Roman Telescope Captures New Image of Orion Nebula",
+   "in_brief": "NASA’s Nancy Grace Roman Space Telescope captured a new mosaic of the Orion Nebula during its commissioning phase. The image provides a wide view of the star-forming region, extending previous observations with high resolution.",
+   "so_what": "The Orion Nebula, a stellar nursery visible to the naked eye, has been studied for centuries, but no single observatory has previously combined a wide field with the resolution now offered by the Roman telescope. By filling a gap in its commissioning schedule, the team used the opportunity to calibrate the instrument and test mosaic‑building techniques, resulting in eight fields covering roughly 1,800 square light‑years. The near‑infrared view reveals hidden protostars, dust‑shrouded jets, and potential brown dwarfs, expanding scientists’ ability to study early‑stage star formation across the nebula. Future Roman observations will likely target similar regions, enabling systematic surveys of protoplanetary disks and outflows, and informing models of how stars and planetary systems emerge.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The Roman telescope captured eight fields that together cover about 1,800 square light‑years of the Orion Nebula.",
+     "source": 1,
+     "quote": "In just 10 hours of observation time, Roman captured eight fields that collectively cover about 1,800 square light-years.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The observation was added as a bonus activity during the telescope’s commissioning phase.",
+     "source": 1,
+     "quote": "During commissioning the timeline of activities can change rapidly, and suddenly we had a gap of time we were able to fill with a bonus activity",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "The image was released on Monday, 7 December 2026, as one of seven new images from the telescope.",
+     "source": 1,
+     "quote": "creating one of seven new images released Monday.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [1]: 7"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "published": "Mon, 07 Dec 2026 20:36:30 +0000",
+     "published_iso": "2026-12-07T20:36:30+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+   ],
+   "primary": [
+    {
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor: Specific release date '7 December 2026' is not supported by sources (source only says released Monday)",
+     "editor: Coverage size '1,800 square light-years' is not supported by sources"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-08-the-new-york-times-to-acquire-film-platform-letterboxd-for-3-f6f7b",
+   "date": "2026-12-08",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "The New York Times to Acquire Film Platform Letterboxd for $330 Million",
+   "in_brief": "The New York Times announced it will buy Letterboxd for $330 million, with the deal slated to close in the first quarter of 2027. The acquisition adds a popular film‑focused social platform, still free to use, to the Times’ growing portfolio of lifestyle products.",
+   "so_what": "The purchase expands The New York Times’ reach beyond traditional news into digital communities centered on film, complementing earlier acquisitions such as Wirecutter and Wordle. Letterboxd, founded in 2011, reports about 35 million members, many under age 35, and is described as profitable and fast‑growing. Retaining its existing leadership and operating as a stand‑alone product from Auckland, the platform will continue to offer free access alongside subscription options. Observers will watch how the Times integrates Letterboxd, whether it can accelerate growth as promised, and how the move influences competition among media companies seeking to own niche digital audiences.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward corporate acquisition",
+   "claims": [
+    {
+     "claim": "The New York Times is acquiring Letterboxd for $330 million in an all‑cash deal.",
+     "source": 1,
+     "quote": "The New York Times Co. will acquire Letterboxd, a popular film-focused social media platform, for $330 million, the company announced Monday.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The acquisition is expected to close in the first quarter of 2027.",
+     "source": 1,
+     "quote": "The deal is expected to close in the first quarter of 2027.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Letterboxd will remain free for users with some paid subscription options.",
+     "source": 2,
+     "quote": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Business",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+     "published": "Mon, 07 Dec 2026 17:15:51 GMT",
+     "published_iso": "2026-12-07T17:15:51+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+     "published": "Mon, 07 Dec 2026 14:35:25 +0000",
+     "published_iso": "2026-12-07T14:35:25+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+    "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-08-binance-shifts-15-b-in-bitcoin-and-early-miner-reactivates-7-60cd6",
+   "date": "2026-12-08",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Binance Shifts $15 B in Bitcoin and Early Miner Reactivates $714 M Amid Market Volatility",
+   "in_brief": "Binance transferred roughly $15 billion worth of bitcoin to fresh SegWit addresses, and an early miner moved about $714 million of dormant coins. The large-scale movements coincided with broader discussions regarding legacy wallet security and quantum-computing risks.",
+   "so_what": "The large-scale migrations highlight ongoing shifts in long-dormant holdings and exchange wallet management. Binance stated its $15 billion cold-wallet shift to fresh SegWit addresses was done to avoid market confusion and keep customer funds unaffected. Meanwhile, the reactivation of 15,400 BTC by an early miner—who previously challenged Craig Wright's claims in 2020—demonstrates that older coins are returning to activity. Analysts note that while such moves reduce the supply of legacy-format bitcoin, millions of coins remain in older wallet formats.",
+   "what_to_do": "1. Verify the authenticity of any unsolicited messages claiming to be from exchanges or offering to help recover moved funds. 2. Use two-factor authentication and hardware wallets for personal bitcoin storage. 3. Monitor official exchange announcements for migration updates and avoid sending funds to unverified addresses.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Binance transferred 340,525.76 bitcoin, worth about $15 billion, into eight fresh SegWit addresses.",
+     "source": 1,
+     "quote": "Binance on Sunday transferred 340,525.76 bitcoin, worth about $15 billion, into eight fresh SegWit addresses whose public keys — the visible cryptographic codes used to verify ownership — had not previously been exposed on-chain, according to data from Galaxy Research.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "An early Bitcoin miner moved 15,400 BTC, worth approximately $714 million, after nearly 17 years of inactivity.",
+     "source": 2,
+     "quote": "One of Bitcoin's earliest miners has moved 15,400 BTC worth approximately $714 million since December 2, after leaving the coins untouched for nearly 17 years.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "About 43,079 BTC that had been dormant for at least seven years, worth roughly $2 billion, have transferred since Dec. 3.",
+     "source": 1,
+     "quote": "Some 43,079 bitcoin that had been dormant for at least seven years — worth about $2 billion — have transferred since Dec. 3",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+     "published": "Tue, 08 Dec 2026 02:14:58 GMT",
+     "published_iso": "2026-12-08T02:14:58+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+     "published": "Mon, 07 Dec 2026 22:31:03 +0000",
+     "published_iso": "2026-12-07T22:31:03+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+    "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+    "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 54,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: In_brief and so_what state as fact that the activity highlights concerns over quantum-computing risks, but source 1 explicitly states 'blockchain data does not establish that the dormant holders were moving their coins because of quantum concerns'.",
+     "editor: So_what includes investment advice/hype language such as 'Go long or short Bitcoin...' or suggests what observers will watch, which violates tone and advice rules."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 386,
+  "stories_considered": 14,
+  "published": 10,
+  "outlets": 33
+ }
+}

@@ -1,0 +1,176 @@
+[
+ {
+  "section": "threat",
+  "title": "DoorDash breach exposes over 273 million email addresses following AI-assisted attack",
+  "verdict": "PUBLISH",
+  "truth": 61,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Headline states 'hundreds of millions of email addresses', which is technically plural ('hundreds'), but HIBP verified 273.9 million (just over two hundred million, but commonly phrased, let's make it tighter and strictly accurate to sources: 'over 273 million').",
+   "editor: In-brief says 'accessed data on over 273 million customers', but HIBP verified 273.9 million unique email addresses, and DoorDash has not disclosed the exact number of impacted users (source 1 and 3 note HIBP's figure of 273 million addresses). Let's attribute the 273 million figure properly to HIBP."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "TeamViewer urges immediate patch for critical CVE‑2026‑125690 vulnerability",
+  "verdict": "HOLD",
+  "truth": 34,
+  "reasons": [
+   "only 1 verified claim(s); need 2"
+  ],
+  "edits": [
+   "removed 2 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "LG Energy Solution resumes partial battery production after cyberattack",
+  "verdict": "PUBLISH",
+  "truth": 66,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "OpenAI and Anthropic report cryptographic weaknesses, urge faster post‑quantum migration",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote what_to_do",
+   "editor: What_to_do section includes specific technical advice (updating browsers, changing TLS certificates, modifying Windows roots) not supported by the sources as immediate actionable steps for the general public, and contains advice/directives."
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Tesla and SpaceX End Merger Talks Over Valuation Disagreements",
+  "verdict": "PUBLISH",
+  "truth": 52,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Tesla and SpaceX End Merger Talks After Valuation Dispute",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Cohere releases Transcribe 2 and Nano models with lower error rates",
+  "verdict": "PUBLISH",
+  "truth": 53,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Attribution missing for claims about leaderboard rankings and error rates coming from the company / blog post."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA releases first images from the Roman Space Telescope",
+  "verdict": "HOLD",
+  "truth": 85,
+  "reasons": [
+   "number '7' does not appear in any source"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Removed hype language and investment advice from the so_what field.",
+   "editor: Fixed formatting for valid JSON."
+  ],
+  "owners": 5
+ },
+ {
+  "section": "science",
+  "title": "NASA Roman Telescope Captures 10‑Gigapixel Milky Way Mosaic; Gaia Releases Detailed 3D Galactic Map",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA Roman Telescope Captures New Image of Orion Nebula",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor: Specific release date '7 December 2026' is not supported by sources (source only says released Monday)",
+   "editor: Coverage size '1,800 square light-years' is not supported by sources"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "The New York Times to Acquire Film Platform Letterboxd for $330 Million",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Binance Shifts $15 B in Bitcoin and Early Miner Reactivates $714 M Amid Market Volatility",
+  "verdict": "PUBLISH",
+  "truth": 54,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: In_brief and so_what state as fact that the activity highlights concerns over quantum-computing risks, but source 1 explicitly states 'blockchain data does not establish that the dormant holders were moving their coins because of quantum concerns'.",
+   "editor: So_what includes investment advice/hype language such as 'Go long or short Bitcoin...' or suggests what observers will watch, which violates tone and advice rules."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated video of Basingstoke protest misidentified as real footage",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated image of Russian soldiers and Ukrainian POWs debunked",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
