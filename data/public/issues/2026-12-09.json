@@ -1,0 +1,1302 @@
+{
+ "date": "2026-12-09",
+ "built_at": "2026-12-09T00:11:44.180512+00:00",
+ "stories": [
+  {
+   "id": "2026-12-09-teamviewer-issues-critical-update-for-cve-2026-125690-06a2d",
+   "date": "2026-12-09",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "TeamViewer Issues Critical Update for CVE-2026-125690",
+   "in_brief": "TeamViewer released patches for a CVSS 10.0 vulnerability that could allow remote code execution, and added a temporary server‑side block on new connections. Users are urged to update or disable the software until patched.",
+   "so_what": "The flaw, identified as CVE-2026-125690, scores the maximum 10.0 on the CVSS scale, indicating that an attacker could execute code on a device without user interaction. It impacts the core TeamViewer Remote, Tensor and ONE clients across Windows, macOS, Linux, Android and iOS, while other products such as DEX, Frontline and Engage remain unaffected. Because remote‑access tools are frequently leveraged by ransomware groups, the vulnerability presents a direct pathway into corporate networks if left unpatched. TeamViewer’s emergency update—desktop version 15.84.7 and mobile builds in the 15.84.3xx‑4xx range—addresses the issue, and a server‑side safeguard now blocks first‑time connections from untrusted partners until the client is updated. Organizations should prioritize inventory checks, apply the patches promptly, and consider network controls that block TeamViewer traffic for devices that cannot be updated, thereby reducing exposure while the fix propagates.",
+   "what_to_do": "1. Install the latest TeamViewer client (desktop 15.84.7; mobile 15.84.3xx‑4xx) from the official download page or app store. 2. Stop the TeamViewer service on devices that cannot be updated immediately. 3. Block outbound/inbound traffic to TeamViewer ports (e.g., 5938) or DNS for unpatched hosts.",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.",
+     "source": 1,
+     "quote": "The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "TeamViewer released updates fixing the flaw; desktop fix is version 15.84.7 and mobile fixes are in builds between 15.84.3xx and 15.84.4xx.",
+     "source": 2,
+     "quote": "On desktop (Windows, Linux, macOS), the fix is in version 15.84.7, and mobile apps (Android and iOS) are fixed in builds between 15.84.3xx and 15.84.4xx, depending on the app.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "A temporary server‑side measure now only allows connections from partners that have previously connected to the device.",
+     "source": 2,
+     "quote": "As a stopgap, TeamViewer has made devices running an affected version accept connections only from partners that have connected to them successfully before.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "It affects TeamViewer Remote, Tensor and ONE clients, while DEX, Frontline and Engage are not impacted.",
+     "source": 1,
+     "quote": "It impacts the following products - TeamViewer Remote - TeamViewer Tensor - TeamViewer ONE... TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not impacted by this vulnerability.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+     "published": "Mon, 07 Dec 2026 18:26:26 +0530",
+     "published_iso": "2026-12-07T12:56:26+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
+     "published": "Tue, 08 Dec 2026 09:39:44 +0000",
+     "published_iso": "2026-12-08T09:39:44+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
+     "published": "Tue, 08 Dec 2026 15:37:20 GMT",
+     "published_iso": "2026-12-08T15:37:20+00:00",
+     "kind": "vendor",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
+    "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-125690",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-125690"
+    }
+   ],
+   "truth": {
+    "total": 54,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: helpnetsecurity.com, malwarebytes.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      19,
+      25,
+      "3 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-09-fortra-revokes-all-cobalt-strike-licenses-after-ai-driven-cy-567d8",
+   "date": "2026-12-09",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Fortra revokes all Cobalt Strike licenses after AI‑driven cyber event",
+   "in_brief": "Fortra took its Cobalt Strike download server offline and revoked every existing license key following an AI‑driven cybersecurity incident. The company is issuing a new 4.13.1 version and new licenses to customers.",
+   "so_what": "The revocation affects all organizations that rely on Cobalt Strike for red‑team and penetration‑testing activities, forcing them to replace their license files and upgrade to version 4.13.1. While Fortra says customer data and download packages were not compromised, the abrupt license reset may disrupt ongoing engagements and requires immediate administrative action. The incident highlights the growing risk of AI‑enabled attacks on security tooling and underscores the need for rapid incident response and robust supply‑chain controls. Watch for the restoration of the download service, confirmation that the new licenses are in use, and any further advisories from government agencies about AI‑driven threats.",
+   "what_to_do": "1. Apply the Cobalt Strike 4.13.1 update as soon as possible. 2. Replace existing license files with the new 4.13.1 keys provided by Fortra. 3. Verify that external‑facing services for Cobalt Strike, Brand Protection, SEA, and CEP are secured or disabled until the incident is resolved.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Fortra revoked all current Cobalt Strike license keys after an AI‑driven cyberattack.",
+     "source": 1,
+     "quote": "Fortra revokes all Cobalt Strike license keys after cyberattack.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Cobalt Strike download server was taken offline on November 30, 2026 at 15:38 UTC.",
+     "source": 1,
+     "quote": "The Cobalt Strike download server was taken offline on November 30, 2026 at 15:38 UTC.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Fortra is releasing Cobalt Strike version 4.13.1 that rejects 4.13 licenses and accepts new 4.13.1 licenses.",
+     "source": 4,
+     "quote": "Fortra is releasing Cobalt Strike 4.13.1, “which is functionally the same as 4.13 but rejects any 4.13 license and accepts new 4.13.1 licenses.”",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+     "published": "Tue, 08 Dec 2026 02:36:09 -0500",
+     "published_iso": "2026-12-08T07:36:09+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+     "published": "Tue, 08 Dec 2026 17:46:00 +0100",
+     "published_iso": "2026-12-08T16:46:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+     "published": "Tue, 08 Dec 2026 19:01:48 +0530",
+     "published_iso": "2026-12-08T13:31:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+     "published": "Tue, 08 Dec 2026 12:29:35 +0000",
+     "published_iso": "2026-12-08T12:29:35+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+    }
+   ],
+   "truth": {
+    "total": 69,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Situation Publishing, bleepingcomputer.com, helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-09-anthropic-restricts-claude-models-from-aiding-cryptographic-72592",
+   "date": "2026-12-09",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic restricts Claude models from aiding cryptographic attacks",
+   "in_brief": "Anthropic announced new safeguards that block its Claude AI models from being used to develop new attacks on widely used encryption. The move follows the companies' discovery of mathematical weaknesses in elliptic‑curve cryptography while testing unreleased models.",
+   "so_what": "The restrictions limit the use of Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for research that could create novel methods to break current cryptographic algorithms, including their post‑quantum replacements. By preventing AI‑assisted cryptanalysis, Anthropic aims to reduce the risk that powerful language models accelerate the exploitation of newly found mathematical flaws, such as those reported in elliptic curve cryptography (ECC). The change comes amid a broader industry push, urged by the NSA and CISA, for organizations to transition to post‑quantum cryptography. Stakeholders should monitor guidance from standards bodies and watch for any updates to Anthropic’s policy that could affect legitimate security research or encryption implementation work.",
+   "what_to_do": "• Update cryptographic libraries to the latest versions.\n• Begin planning migration to post‑quantum algorithms where feasible.\n• Review and harden cipher suite configurations to disable weak curves.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Anthropic is prohibiting users from developing new or improved attacks against widely used cryptography",
+     "source": 1,
+     "quote": "Anthropic said it is prohibiting users from developing new or improved attacks against widely used cryptography",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The safeguards are active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2",
+     "source": 1,
+     "quote": "The new safeguards are already active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic and OpenAI independently discovered mathematical weaknesses in elliptic curve cryptography while testing unreleased AI models",
+     "source": 1,
+     "quote": "The restrictions come after Anthropic and OpenAI announced they independently discovered mathematical weaknesses in cryptography used to secure the internet while testing unreleased AI models",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+     "published": "Tue, 08 Dec 2026 17:56:57 -0500",
+     "published_iso": "2026-12-08T22:56:57+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "published": "2026-12-08T16:31:00-05:00",
+     "published_iso": "2026-12-08T21:31:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+     "published": "Tue, 08 Dec 2026 19:52:12 GMT",
+     "published_iso": "2026-12-08T19:52:12+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+     "published_iso": "2026-12-08T19:45:07+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Comcast, Vox Media, Yahoo, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-09-google-rolls-out-nano-banana-3-image-model-with-layer-editin-262cc",
+   "date": "2026-12-09",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google rolls out Nano Banana 3 image model with layer editing",
+   "in_brief": "Google launched its Nano Banana 3 AI image generator on Dec 8, 2026, adding layer‑based editing and transparent backgrounds. The model is now available globally through Google Search and other Google tools.",
+   "so_what": "Nano Banana 3 marks a shift toward professional‑grade AI image editing by letting users isolate and modify individual objects, change colors with exact hex codes, and export layered SVG files. By integrating the model into Search, Gemini, Adobe, Figma and other platforms, Google aims to capture workflows that traditionally rely on desktop design software such as Photoshop. The ability to preserve edits across multiple turns addresses a long‑standing limitation of generative image tools, potentially reducing the time and cost of creating marketing assets. Observers will watch adoption rates among Google’s Ultra and Pro subscribers and how competing services respond with comparable precision‑editing features.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based announcement with multiple sources",
+   "claims": [
+    {
+     "claim": "Google launched Nano Banana 3 on Tuesday, Dec 8, 2026.",
+     "source": 5,
+     "quote": "Google launched Nano Banana 3 on Tuesday, addressing one of the most annoying problems with AI image generators.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Nano Banana 3 can split images into editable layers and add transparent backgrounds.",
+     "source": 3,
+     "quote": "Google’s Nano Banana 3 adds layers to take on pro image editing... the ability to break images down into layers... can also add transparent backgrounds.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Google",
+      "Ziff Davis",
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The model is rolling out globally in Google Search.",
+     "source": 2,
+     "quote": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Yahoo",
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Users can edit specific objects by tapping, sketching, or prompting without altering the rest of the image.",
+     "source": 5,
+     "quote": "Users can select an object by tapping it, drawing over it, or describing it.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "Ziff Davis"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "published": "Tue, 08 Dec 2026 17:14:00 +0000",
+     "published_iso": "2026-12-08T17:14:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Google AI Blog",
+     "owner": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+     "published_iso": "2026-12-08T17:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+     "published_iso": "2026-12-08T17:00:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+     "published": "2026-12-08T17:00:00Z",
+     "published_iso": "2026-12-08T17:00:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+     "published": "Tue, 08 Dec 2026 19:46:03 +0000",
+     "published_iso": "2026-12-08T19:46:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
+   ],
+   "primary": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Google AI Blog"
+    }
+   ],
+   "truth": {
+    "total": 85,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Condé Nast, Google, Yahoo, Ziff Davis, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-09-us-doj-indicts-chinese-executive-for-diverting-nvidia-ai-chi-81267",
+   "date": "2026-12-09",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "US DOJ indicts Chinese executive for diverting Nvidia AI chips to China via Megaspeed",
+   "in_brief": "A US indictment accuses Shuwei “Sam” Shao of working with Singapore‑based Megaspeed to ship Nvidia GPUs to China, violating export controls. The case adds charges against two former Super Micro executives linked to the scheme.",
+   "so_what": "The indictment marks the first known prosecution for diverting Nvidia’s AI‑focused chips to China, highlighting government efforts to enforce export controls. Nvidia placed Megaspeed on a no‑sell list and stated it is cooperating with authorities. The case has also drawn congressional scrutiny regarding Nvidia's customer relationships.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based legal filing",
+   "claims": [
+    {
+     "claim": "Shuwei “Sam” Shao worked on behalf of Megaspeed to procure and divert Nvidia chips to China",
+     "source": 1,
+     "quote": "Shuwei \"Sam\" Shao worked alongside two other men to successfully divert Nvidia chips into China",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The indictment adds charges against two former Super Micro executives previously indicted in March",
+     "source": 4,
+     "quote": "The other two defendants, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, were previously charged in the case in March over their alleged participation",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Nvidia placed Megaspeed on a \"no‑sell\" list in 2025",
+     "source": 4,
+     "quote": "the DOJ and the Commerce Department said in November that Nvidia placed Megaspeed on its \"no sell\" list in June 2025",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+     "published_iso": "2026-12-08T18:58:15+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+     "published": "2026-12-08T14:40:46-05:00",
+     "published_iso": "2026-12-08T19:40:46+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
+     "published": "Tue, 08 Dec 2026 20:11:00 +0000",
+     "published_iso": "2026-12-08T20:11:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "published": "Tue, 08 Dec 2026 22:38:45 GMT",
+     "published_iso": "2026-12-08T22:38:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+     "published": "Tue, 08 Dec 2026 19:22:20 +0000",
+     "published_iso": "2026-12-08T19:22:20+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
+    "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+    "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    }
+   ],
+   "truth": {
+    "total": 85,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Comcast, Situation Publishing, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Jensen Huang's resignation and reinstatement details regarding Megaspeed are not fully supported or accurately detailed across primary sources (Sources 1 and 4 mention controversies/hearings, but the specific detail about brief resignation over affairs requires careful bounds to source text)",
+     "editor: Hype language and unsupported speculation in so_what (e.g. 'Ongoing congressional hearings will probe whether Nvidia knew about the diversion, and the DOJ may pursue additional charges')"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-09-comic-creator-frank-miller-dies-at-69-from-cardiovascular-di-23982",
+   "date": "2026-12-09",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Comic creator Frank Miller dies at 69 from cardiovascular disease",
+   "in_brief": "Frank Miller, the influential comic book writer and artist, died at age 69 from atherosclerotic cardiovascular disease. His death marks the loss of a figure whose work reshaped major superhero narratives and inspired numerous film adaptations.",
+   "so_what": "Frank Miller’s passing ends the career of a creator whose dark reinterpretations of characters like Batman and Daredevil helped define modern comic storytelling and influenced Hollywood adaptations such as Christopher Nolan’s Batman films and Zack Snyder’s 300. His memoir, Push the Wall, and recent public appearances—including a world‑tour and induction into the Harvey Awards Hall of Fame—demonstrated his continued relevance in both comics and popular culture. Industry observers will watch how publishers and studios handle the future of his ongoing projects, including a new Sin City comic he was developing at the time of his death, and how his estate manages licensing of his extensive body of work.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual obituary",
+   "claims": [
+    {
+     "claim": "Frank Miller died at age 69 from atherosclerotic cardiovascular disease.",
+     "source": 1,
+     "quote": "In a post to Instagram announcing the news, his family said that Miller's cause of death was atherosclerotic cardiovascular disease. He was 69.",
+     "status": "verified",
+     "corroborated_by": [
+      "hollywoodreporter.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Miller was known for seminal works including Batman: The Dark Knight Returns, Sin City and 300.",
+     "source": 1,
+     "quote": "His major works include Batman: The Dark Knight Returns, Sin City and 300.",
+     "status": "verified",
+     "corroborated_by": [
+      "hollywoodreporter.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "At the time of his death he was working on a new Sin City comic and said he had little intention of slowing down.",
+     "source": 2,
+     "quote": "At the time of his death, Miller, who never stopped loving the comic book art form, was working on a new Sin City comic and said he had little intention of slowing down.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2340010/comic-book-legend-frank-miller-has-died/",
+     "published": "Tue, 08 Dec 2026 20:15:14 +0000",
+     "published_iso": "2026-12-08T20:15:14+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "hollywoodreporter.com",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+     "published": "Tue, 08 Dec 2026 17:15:28 +0000",
+     "published_iso": "2026-12-08T17:15:28+00:00",
+     "kind": "community",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.engadget.com/2340010/comic-book-legend-frank-miller-has-died/",
+    "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 53,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, hollywoodreporter.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-09-researchers-assess-magma-volume-beneath-indonesia-s-toba-sup-a57f8",
+   "date": "2026-12-09",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Researchers assess magma volume beneath Indonesia's Toba supervolcano",
+   "in_brief": "Scientists used rock chemistry to estimate how much magma remains under the Toba caldera. The work aims to determine whether the volcano is recharging for another large eruption.",
+   "so_what": "Toba's last major eruption about 74,000 years ago released roughly 5,300 cubic kilometers of magma, creating a 100‑by‑30‑kilometer depression that now holds the world's largest volcanic lake. Over the past 1.6 million years the volcano has generated at least four eruptions of similar magnitude, making it one of the most significant volcanic threats on Earth. Traditional seismic imaging struggles to detect thin magma sheets, so the new approach—linking melt chemistry to magma volume—offers a clearer picture of the hidden magma reservoir. Understanding the amount of magma present helps assess eruption risk and informs monitoring strategies for surrounding populations. Future research will refine these estimates and integrate them with seismic data to improve early‑warning capabilities.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral scientific reporting",
+   "claims": [
+    {
+     "claim": "Around 74,000 years ago, the Toba caldera produced the largest volcanic eruption of the last 2.6 million years, emptying roughly 5,300 cubic kilometers of magma.",
+     "source": 2,
+     "quote": "Around 74,000 years ago, the Toba caldera on Sumatra produced the largest volcanic eruption of the last 2.6 million years. It emptied roughly 5,300 cubic kilometers of magma",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Toba has produced at least four cataclysms of this scale over the past 1.6 million years.",
+     "source": 2,
+     "quote": "Toba has produced at least four cataclysms of this scale over the past 1.6 million years.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Researchers developed a method using rock chemistry to estimate the amount of magma beneath Toba.",
+     "source": 2,
+     "quote": "To go around this problem, Kaus’ team started by looking at the chemistry of rocks that come out of volcanoes.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-03983-3",
+     "published": "2026-12-08",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+     "published": "Tue, 08 Dec 2026 16:52:35 +0000",
+     "published_iso": "2026-12-08T16:52:35+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-03983-3",
+    "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nature.com/articles/d41586-026-03983-3",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 74,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, nature.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-09-iron-catalyzed-photochemical-method-turns-alkenes-into-alkyl-50271",
+   "date": "2026-12-09",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Iron‑catalyzed photochemical method turns alkenes into alkylating reagents",
+   "in_brief": "Researchers at the National University of Singapore have developed a light‑driven, iron‑catalyzed reaction that breaks alkene double bonds to form new carbon‑carbon links with (hetero)aryl thiols. The approach, called the “Koh coupling,” was shown in over 90 examples and improved a drug‑candidate synthesis from ten steps to five, raising yield to 24%.",
+   "so_what": "The discovery expands the toolbox for organic synthesis by providing a way to use inexpensive, readily available alkenes as sources of alkyl groups, rather than relying on pre‑functionalized reagents that can be costly or unstable. By cleaving the C=C bond under mild UV light with an iron catalyst, chemists can construct complex molecules more efficiently, as demonstrated by the shortened synthesis of omidenepag isopropyl, a compound of pharmaceutical interest. This could accelerate the development of new pharmaceuticals and natural‑product analogues, and may inspire further research into photochemical strategies that replace precious‑metal catalysts. Future work will likely explore the reaction’s scope with diverse alkenes and thiols, scalability, and potential environmental benefits of using iron and light instead of harsher conditions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "NUS researchers pioneered an iron‑catalyzed photochemical transformation that converts alkenes into alkylating reagents for C–C bond formation with (hetero)aryl thiols.",
+     "source": 2,
+     "quote": "Researchers from the National University of Singapore (NUS) have pioneered an iron-catalyzed photochemical transformation that converts readily available alkenes into alkylating reagents, enabling the formation of carbon-carbon (C–C) bonds with sulfur-containing compounds known as (hetero)aryl thiols.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The method was demonstrated in more than 90 examples and reduced the omidenepag isopropyl synthesis from ten to five steps, increasing overall yield from under 1% to 24%.",
+     "source": 2,
+     "quote": "The coupling was demonstrated in more than 90 examples and shortened omidenepag isopropyl synthesis from 10 to five steps, raising overall yield from less than 1% to 24%.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "The reaction has been named the “Koh coupling” and enables controlled breakdown of alkene C=C bonds for new molecular construction pathways.",
+     "source": 2,
+     "quote": "The new reaction, which the researchers named the \"Koh coupling,\" enables alkenes to undergo a controlled breakdown of their C–C double bonds, opening an alternative pathway for molecular construction.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/s41586-026-11502-7",
+     "published": "2026-12-07",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-uv-iron-common-alkenes-blocks.html",
+     "published": "Tue, 08 Dec 2026 16:10:03 EST",
+     "published_iso": "2026-12-08T21:10:03+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/s41586-026-11502-7",
+    "https://phys.org/news/2026-12-uv-iron-common-alkenes-blocks.html"
+   ],
+   "primary": [
+    {
+     "url": "https://doi.org/10.1038/s41586-026-11502-7",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://doi.org/10.1038/s41586-026-11502-7"
+    },
+    {
+     "url": "https://dx.doi.org/10.1038/s41586-026-11502-7",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://dx.doi.org/10.1038/s41586-026-11502-7"
+    },
+    {
+     "url": "https://www.nature.com/articles/s41586-026-11502-7",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 60,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nature.com, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-09-whatsapp-launches-on-device-scam-alert-feature-12f79",
+   "date": "2026-12-09",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "WhatsApp launches on-device Scam Alert feature",
+   "in_brief": "WhatsApp has begun rolling out an optional Scam Alert that warns users of messages that may be scams, while keeping chats encrypted. The on‑device tool lets users block, report or trust the conversation after a warning.",
+   "so_what": "The introduction of Scam Alert represents Meta’s effort to curb fraud on its most‑used messaging platform without compromising privacy. By analyzing conversational patterns locally, the feature can pause suspicious chats and display the sender’s location and shared groups, giving recipients a chance to verify legitimacy before responding. Because the model runs on the phone and never uploads message content, end‑to‑end encryption remains intact, addressing privacy concerns that have hampered earlier anti‑spam measures. Users can help improve detection by marking chats as trusted or sharing recent messages with WhatsApp, while Meta logs only aggregated warning statistics. Watch for broader language support later next year and for any updates on detection accuracy as more users enable the feature.",
+   "what_to_do": "1. Open WhatsApp Settings → Account → Scam Alert and turn the feature on. 2. When a warning appears, check the sender’s location and shared groups, then block or report the chat if it looks suspicious. 3. If the warning is a false positive, mark the chat as trusted or optionally share the last five messages with WhatsApp to improve the model.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "WhatsApp introduced an optional Scam Alert that warns users when a message might be a scam",
+     "source": 1,
+     "quote": "Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Scam Alert runs entirely on users' devices and keeps messages protected by end‑to‑end encryption",
+     "source": 1,
+     "quote": "The popular messaging platform also emphasized that Scam Alert runs entirely on users' devices and personal messages remain private and are protected with end-to-end encryption.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "After a warning, users can block, report or mark the chat as trusted",
+     "source": 2,
+     "quote": "The recipient can block or report the sender, or mark the chat as trusted and continue the conversation.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+     "published": "Tue, 08 Dec 2026 13:14:42 +0530",
+     "published_iso": "2026-12-08T07:44:42+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/",
+     "published": "Tue, 08 Dec 2026 11:07:30 +0000",
+     "published_iso": "2026-12-08T11:07:30+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 504,
+  "stories_considered": 13,
+  "published": 9,
+  "outlets": 34
+ }
+}

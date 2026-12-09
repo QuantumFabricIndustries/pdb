@@ -1,0 +1,138 @@
+[
+ {
+  "section": "threat",
+  "title": "TeamViewer Issues Critical Update for CVE-2026-125690",
+  "verdict": "PUBLISH",
+  "truth": 54,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Fortra revokes all Cobalt Strike licenses after AI‑driven cyber event",
+  "verdict": "PUBLISH",
+  "truth": 69,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Anthropic restricts Claude models from aiding cryptographic attacks",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Google rolls out Nano Banana 3 image model with layer editing",
+  "verdict": "PUBLISH",
+  "truth": 85,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "US DOJ indicts Chinese executive for diverting Nvidia AI chips to China via Megaspeed",
+  "verdict": "PUBLISH",
+  "truth": 85,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Jensen Huang's resignation and reinstatement details regarding Megaspeed are not fully supported or accurately detailed across primary sources (Sources 1 and 4 mention controversies/hearings, but the specific detail about brief resignation over affairs requires careful bounds to source text)",
+   "editor: Hype language and unsupported speculation in so_what (e.g. 'Ongoing congressional hearings will probe whether Nvidia knew about the diversion, and the DOJ may pursue additional charges')"
+  ],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "Comic creator Frank Miller dies at 69 from cardiovascular disease",
+  "verdict": "PUBLISH",
+  "truth": 53,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA’s Roman Space Telescope releases first wide-field images",
+  "verdict": "HOLD",
+  "truth": 61,
+  "reasons": [
+   "only 1 verified claim(s); need 2"
+  ],
+  "edits": [
+   "removed 2 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "science",
+  "title": "Researchers assess magma volume beneath Indonesia's Toba supervolcano",
+  "verdict": "PUBLISH",
+  "truth": 74,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Iron‑catalyzed photochemical method turns alkenes into alkylating reagents",
+  "verdict": "PUBLISH",
+  "truth": 60,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "WhatsApp launches on-device Scam Alert feature",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "Two LA wine shop videos show separate quakes, not fabricated footage",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Old exercise video misrepresented as Iranian missile strike on US ships",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated video of Basingstoke protest debunked",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
