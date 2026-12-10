@@ -1,0 +1,187 @@
+[
+ {
+  "section": "threat",
+  "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'str' object has no attribute 'get'"
+  ],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Microsoft patches critical ASP.NET flaw as exploitation begins within hours",
+  "verdict": "PUBLISH",
+  "truth": 90,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Microsoft releases December 2026 Patch Tuesday fixing 1,300+ flaws, leaves Exchange OWA zero‑day unpatched",
+  "verdict": "PUBLISH",
+  "truth": 93,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Fortra revokes all Cobalt Strike licenses after AI‑driven cyberattack",
+  "verdict": "PUBLISH",
+  "truth": 69,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Draft claims version 4.13.1 immediately invalidates existing keys, but sources state 'existing installations will not stop working immediately' and 'installation will keep working until your 4.13 license expires'.",
+   "editor: Draft includes specific operational instructions in what_to_do not strictly supported or verified by the source texts."
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Google rolls out Nano Banana 3 image model in Search with layer‑based editing",
+  "verdict": "PUBLISH",
+  "truth": 78,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Anthropic launches Claude Explore page for sharing AI-generated artifacts",
+  "verdict": "PUBLISH",
+  "truth": 42,
+  "reasons": [],
+  "edits": [
+   "removed 2 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor: Included specific release date 'Dec. 9, 2026' which is not supported by sources (sources just say 'today')"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "US DOJ indicts three men over Nvidia chip smuggling; Nvidia cuts CEO salary to $1",
+  "verdict": "PUBLISH",
+  "truth": 53,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 5
+ },
+ {
+  "section": "science",
+  "title": "OpenAI reports water and electricity use per ChatGPT query",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Ancient DNA reveals European dog lineages split in Middle Ages",
+  "verdict": "PUBLISH",
+  "truth": 74,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "Fed raises rates to 4%-4.25% despite President Trump's calls for cuts",
+  "verdict": "PUBLISH",
+  "truth": 54,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word run from source: 'help support a timely return of inflation to the Committee's 2% goal'"
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Fundwell Boosts App Completion by Using Verified Financial Data",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: What_to_do section gives consumer advice rather than business/professional actions aligned with the story about B2B fraud prevention and onboarding.",
+   "editor: So_what includes speculation and unsolicited advice ('Companies watching this development should consider...')."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Siri Co‑founder Launches Protocol to Reduce Online Shopping Scams",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Included unsupported details like financial-institution tokens not present in the source text.",
+   "editor: Provided actionable advice not directly supported by the source."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Former Scam Compound Victim Wins Whistleblowing Prize After Exposing Crypto Fraud",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Deepfake video falsely claims Martin Lewis says TV licence will be £150 per person",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact-check: LA wine shop videos show separate quake and aftershock, not staged footage",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Old exercise video misrepresented as Iranian missile strike on US ships",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

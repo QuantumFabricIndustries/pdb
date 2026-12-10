@@ -1,0 +1,1359 @@
+{
+ "date": "2026-12-10",
+ "built_at": "2026-12-10T04:19:18.443425+00:00",
+ "stories": [
+  {
+   "id": "2026-12-10-microsoft-patches-critical-asp-net-flaw-as-exploitation-begi-bbc9d",
+   "date": "2026-12-10",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft patches critical ASP.NET flaw as exploitation begins within hours",
+   "in_brief": "Microsoft released fixes for CVE‑2026‑142748, a critical remote‑code‑execution bug in classic ASP.NET, on December 2026 Patch Tuesday. Threat‑intel firms reported active exploitation attempts within hours of disclosure.",
+   "so_what": "The NemesIIS vulnerability affects the ASP.NET runtime compilation pipeline on the .NET Framework, allowing unauthenticated attackers to execute code on vulnerable IIS servers without user interaction. Although .NET 5, .NET Core and ASP.NET Core are not impacted, the flaw’s presence in the underlying framework means any server with ASP.NET enabled is at risk, regardless of the hosted application. Within less than a day of public disclosure, multiple security firms observed dozens of exploitation attempts from dozens of IP addresses, confirming that threat actors are actively probing the large attack surface. Organizations should prioritize applying Microsoft’s December 2026 patches and restart affected servers, while interim Azure WAF rules and third‑party mitigations can provide temporary protection for systems that cannot be patched immediately.",
+   "what_to_do": "1. Apply the December 2026 Patch Tuesday updates for Microsoft IIS/ASP.NET and restart the server. 2. Enable Microsoft’s interim Azure Web Application Firewall (WAF) rules if immediate restart isn’t possible. 3. Verify that .NET 5, .NET Core or ASP.NET Core are used instead of the vulnerable .NET Framework where feasible.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "CVE‑2026‑142748 is a critical unauthenticated remote‑code‑execution vulnerability in classic ASP.NET that was patched on December 2026 Patch Tuesday",
+     "source": 1,
+     "quote": "Tracked as CVE-2026-142748 (CVSS score of 9.8) ... Microsoft released fixes for the flaw on December 2026 Patch Tuesday",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Exploitation attempts were observed within hours of disclosure, with 126 attempts from 16 unique IP addresses",
+     "source": 3,
+     "quote": "According to data from threat intelligence firm Previdian, the shortcoming has already witnessed 126 exploitation attempts from 16 unique attacker IP addresses against its sensors",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "ASP.NET Core and .NET 5 and later are not affected by the NemesIIS flaw",
+     "source": 1,
+     "quote": "ASP.NET Core and .NET 5 and later are not affected",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+     "published": "Wed, 09 Dec 2026 11:41:47 +0000",
+     "published_iso": "2026-12-09T11:41:47+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+     "published": "Wed, 09 Dec 2026 21:52:52 +0100",
+     "published_iso": "2026-12-09T20:52:52+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "published": "Wed, 09 Dec 2026 16:56:24 +0530",
+     "published_iso": "2026-12-09T11:26:24+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+    "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+    "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+    "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability"
+    },
+    {
+     "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+    }
+   ],
+   "truth": {
+    "total": 90,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-10-microsoft-releases-december-2026-patch-tuesday-fixing-1-300-0ad05",
+   "date": "2026-12-10",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft releases December 2026 Patch Tuesday fixing 1,300+ flaws, leaves Exchange OWA zero‑day unpatched",
+   "in_brief": "Microsoft issued updates addressing more than 1,300 security vulnerabilities on Dec. 9, 2026, but the critical Outlook Web Access zero‑day (CVE‑2026‑145693) remains unpatched. The agency also released a fix for an actively exploited Azure API Management flaw (CVE‑2026‑139934).",
+   "so_what": "The sheer volume of patches—over 1,300 CVEs, including 105 rated critical—reflects an unprecedented pace of vulnerability remediation at Microsoft, yet the persistence of a live Exchange zero‑day leaves many organizations exposed to credential theft and email manipulation. Administrators of Exchange Server 2016 and 2019 are advised that Microsoft considers these versions permanently vulnerable until a fix is issued, making mitigation essential. The Azure API Management bug, scored 9.8 CVSS, has already been used to steal API credentials, prompting immediate credential rotation. Stakeholders should monitor Microsoft’s mitigation guidance, apply the December updates promptly, and track forthcoming patches for the OWA flaw, as exploitation continues in the wild.",
+   "what_to_do": "1. Apply the December 2026 Patch Tuesday updates to all affected Windows, Office, and Azure components. 2. Verify that the temporary mitigation for Outlook Web Access (CVE‑2026‑145693) is enabled on all Exchange servers. 3. Rotate any Azure API Management credentials that may have been exposed.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Microsoft released updates fixing more than 1,300 security holes in its December 2026 Patch Tuesday.",
+     "source": 1,
+     "quote": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "A critical Outlook Web Access zero‑day (CVE‑2026‑145693) is being exploited and has not been patched.",
+     "source": 1,
+     "quote": "Microsoft disclosed on Sunday, December 6 that attackers are exploiting a cross-site scripting bug in Outlook Web Access (CVE-2026-145693).",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "An Azure API Management vulnerability (CVE‑2026‑139934) was actively exploited and a fix has been issued.",
+     "source": 1,
+     "quote": "Another catch this month is CVE-2026-139934, an Azure API Management vulnerability that earned a 9.8 CVSS (severity) scale and was being actively exploited. Microsoft has issued a fix for the flaw",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Krebs on Security",
+     "owner": "krebsonsecurity.com",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+     "published": "Wed, 09 Dec 2026 00:42:14 +0000",
+     "published_iso": "2026-12-09T00:42:14+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+     "published": "Tue, 08 Dec 2026 18:58:50 +0000",
+     "published_iso": "2026-12-08T18:58:50+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Dark Reading",
+     "owner": "Informa TechTarget",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+     "published": "Tue, 08 Dec 2026 22:35:06 GMT",
+     "published_iso": "2026-12-08T22:35:06+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+    "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+    },
+    {
+     "url": "https://isc.sans.edu/vuln.html?cve=2026-145705",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://isc.sans.edu/vuln.html?cve=2026-145705"
+    },
+    {
+     "url": "https://isc.sans.edu/forums/diary/Microsoft%20Patch%20Tuesday%3A%20December%202026/33588/",
+     "type": "official record",
+     "verified": true,
+     "label": "https://isc.sans.edu/forums/diary/Microsoft%20Patch%20Tuesday%3A%20December%202026/33588/"
+    }
+   ],
+   "truth": {
+    "total": 93,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Informa TechTarget, krebsonsecurity.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-10-fortra-revokes-all-cobalt-strike-licenses-after-ai-driven-cy-82dd4",
+   "date": "2026-12-10",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Fortra revokes all Cobalt Strike licenses after AI‑driven cyberattack",
+   "in_brief": "Fortra announced it has invalidated every existing Cobalt Strike license key following an AI‑driven cyberattack and released version 4.13.1, requiring new keys for future use.",
+   "so_what": "The revocation impacts organizations using Cobalt Strike for penetration testing, requiring them to obtain new license files and transition to version 4.13.1. Fortra states that, at this time, there is no evidence of customer information or download packages being compromised. The incident underscores the evolving landscape of AI-assisted cyber threats.",
+   "what_to_do": "1. Obtain new license keys distributed by Fortra. 2. Upgrade Cobalt Strike installations to version 4.13.1.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Fortra revoked all existing Cobalt Strike license keys after an AI‑driven cybersecurity event.",
+     "source": 1,
+     "quote": "Fortra has revoked all existing Cobalt Strike license keys in response to what it describes as an “AI-driven cybersecurity event.”",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Cobalt Strike download server was taken offline on November 30 and restored on December 8.",
+     "source": 1,
+     "quote": "The server hosting Cobalt Strike downloads was shut down on November 30 and brought back online on December 8.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Fortra released Cobalt Strike version 4.13.1 that only works with newly issued licenses.",
+     "source": 1,
+     "quote": "Fortra announced Cobalt Strike version 4.13.1 on Monday. The new version only works with newly issued licenses.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Fortra says it believes customer information and download packages were not impacted.",
+     "source": 3,
+     "quote": "Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The download server was back online as of December 8, 2026 at 9:55 p.m. UTC.",
+     "source": 3,
+     "quote": "As of December 8, 2026, at 9:55 p.m. UTC, the Cobalt Strike download server is back online.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+     "published": "Wed, 09 Dec 2026 12:41:11 +0000",
+     "published_iso": "2026-12-09T12:41:11+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+     "published": "Tue, 08 Dec 2026 17:46:00 +0100",
+     "published_iso": "2026-12-08T16:46:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+     "published": "Tue, 08 Dec 2026 19:01:48 +0530",
+     "published_iso": "2026-12-08T13:31:48+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Dark Reading",
+     "owner": "Informa TechTarget",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+     "published": "Wed, 09 Dec 2026 21:14:07 GMT",
+     "published_iso": "2026-12-09T21:14:07+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+    "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 69,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Informa TechTarget, Situation Publishing, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      6,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: Draft claims version 4.13.1 immediately invalidates existing keys, but sources state 'existing installations will not stop working immediately' and 'installation will keep working until your 4.13 license expires'.",
+     "editor: Draft includes specific operational instructions in what_to_do not strictly supported or verified by the source texts."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-09-fortra-revokes-all-cobalt-strike-licenses-after-ai-driven-cy-567d8",
+    "date": "2026-12-09",
+    "label": "Well-sourced",
+    "score": 69
+   }
+  },
+  {
+   "id": "2026-12-10-google-rolls-out-nano-banana-3-image-model-in-search-with-la-0def4",
+   "date": "2026-12-10",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google rolls out Nano Banana 3 image model in Search with layer‑based editing",
+   "in_brief": "Google announced that its new AI image model, Nano Banana 3, is now available worldwide in Google Search. The model adds object‑level editing, layer separation and transparent‑background support.",
+   "so_what": "Nano Banana 3 expands the capabilities of AI‑generated imagery by letting users edit individual elements without re‑creating an entire picture, a limitation that has hampered earlier generators. By exposing the model through Search and integrating it with tools such as Adobe, Figma and Unreal Engine, Google aims to bring AI‑driven design closer to professional workflows and potentially reduce reliance on traditional desktop editors. The feature set—layer extraction, precise color and font controls, and SVG export—targets marketers and designers who need consistent branding across assets. Observers will watch how quickly developers adopt the API, whether competing services add similar layer functions, and how the market for graphic‑design software responds.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward product announcement",
+   "claims": [
+    {
+     "claim": "Nano Banana 3 is being rolled out globally in Google Search.",
+     "source": 1,
+     "quote": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis",
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The model can split a flat image into separate layers for background, objects and text.",
+     "source": 2,
+     "quote": "Nano Banana 3 can split a flat image into separate layers for background, objects, and text, and then fill in the hidden areas behind each element.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Google is integrating Nano Banana 3 with Adobe, Figma, Comfy and Unreal Engine for professional workflows.",
+     "source": 3,
+     "quote": "Google is integrating the model into Adobe, Figma, Comfy, and Unreal Engine, targeting professional creative workflows.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Users can edit specific objects by tapping, sketching or prompting, while the rest of the composition stays intact.",
+     "source": 3,
+     "quote": "Users can select an object by tapping it, drawing over it, or describing it. Google says the model can modify that particular element without altering the rest of the composition.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The model supports native 1K and 2K generation with upscaling options up to 8K.",
+     "source": 3,
+     "quote": "The model supports native 1K and 2K generation, with upscaling options reaching 8K.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Google AI Blog",
+     "owner": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+     "published_iso": "2026-12-08T17:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+     "published": "2026-12-08T17:00:00Z",
+     "published_iso": "2026-12-08T17:00:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+     "published": "Tue, 08 Dec 2026 19:46:03 +0000",
+     "published_iso": "2026-12-08T19:46:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+    "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
+   ],
+   "primary": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Google AI Blog"
+    }
+   ],
+   "truth": {
+    "total": 78,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Google, Ziff Davis, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      6,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-09-google-rolls-out-nano-banana-3-image-model-with-layer-editin-262cc",
+    "date": "2026-12-09",
+    "label": "Confirmed",
+    "score": 85
+   }
+  },
+  {
+   "id": "2026-12-10-anthropic-launches-claude-explore-page-for-sharing-ai-genera-7cf3b",
+   "date": "2026-12-10",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic launches Claude Explore page for sharing AI-generated artifacts",
+   "in_brief": "Anthropic released a new Explore page for Claude that lets users discover and reuse artifacts created by coworkers. The feature is in beta on web and desktop, limited to Team and Enterprise plans and unavailable in mobile apps and HIPAA-ready organizations.",
+   "so_what": "The Explore page is designed to reduce duplicated effort by surfacing internal AI‑generated tools such as dashboards, calculators and mini‑apps. By centralising these artifacts, companies can streamline workflows, accelerate onboarding and encourage internal knowledge sharing. Anthropic’s approach differs from OpenAI’s earlier custom‑GPT marketplace by keeping collections private to each organization and offering a curated public showcase. Administrators can feature popular artifacts, and users can opt‑in to make their creations discoverable. Watch for broader rollout beyond the beta, potential policy changes for EU/UK users, and how enterprises adopt the feature for internal productivity.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual product announcement",
+   "claims": [
+    {
+     "claim": "The Explore page is in beta on web and desktop and is not available in the EU or the U.K.",
+     "source": 1,
+     "quote": "The new Explore page is in beta on the web and desktop and is available worldwide except in the EU and the U.K.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis",
+      "claude.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The feature lets users share artifacts within their organization and also browse a public page of examples.",
+     "source": 3,
+     "quote": "Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "Ziff Davis"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Artifacts can be installed as Mac or Windows apps and may include live data.",
+     "source": 3,
+     "quote": "Artifacts can use live data, you can ask Claude questions in them, and you can install artifacts as apps on Mac or Windows.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Anthropic released a new Claude Explore page on Dec. 9, 2026.",
+     "source": 1,
+     "quote": "Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues and adapt them to their own work.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [1]: 9"
+     ]
+    },
+    {
+     "claim": "Explore is off by default for Enterprise accounts and not available to HIPAA‑ready organizations.",
+     "source": 1,
+     "quote": "Explore is turned off by default for Enterprise accounts, and “isn’t available to HIPAA-ready organizations yet,” Anthropic said.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "published": "Wed, 09 Dec 2026 19:00:00 +0000",
+     "published_iso": "2026-12-09T19:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+     "published": "2026-12-09T19:00:00Z",
+     "published_iso": "2026-12-09T19:00:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Hacker News",
+     "owner": "claude.com",
+     "url": "https://claude.com/resources/articles/explore-artifacts",
+     "published": "Wed, 09 Dec 2026 21:50:25 +0000",
+     "published_iso": "2026-12-09T21:50:25+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+    "https://claude.com/resources/articles/explore-artifacts"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 42,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Yahoo, Ziff Davis, claude.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      15,
+      25,
+      "3 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      6,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -10,
+      0,
+      "2 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 2 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor: Included specific release date 'Dec. 9, 2026' which is not supported by sources (sources just say 'today')"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-10-us-doj-indicts-three-men-over-nvidia-chip-smuggling-nvidia-c-63d0c",
+   "date": "2026-12-10",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "US DOJ indicts three men over Nvidia chip smuggling; Nvidia cuts CEO salary to $1",
+   "in_brief": "The Department of Justice charged three individuals with a scheme to divert Nvidia chips to China, and Nvidia responded by reducing CEO Jensen Huang's base salary to $1 through 2028. Both actions highlight heightened scrutiny of export‑control compliance and corporate governance at the chipmaker.",
+   "so_what": "The indictment underscores the U.S. government’s aggressive enforcement of export‑control rules amid concerns that advanced AI chips could bolster Chinese military capabilities. By targeting a network that used dummy servers and front companies, authorities aim to deter similar violations and signal that even high‑value technology sectors are not immune to prosecution. Nvidia’s salary cut and the forfeiture of $189 million in share awards are symbolic moves intended to restore investor confidence after a series of scandals involving the CEO’s personal relationships and alleged ties to a Chinese‑linked firm. Stakeholders will watch for further legal developments, potential fines, and how the board strengthens compliance and succession planning to protect the company’s market position.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced factual reporting",
+   "claims": [
+    {
+     "claim": "The Department of Justice indicted three men for conspiring to smuggle Nvidia chips into China in violation of export controls.",
+     "source": 1,
+     "quote": "the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Huang forfeited about $189 million in unvested share awards when he resigned.",
+     "source": 4,
+     "quote": "Nvidia CEO Jensen Huang forfeited unvested stock awards the company valued at about $189 million when he resigned in November",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "npr.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Nvidia reduced CEO Jensen Huang’s annual base salary to $1 through fiscal 2028.",
+     "source": 2,
+     "quote": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive... He will not participate in any cash incentive plan up to 2028 nor receive any new equity awards during that time.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+     "published": "Wed, 09 Dec 2026 21:15:28 +0000",
+     "published_iso": "2026-12-09T21:15:28+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 03:59:52 GMT",
+     "published_iso": "2026-12-10T03:59:52+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+     "published": "Wed, 09 Dec 2026 18:47:39 -0500",
+     "published_iso": "2026-12-09T23:47:39+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "published": "Thu, 10 Dec 2026 03:13:46 GMT",
+     "published_iso": "2026-12-10T03:13:46+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "published": "Wed, 09 Dec 2026 21:48:56 +0000",
+     "published_iso": "2026-12-09T21:48:56+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    }
+   ],
+   "truth": {
+    "total": 53,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Comcast, Condé Nast, Yahoo, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-10-openai-reports-water-and-electricity-use-per-chatgpt-query-6a1cc",
+   "date": "2026-12-10",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI reports water and electricity use per ChatGPT query",
+   "in_brief": "OpenAI released data showing the amount of water and electricity consumed to answer a typical ChatGPT or Codex request. The figures illustrate both direct data‑center use and the water needed to generate the electricity.",
+   "so_what": "The disclosed metrics provide the first industry‑level accounting of both direct and indirect water consumption for AI queries, helping policymakers, researchers, and the public gauge the environmental footprint of large‑scale language models. By breaking out median, average and 90th‑percentile values, the report shows that a typical query uses only a fraction of a milliliter of water at the data center, but when accounting for electricity generation in the U.S., water use rises to about a fifth of a teaspoon. These numbers contrast with earlier, much larger estimates that did not separate direct and indirect use, highlighting how methodology affects perceived impact. Future monitoring will likely focus on reducing both energy intensity and the water intensity of power generation supporting AI services.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "The median electricity use per query is 0.33 watt‑hours, about as much as a TV uses in 15 seconds",
+     "source": 2,
+     "quote": "Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The median water consumed at the data center per query is 0.002 milliliters, a drop about the size of a sesame seed",
+     "source": 2,
+     "quote": "Median: 0.002 milliliters, a drop about the size of a sesame seed.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The median water consumed to generate electricity for a query at U.S. sites is 0.91 milliliters, about a fifth of a teaspoon",
+     "source": 2,
+     "quote": "Median: 0.91 milliliters, about a fifth of a teaspoon.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-04017-8",
+     "published": "2026-12-09",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "openai.com",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+     "published": "Wed, 09 Dec 2026 21:02:22 +0000",
+     "published_iso": "2026-12-09T21:02:22+00:00",
+     "kind": "community",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-04017-8",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.epa.gov/sites/default/files/2017-02/documents/ws-ourwater-shower-better-learning-resource_0.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.epa.gov/sites/default/files/2017-02/documents/ws-ourwater-shower-better-learning-resource_0.pdf"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-04017-8",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nature.com, openai.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-10-ancient-dna-reveals-european-dog-lineages-split-in-middle-ag-919cd",
+   "date": "2026-12-10",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Ancient DNA reveals European dog lineages split in Middle Ages",
+   "in_brief": "Researchers sequenced 51 ancient European dogs and compared them to modern breeds, finding that most modern breed lineages diverged in the high Middle Ages. The study shows earlier dog populations were genetically homogeneous after the Bronze Age.",
+   "so_what": "The findings clarify when the genetic diversity that underpins today’s dog breeds collapsed, indicating that the distinct breeds we recognize today arose much later than previously thought. By pinpointing a Middle‑Age split, the work challenges assumptions that breed formation began in the 19th‑century kennel‑club era and suggests that selective breeding practices earlier than that already set the stage for modern breeds. This deeper timeline helps scientists understand how human cultural shifts, such as the rise of formal hunting and herding roles, influenced canine genetics. Future research may focus on identifying specific traits selected during this period and on expanding the ancient DNA record to other regions to see if similar patterns occurred elsewhere.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely scientific reporting",
+   "claims": [
+    {
+     "claim": "The researchers sequenced the genomes of 51 dogs from Spain, Germany, and Hungary ranging from 5,800 to 127 years old.",
+     "source": 2,
+     "quote": "The researchers sequenced the genomes of 51 dogs from Spain, Germany, and Hungary, ranging from 5,800 to just 127 years old.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Most modern breed lineages began to split off in the high Middle Ages, with the dachshund genetically distinct centuries before its official breed formation.",
+     "source": 2,
+     "quote": "They found that the lineages that would later become modern breeds began to split off in the high Middle Ages and that at least one of them, the dachshund, was genetically distinct centuries before the breed was officially born.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Starting around 4,000 years ago, European dogs formed a homogeneous population as eastern and western ancestries merged.",
+     "source": 2,
+     "quote": "Starting around 4,000 years ago, in the Bronze Age, European dogs settled into one homogeneous population as the eastern and western ancestries evened out over generations of continent-wide breeding.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-03619-6",
+     "published": "2026-12-09",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+     "published": "Wed, 09 Dec 2026 19:11:57 +0000",
+     "published_iso": "2026-12-09T19:11:57+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-03619-6",
+    "https://www.nature.com/articles/s41586-026-11383-w",
+    "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+   ],
+   "primary": [
+    {
+     "url": "https://doi.org/10.1038/s41586-026-11383-w",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://doi.org/10.1038/s41586-026-11383-w"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-03619-6",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 74,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, nature.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-10-fed-raises-rates-to-4-4-25-despite-president-trump-s-calls-f-7e2c4",
+   "date": "2026-12-10",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Fed raises rates to 4%-4.25% despite President Trump's calls for cuts",
+   "in_brief": "The Federal Reserve lifted its target federal‑funds rate to a 4%‑4.25% range in its December meeting, while President Donald Trump publicly urged a large rate cut. The move signals continued tightening to curb inflation, even as political pressure mounts.",
+   "so_what": "The rate increase reflects the Fed’s commitment to bring inflation back to its 2% target. Officials noted that the adjustment aims to foster a steady return to the desired price stability. By raising borrowing costs, the Fed attempts to cool price growth, though higher rates can also reduce the appeal of riskier investments like cryptocurrencies. President Trump’s demand for a major rate cut highlights ongoing political friction regarding monetary policy, though the central bank operates independently. Economists surveyed by Reuters anticipate further rate hikes in 2027, indicating that monetary tightening may persist.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced factual reporting",
+   "claims": [
+    {
+     "claim": "The Fed raised its target rate to a 4%-4.25% range in its December meeting.",
+     "source": 1,
+     "quote": "The Fed raised rates to 4%-4.25% as inflation remains above the Fed's target.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "President Donald Trump publicly called for a large rate cut, writing \"WE DON'T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE\" on Truth Social.",
+     "source": 2,
+     "quote": "“WE DON'T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE,” Trump wrote on Truth Social.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Economists expect further rate hikes in 2027, with many forecasting additional tightening after December.",
+     "source": 2,
+     "quote": "All 93 economists surveyed by Reuters between November 30 and December 2 predicted a quarter-point increase, with 52 expecting further tightening after December—a significant reversal from a month earlier.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 09 Dec 2026 21:05:59 GMT",
+     "published_iso": "2026-12-09T21:05:59+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+     "published": "Tue, 08 Dec 2026 19:16:03 +0000",
+     "published_iso": "2026-12-08T19:16:03+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+    "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+    "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+   ],
+   "primary": [
+    {
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+    }
+   ],
+   "truth": {
+    "total": 54,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Copied word-for-word run from source: 'help support a timely return of inflation to the Committee's 2% goal'"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 539,
+  "stories_considered": 16,
+  "published": 9,
+  "outlets": 35
+ }
+}

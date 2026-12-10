@@ -9873,5 +9873,130 @@
    "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
    "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/"
   ]
+ },
+ {
+  "id": "2026-12-10-microsoft-patches-critical-asp-net-flaw-as-exploitation-begi-bbc9d",
+  "date": "2026-12-10",
+  "section": "threat",
+  "headline": "Microsoft patches critical ASP.NET flaw as exploitation begins within hours",
+  "label": "Confirmed",
+  "score": 90,
+  "also_covered_urls": [
+   "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+   "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+  ]
+ },
+ {
+  "id": "2026-12-10-microsoft-releases-december-2026-patch-tuesday-fixing-1-300-0ad05",
+  "date": "2026-12-10",
+  "section": "threat",
+  "headline": "Microsoft releases December 2026 Patch Tuesday fixing 1,300+ flaws, leaves Exchange OWA zero‑day unpatched",
+  "label": "Confirmed",
+  "score": 93,
+  "also_covered_urls": [
+   "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+   "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+  ]
+ },
+ {
+  "id": "2026-12-10-fortra-revokes-all-cobalt-strike-licenses-after-ai-driven-cy-82dd4",
+  "date": "2026-12-10",
+  "section": "threat",
+  "headline": "Fortra revokes all Cobalt Strike licenses after AI‑driven cyberattack",
+  "label": "Well-sourced",
+  "score": 69,
+  "also_covered_urls": [
+   "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+   "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+   "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+   "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+  ]
+ },
+ {
+  "id": "2026-12-10-google-rolls-out-nano-banana-3-image-model-in-search-with-la-0def4",
+  "date": "2026-12-10",
+  "section": "ai",
+  "headline": "Google rolls out Nano Banana 3 image model in Search with layer‑based editing",
+  "label": "Confirmed",
+  "score": 78,
+  "also_covered_urls": [
+   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+   "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
+  ]
+ },
+ {
+  "id": "2026-12-10-anthropic-launches-claude-explore-page-for-sharing-ai-genera-7cf3b",
+  "date": "2026-12-10",
+  "section": "ai",
+  "headline": "Anthropic launches Claude Explore page for sharing AI-generated artifacts",
+  "label": "Developing",
+  "score": 42,
+  "also_covered_urls": [
+   "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+   "https://claude.com/resources/articles/explore-artifacts"
+  ]
+ },
+ {
+  "id": "2026-12-10-us-doj-indicts-three-men-over-nvidia-chip-smuggling-nvidia-c-63d0c",
+  "date": "2026-12-10",
+  "section": "ai",
+  "headline": "US DOJ indicts three men over Nvidia chip smuggling; Nvidia cuts CEO salary to $1",
+  "label": "Developing",
+  "score": 53,
+  "also_covered_urls": [
+   "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+   "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+   "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  ]
+ },
+ {
+  "id": "2026-12-10-openai-reports-water-and-electricity-use-per-chatgpt-query-6a1cc",
+  "date": "2026-12-10",
+  "section": "science",
+  "headline": "OpenAI reports water and electricity use per ChatGPT query",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://www.nature.com/articles/d41586-026-04017-8",
+   "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+  ]
+ },
+ {
+  "id": "2026-12-10-ancient-dna-reveals-european-dog-lineages-split-in-middle-ag-919cd",
+  "date": "2026-12-10",
+  "section": "science",
+  "headline": "Ancient DNA reveals European dog lineages split in Middle Ages",
+  "label": "Well-sourced",
+  "score": 74,
+  "also_covered_urls": [
+   "https://www.nature.com/articles/d41586-026-03619-6",
+   "https://www.nature.com/articles/s41586-026-11383-w",
+   "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+  ]
+ },
+ {
+  "id": "2026-12-10-fed-raises-rates-to-4-4-25-despite-president-trump-s-calls-f-7e2c4",
+  "date": "2026-12-10",
+  "section": "money",
+  "headline": "Fed raises rates to 4%-4.25% despite President Trump's calls for cuts",
+  "label": "Developing",
+  "score": 54,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+   "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+  ]
  }
 ]
