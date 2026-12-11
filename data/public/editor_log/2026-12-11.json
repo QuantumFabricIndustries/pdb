@@ -1,0 +1,212 @@
+[
+ {
+  "section": "threat",
+  "title": "Cyberattacks disrupt unemployment portals in at least 17 U.S. states",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: The draft states as fact that the attacks are AI-enabled ('growing risk of AI‑enabled cyber threats'), but sources state that while AI is reported, it is still unclear how AI was used or it is based on reports/officials rather than fully confirmed fact.",
+   "editor: The draft includes speculation about the motives and taxpayer costs presented as definitive fact."
+  ],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Cisco Secure Email Gateway Zero‑Day Exploited; Patch Available",
+  "verdict": "PUBLISH",
+  "truth": 98,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "threat",
+  "title": "Palo Alto Networks PAN-OS SAML Flaw Actively Exploited in Wild",
+  "verdict": "PUBLISH",
+  "truth": 89,
+  "reasons": [],
+  "edits": [
+   "editor rewrote what_to_do",
+   "editor: copied verbatim patch version lists from source text"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Nvidia CEO pledges new ownership model as US probes chip smuggling scheme",
+  "verdict": "PUBLISH",
+  "truth": 70,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Nvidia CEO Jensen Huang takes $1 salary after forfeiting $189 million in unvested equity",
+  "verdict": "PUBLISH",
+  "truth": 70,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Engadget source contains unauthorized hype/opinion language and unsubstantiated claims not verified by the reliable sources (CNBC).",
+   "editor: Engadget claims the resignation was over extramarital affairs/Chinese spies, which contradicts the official CNBC report citing code of conduct and conflict-of-interest violations involving a Megaspeed customer."
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'str' object has no attribute 'get'"
+  ],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Cisco email gateway flaw under active exploit, Nvidia cites supplier in ransomware leak",
+  "verdict": "PUBLISH",
+  "truth": 47,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Ancient DNA reveals European dog breeds diverged in Middle Ages, not earlier",
+  "verdict": "PUBLISH",
+  "truth": 74,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA tests self‑assembling, carbon‑fiber and lunar‑soil technologies on ISS",
+  "verdict": "PUBLISH",
+  "truth": 83,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "US inflation holds at 3.7% in the year to November as gasoline prices fall",
+  "verdict": "PUBLISH",
+  "truth": 50,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Draft states consumer prices were unchanged at 3.7% year-over-year in November, but source 1 states inflation was 3.7% in the year to November, unchanged for the year to September (not year-over-year November to November).",
+   "editor: Headline and in_brief contain minor inaccuracies regarding the phrasing of the 3.7% metric."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "House Passes Bill Banning Chinese and Other Adversary Vehicles Until 2042",
+  "verdict": "PUBLISH",
+  "truth": 67,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: In_brief states the Senate must give 'unanimous approval' as a certainty, but sources note opposition (e.g., Sen. Rand Paul) making unanimous consent uncertain.",
+   "editor: In_brief says the bill now heads to the Senate, but omits the President's signature requirement before becoming law."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Fundwell lifts mobile application completion from 53% to 83% after adopting verified financial data",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote what_to_do",
+   "editor: headline uses '30 points' instead of 'from 53% to 83%', which is unsupported by exact source phrasing and sounds like percentage points vs percent",
+   "editor: what_to_do contains generic security advice not derived from the source text"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "E-tailer loses 2FA access after employee departure",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Headline and text mention details not supported by source 1 (the source only contains the headline 'E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit' and lacks the elaborated so_what and what_to_do advice/phishing text details from other articles)."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Researchers Find Canaries in AI Prompts Used by Resellers",
+  "verdict": "HOLD",
+  "truth": 31,
+  "reasons": [
+   "truth score 31 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Full Fact uses AI tools to verify viral claims and debunk myths",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Deepfake video falsely claims Martin Lewis says TV licence will be £150 per person",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI-Generated Image Falsely Mimics TIME Magazine Person of the Year Cover",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Copied 1 long word-for-word run from source in the draft."
+  ],
+  "owners": 1
+ }
+]

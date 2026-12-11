@@ -1,0 +1,1475 @@
+{
+ "date": "2026-12-11",
+ "built_at": "2026-12-11T06:42:45.618123+00:00",
+ "stories": [
+  {
+   "id": "2026-12-11-cyberattacks-disrupt-unemployment-portals-in-at-least-17-u-s-cf4ab",
+   "date": "2026-12-11",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Cyberattacks disrupt unemployment portals in at least 17 U.S. states",
+   "in_brief": "Unemployment websites in a minimum of 17 states were hit by cyberattacks, forcing at least seven states to take their portals offline. The incidents have prompted fraud alerts and a federal criminal investigation.",
+   "so_what": "The coordinated attacks on state unemployment systems highlight growing vulnerabilities in critical public infrastructure. By targeting claimants' personal data and altering email and banking information, the attacks aim to redirect benefits and create fraudulent filings, potentially delaying aid to workers in need and costing taxpayers. Federal and state agencies have launched investigations and are working to restore services, underscoring the need for stronger security controls. Stakeholders should monitor official communications for updates on system restoration and guidance on protecting personal information.",
+   "what_to_do": "1. Log into your state unemployment portal and verify that your email and bank account details are correct. 2. Be wary of unsolicited messages asking you to verify your account; contact the official state helpline if in doubt. 3. If you notice unauthorized changes or suspect fraud, report it immediately to your state unemployment agency.",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "Cyberattacks hit unemployment systems in at least 17 US states.",
+     "source": 3,
+     "quote": "Cyberattacks hit unemployment systems in at least 17 US states.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "At least seven states took their unemployment portals offline.",
+     "source": 2,
+     "quote": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attacks included spikes in claims filed under deceased people and unusual changes to claimants' email and banking information.",
+     "source": 2,
+     "quote": "The official said there have been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants’ email and banking information.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+     "published": "Thu, 10 Dec 2026 03:01:11 -0500",
+     "published_iso": "2026-12-10T08:01:11+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+     "published": "Thu, 10 Dec 2026 12:29:25 +0000",
+     "published_iso": "2026-12-10T12:29:25+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+     "published": "Thu, 10 Dec 2026 19:17:17 GMT",
+     "published_iso": "2026-12-10T19:17:17+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
+     "published": "Thu, 10 Dec 2026 19:11:08 +0000",
+     "published_iso": "2026-12-10T19:11:08+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+    "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+    "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+    "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+   ],
+   "primary": [
+    {
+     "url": "https://labor.maryland.gov/unemployment-insurance/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://labor.maryland.gov/unemployment-insurance/"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Yahoo, bleepingcomputer.com, malwarebytes.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: The draft states as fact that the attacks are AI-enabled ('growing risk of AI‑enabled cyber threats'), but sources state that while AI is reported, it is still unclear how AI was used or it is based on reports/officials rather than fully confirmed fact.",
+     "editor: The draft includes speculation about the motives and taxpayer costs presented as definitive fact."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-11-cisco-secure-email-gateway-zero-day-exploited-patch-availabl-94628",
+   "date": "2026-12-11",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Cisco Secure Email Gateway Zero‑Day Exploited; Patch Available",
+   "in_brief": "Cisco disclosed active exploitation of CVE‑2026‑131530, a code‑injection flaw in Secure Email Gateway’s anti‑spam engine, and released a patch. The vulnerability allows unauthenticated attackers to execute commands with root privileges on affected appliances.",
+   "so_what": "The flaw affects Cisco Secure Email Gateway devices—both physical and virtual—running anti‑spam engine versions earlier than 3.13.3‑118, regardless of configuration. Exploitation is achieved by sending a crafted email with malicious code hidden in SMTP headers, granting attackers root‑level command execution and the ability to erase evidence of compromise. Although the CVSS score is 6.5 (medium), Cisco rates the issue as Critical because it combines multiple medium‑severity weaknesses. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the vulnerability to its KEV catalog, ordering federal agencies to remediate by December 12. Cisco’s patch updates the anti‑spam engine to version 3.13.3‑118 or later and does not require a device restart; automatic‑update users receive it automatically. Organizations should verify that the update is applied, review system logs for compromise indicators, and rotate credentials and cryptographic material on any potentially affected appliances.",
+   "what_to_do": "1. Update the Secure Email Gateway anti‑spam engine to version 3.13.3‑118 or later. 2. Review appliance logs for the indicated compromise messages (e.g., \"System Security: Suspected compromise indicator was found\"). 3. Reset passwords and SSH keys on any appliance that may have been compromised.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Cisco warned customers to patch an actively exploited AsyncOS zero‑day flaw that lets attackers gain root‑level command execution on Secure Email Gateways.",
+     "source": 1,
+     "quote": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The vulnerability, tracked as CVE‑2026‑131530, affects anti‑spam engine versions earlier than 3.13.3‑118 on both physical and virtual Secure Email Gateway appliances.",
+     "source": 4,
+     "quote": "The vulnerability affects Cisco Secure Email Gateway, both physical and virtual, regardless of device configuration... addressed in all licensed and supported Cisco AsyncOS Software releases through Anti‑Spam engine versions 3.13.3‑118 and later.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "CISA added CVE‑2026‑131530 to its KEV catalog and ordered federal agencies to secure their systems by December 12.",
+     "source": 2,
+     "quote": "CISA added CVE-2026-131530 to its KEV catalog on Wednesday, instructing federal agencies to address it by December 12.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+     "published": "Thu, 10 Dec 2026 04:44:22 -0500",
+     "published_iso": "2026-12-10T09:44:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+     "published": "Thu, 10 Dec 2026 07:40:54 +0000",
+     "published_iso": "2026-12-10T07:40:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+     "published": "Thu, 10 Dec 2026 18:10:00 +0100",
+     "published_iso": "2026-12-10T17:10:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+     "published": "Thu, 10 Dec 2026 11:50:08 +0530",
+     "published_iso": "2026-12-10T06:20:08+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 5,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+     "published": "Thu, 10 Dec 2026 10:33:53 +0000",
+     "published_iso": "2026-12-10T10:33:53+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+    "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+    "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+    "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+    "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-131530 — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-131530",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-131530"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 98,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Situation Publishing, bleepingcomputer.com, helpnetsecurity.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-11-palo-alto-networks-pan-os-saml-flaw-actively-exploited-in-wi-168a4",
+   "date": "2026-12-11",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Palo Alto Networks PAN-OS SAML Flaw Actively Exploited in Wild",
+   "in_brief": "Palo Alto Networks disclosed that threat actors are exploiting CVE-2026-0342, an improper signature validation flaw in PAN-OS SAML authentication, to cause denial‑of‑service and unauthorized requests. The vulnerability affects multiple PAN‑OS versions and devices, prompting urgent patching and mitigation.",
+   "so_what": "The SAML authentication flaw allows unauthenticated users to send crafted SAML responses that can reboot firewalls, enter maintenance mode, or proxy requests to internal services, creating both availability and lateral‑movement risks for organizations. Because the issue is low‑complexity and requires no user interaction, attackers can target any vulnerable PA‑Series, VM‑Series, or Panorama appliance that has an active SAML profile. Federal agencies must remediate by Dec. 24, 2026 per CISA’s KEV listing, and the broader enterprise market faces similar pressure to apply the vendor’s patches. Palo Alto Networks has released fixes for specific PAN‑OS releases and recommends alternative authentication methods or restricting management‑interface access as interim controls. Monitoring for the associated Threat IDs (510056, 510059, 510060) and confirming that SAML profiles are disabled where unnecessary will help detect exploitation attempts. Continued observation of CISA advisories and vendor updates is advised.",
+   "what_to_do": "1. Apply the vendor-provided PAN-OS security patches as soon as possible. 2. If immediate patching is not possible, replace SAML authentication with alternative authentication methods on affected services. 3. Restrict access to management interfaces and Captive Portals to trusted internal IP addresses.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Threat actors are actively exploiting CVE-2026-0342 in PAN‑OS devices.",
+     "source": 1,
+     "quote": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The flaw allows unauthenticated users to cause denial‑of‑service or make unauthorized requests via a crafted SAML response.",
+     "source": 2,
+     "quote": "\"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services,\" the company said in an advisory.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "CISA added the vulnerability to its Known Exploited Vulnerabilities catalog, requiring federal agencies to remediate by Dec. 24, 2026.",
+     "source": 2,
+     "quote": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added the flaw to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by December 24, 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+     "published": "Thu, 10 Dec 2026 17:37:40 -0500",
+     "published_iso": "2026-12-10T22:37:40+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+     "published": "Thu, 10 Dec 2026 23:48:28 +0530",
+     "published_iso": "2026-12-10T18:18:28+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+     "published": "Thu, 10 Dec 2026 14:50:46 +0000",
+     "published_iso": "2026-12-10T14:50:46+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+    },
+    {
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "url": "https://cwe.mitre.org/data/definitions/95.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://cwe.mitre.org/data/definitions/95.html"
+    }
+   ],
+   "truth": {
+    "total": 89,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote what_to_do",
+     "editor: copied verbatim patch version lists from source text"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-11-nvidia-ceo-pledges-new-ownership-model-as-us-probes-chip-smu-64858",
+   "date": "2026-12-11",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO pledges new ownership model as US probes chip smuggling scheme",
+   "in_brief": "U.S. prosecutors allege a multibillion‑dollar scheme diverted Nvidia AI chips to China, prompting Jensen Huang to announce a plan for Nvidia to retain ownership of supplied systems. The announcement coincided with a near‑5% drop in Nvidia’s share price.",
+   "so_what": "The Department of Justice indictment ties three individuals—Shuwei “Sam” Shao, Yih‑Shyan “Wally” Liaw and Ruei‑Tsang “Steven” Chang—to a scheme that used dummy servers and front companies to conceal Nvidia chips destined for China, raising national‑security concerns about the export‑control regime. In response, Nvidia’s chief executive Jensen Huang told Congress the company will shift to a model where it supplies complete computer systems to regional cloud providers while retaining ownership, giving the firm visibility into where each system is used. Lawmakers remain skeptical, and the case underscores the vulnerability of complex AI‑chip supply chains to diversion. Investors and policymakers will watch for further regulatory actions, potential fines, and how Nvidia’s new compliance framework is implemented. The episode also highlights the broader risk that personal security lapses at senior executives can amplify supply‑chain threats.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "U.S. prosecutors allege a multibillion‑dollar conspiracy involving three men to smuggle Nvidia chips into China",
+     "source": 1,
+     "quote": "officials alleged that text messages exposed a multibillion-dollar conspiracy between a 52-year-old Chinese citizen, Shuwei “Sam” Shao; a 71-year-old US citizen, Yih-Shyan “Wally” Liaw; and a 53-year-old Taiwanese citizen, Ruei‑Tsang “Steven” Chang.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Nvidia will retain ownership of the computer systems it supplies to regional cloud providers to gain visibility into their use",
+     "source": 2,
+     "quote": "Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Nvidia shares fell nearly 5% after the CEO’s hearing on chip smuggling",
+     "source": 4,
+     "quote": "Nvidia shares fell nearly 5% Thursday as CEO Jensen Huang faced another round of questioning from U.S. lawmakers.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+     "published": "Wed, 09 Dec 2026 21:15:28 +0000",
+     "published_iso": "2026-12-09T21:15:28+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 02:42:20 GMT",
+     "published_iso": "2026-12-11T02:42:20+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "published": "2026-12-10T16:28:16-05:00",
+     "published_iso": "2026-12-10T21:28:16+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+     "published": "Thu, 10 Dec 2026 21:07:22 +0000",
+     "published_iso": "2026-12-10T21:07:22+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    }
+   ],
+   "truth": {
+    "total": 70,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Condé Nast, Vox Media, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-10-us-doj-indicts-three-men-over-nvidia-chip-smuggling-nvidia-c-63d0c",
+    "date": "2026-12-10",
+    "label": "Developing",
+    "score": 53
+   }
+  },
+  {
+   "id": "2026-12-11-nvidia-ceo-jensen-huang-takes-1-salary-after-forfeiting-189-31ee4",
+   "date": "2026-12-11",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia CEO Jensen Huang takes $1 salary after forfeiting $189 million in unvested equity",
+   "in_brief": "Nvidia disclosed that CEO Jensen Huang will receive a $1 annual base salary through fiscal 2028 after resigning and forfeiting unvested stock awards valued at about $189 million. The move follows his brief resignation on Nov. 11 over code-of-conduct and conflict-of-interest violations, and his reinstatement less than two weeks later.",
+   "so_what": "The salary reduction is symbolic, as Huang's wealth is tied to Nvidia stock. By forfeiting the unvested equity, he lost potential future earnings worth roughly $189 million following board concerns about a lack of candor regarding relationships with a customer. Huang also agreed not to participate in cash incentive plans through fiscal 2028 and will receive no new equity awards.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual corporate filing",
+   "claims": [
+    {
+     "claim": "Huang forfeited unvested stock awards valued at about $189 million when he resigned",
+     "source": 3,
+     "quote": "Nvidia’s Jensen Huang forfeited unvested stock awards the company valued at about $189 million when he resigned in November",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "His annual base salary has been reduced to $1 through fiscal 2028",
+     "source": 3,
+     "quote": "will receive $1 annual base salary through the end of fiscal 2028",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Huang resigned on Nov. 11 after violating Nvidia’s code of conduct and conflict‑of‑interest policy",
+     "source": 3,
+     "quote": "Nvidia said Huang resigned on Nov. 11 after violating its code of conduct and conflict-of-interest policy",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 07:44:17 GMT",
+     "published_iso": "2026-12-10T07:44:17+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+     "published": "Thu, 10 Dec 2026 05:27:52 +0000",
+     "published_iso": "2026-12-10T05:27:52+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "published": "Thu, 10 Dec 2026 18:28:17 GMT",
+     "published_iso": "2026-12-10T18:28:17+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+     "published": "Thu, 10 Dec 2026 17:21:03 +0000",
+     "published_iso": "2026-12-10T17:21:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+    "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+    "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+    "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 70,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Comcast, Situation Publishing, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Engadget source contains unauthorized hype/opinion language and unsubstantiated claims not verified by the reliable sources (CNBC).",
+     "editor: Engadget claims the resignation was over extramarital affairs/Chinese spies, which contradicts the official CNBC report citing code of conduct and conflict-of-interest violations involving a Megaspeed customer."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-10-us-doj-indicts-three-men-over-nvidia-chip-smuggling-nvidia-c-63d0c",
+    "date": "2026-12-10",
+    "label": "Developing",
+    "score": 53
+   }
+  },
+  {
+   "id": "2026-12-11-cisco-email-gateway-flaw-under-active-exploit-nvidia-cites-s-5ef9d",
+   "date": "2026-12-11",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Cisco email gateway flaw under active exploit, Nvidia cites supplier in ransomware leak",
+   "in_brief": "Cisco Secure Email Gateway has a remote code execution vulnerability that CISA says is being actively exploited, and Nvidia attributes a recent ransomware leak to a third‑party supplier. Both highlight ongoing supply‑chain and security challenges in tech.",
+   "so_what": "The active exploitation of Cisco's Secure Email Gateway underscores the immediate risk to organizations that rely on the product for email protection, especially as no workaround exists and a patch is pending. This situation illustrates how critical infrastructure can be targeted before fixes are deployed, prompting firms to accelerate patch management and consider interim mitigations. Nvidia's claim that a ransomware gang obtained leaked data through a supplier points to the broader issue of supply‑chain vulnerabilities in the hardware sector, where third‑party components can become attack vectors. Together, these incidents emphasize the need for heightened vigilance across both software and hardware supply chains, and they may drive tighter security standards and more rigorous vendor assessments. Watch for Cisco's patch release timeline and any further statements from Nvidia or the implicated supplier regarding remediation steps.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Cisco Secure Email Gateway remote code execution vulnerability is under active exploit, according to CISA, with no workaround available but a patch exists.",
+     "source": 1,
+     "quote": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA No workaround is available, but a patch is",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Nvidia says a ransomware gang's leak was caused by a third‑party supplier.",
+     "source": 1,
+     "quote": "Nvidia blames ransomware gang's leak on third-party supplier",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+     "published": "Thu, 10 Dec 2026 08:27:00 +0000",
+     "published_iso": "2026-12-10T08:27:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "grafana.com",
+     "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+     "published": "Thu, 10 Dec 2026 19:37:37 +0000",
+     "published_iso": "2026-12-10T19:37:37+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+    "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
+    "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    }
+   ],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Situation Publishing, grafana.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "2 of 2 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-11-ancient-dna-reveals-european-dog-breeds-diverged-in-middle-a-23d7d",
+   "date": "2026-12-11",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Ancient DNA reveals European dog breeds diverged in Middle Ages, not earlier",
+   "in_brief": "Researchers sequenced 51 ancient European dogs and compared them to modern breeds, finding that distinct breed lineages emerged in the high Middle Ages. The study challenges the idea that modern breeds existed in prehistoric times.",
+   "so_what": "The findings reshape our understanding of canine domestication and breed formation, showing that the genetic signatures of today’s breeds did not appear until centuries after the Bronze Age. This suggests that the intense selective breeding that produced recognizable breeds is a relatively recent phenomenon, driven by kennel club standards that emerged in the 19th century. By pinpointing when genetic diversity collapsed into distinct lineages, the work provides a timeline for how human cultural practices—such as hunting, herding, and later show standards—directed dog evolution. Future research may examine how specific breeding decisions influenced traits and health, and whether other regional dog populations followed similar patterns.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral scientific reporting",
+   "claims": [
+    {
+     "claim": "Most dog breeds we know today were formalized in the 19th century, first in Britain and then across Europe.",
+     "source": 2,
+     "quote": "Most dog breeds we know today were formalized in the 19th century, first in Britain and then across Europe.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages.",
+     "source": 2,
+     "quote": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The researchers sequenced the genomes of 51 dogs from Spain, Germany, and Hungary, ranging from 5,800 to just 127 years old.",
+     "source": 2,
+     "quote": "To find out, the researchers sequenced the genomes of 51 dogs from Spain, Germany, and Hungary, ranging from 5,800 to just 127 years old.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-03619-6",
+     "published": "2026-12-09",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+     "published": "Wed, 09 Dec 2026 19:11:57 +0000",
+     "published_iso": "2026-12-09T19:11:57+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-03619-6",
+    "https://www.nature.com/articles/s41586-026-11383-w",
+    "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+   ],
+   "primary": [
+    {
+     "url": "https://doi.org/10.1038/s41586-026-11383-w",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://doi.org/10.1038/s41586-026-11383-w"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-03619-6",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 74,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, nature.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-10-ancient-dna-reveals-european-dog-lineages-split-in-middle-ag-919cd",
+    "date": "2026-12-10",
+    "label": "Well-sourced",
+    "score": 74
+   }
+  },
+  {
+   "id": "2026-12-11-nasa-tests-self-assembling-carbon-fiber-and-lunar-soil-techn-2bd7a",
+   "date": "2026-12-11",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA tests self‑assembling, carbon‑fiber and lunar‑soil technologies on ISS",
+   "in_brief": "NASA’s International Space Station experiments are evaluating self‑assembling robotic modules, carbon‑fiber extrusion and porous material production for future Moon and Mars habitats. The research aims to reduce launch mass and enable on‑site construction for long‑duration missions.",
+   "so_what": "The suite of ISS experiments provides practical data on building infrastructure beyond Earth, addressing the logistical challenge of transporting bulky habitats and equipment. Self‑assembling magnetic tiles could allow large structures to form autonomously, freeing crew time and minimizing risk. Carbon‑fiber extrusion using a long‑life resin promises lightweight, strong components that can be fabricated on demand, cutting reliance on Earth‑shipped parts. Producing porous foams from simulated lunar regolith tests in‑situ resource utilization, a key strategy for sustainable lunar bases. Together, these technologies could lower mission costs, increase safety, and accelerate the timeline for permanent human presence on the Moon and eventually Mars. Future monitoring will focus on the performance of these materials in actual lunar and Martian environments and the scalability of autonomous assembly techniques.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will need to build and maintain infrastructure on the surface of the Moon or Mars.",
+     "source": 1,
+     "quote": "The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will need to build and maintain infrastructure on the surface of the Moon or Mars.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Self‑Assembling Robotic Modules for In‑Space Infrastructure and Construction (TESSERAE Gen 5) project is testing this concept with an autonomous swarm of tiles that use magnetic edges to create structures in space.",
+     "source": 1,
+     "quote": "The Self‑Assembling Robotic Modules for In‑Space Infrastructure and Construction (TESSERAE Gen 5) project is testing this concept with an autonomous swarm of tiles that use magnetic edges to create structures in space.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space, evaluating a resin that can be stored for months and then hardened when needed.",
+     "source": 1,
+     "quote": "Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space... evaluating a resin that can be stored for months and then hardened when needed.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Porous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials.",
+     "source": 1,
+     "quote": "Porous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+     "published": "Thu, 10 Dec 2026 16:30:00 +0000",
+     "published_iso": "2026-12-10T16:30:00+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
+     "published": "Thu, 10 Dec 2026 22:20:01 EST",
+     "published_iso": "2026-12-11T03:20:01+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+    "https://phys.org/news/2026-12-nasa-space-station-advances-future.html"
+   ],
+   "primary": [
+    {
+     "url": "http://www.nasa.gov/home/index.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "http://www.nasa.gov/home/index.html"
+    },
+    {
+     "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 83,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nasa.gov, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-11-us-inflation-holds-at-3-7-in-the-year-to-november-as-gasolin-8736f",
+   "date": "2026-12-11",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "US inflation holds at 3.7% in the year to November as gasoline prices fall",
+   "in_brief": "US inflation remained steady at 3.7% in the year to November, matching the rate seen in the year to September, while gasoline prices dropped sharply.",
+   "so_what": "The steadiness of the annual inflation rate indicates that price pressures persist, but the monthly slowdown is driven largely by a sharp fall in gasoline, which dropped 8.6% in November. Regular gasoline averaged $3.82 a gallon, marking the first time below $4 since July, according to the Energy Information Administration. While core items such as food rose modestly, the overall slowdown may influence the Federal Reserve’s future monetary policy, as it seeks to bring inflation down to its 2% target. Observers will watch whether the dip in fuel prices persists and how it affects broader price trends in the coming months.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward reporting of official data",
+   "claims": [
+    {
+     "claim": "Inflation was 3.7% in the year to November, the same as the year to September.",
+     "source": 1,
+     "quote": "The inflation rate through the year to November was 3.7%, the same rate it was in the year through to September.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Petrol prices fell 8.6% in November, the biggest monthly contributor to the cost‑of‑living decline.",
+     "source": 1,
+     "quote": "Petrol prices fell 8.6% last month, which was the largest contributor to the marginal decrease in the cost of living over the month.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Regular gasoline averaged $3.82 a gallon in November, the first time below $4 since July.",
+     "source": 1,
+     "quote": "Regular gasoline prices averaged $3.82 a gallon in November across the country, ... the first time they have been below $4 a gallon since July.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Federal Reserve raised interest rates for the second time this year before the latest inflation data.",
+     "source": 1,
+     "quote": "The latest figures come after the Federal Reserve raised interest rates for the second time this year, with inflation remaining above its 2% target.",
+     "status": "verified",
+     "corroborated_by": [
+      "snopes.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 14:37:50 GMT",
+     "published_iso": "2026-12-10T14:37:50+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Snopes",
+     "owner": "snopes.com",
+     "url": "https://www.snopes.com/collections/inflation-rumors-collection/",
+     "published": "Thu, 10 Dec 2026 11:00:00 +0000",
+     "published_iso": "2026-12-10T11:00:00+00:00",
+     "kind": "factcheck",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+    "https://www.snopes.com/collections/inflation-rumors-collection/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+    }
+   ],
+   "truth": {
+    "total": 50,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, snopes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      2,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Draft states consumer prices were unchanged at 3.7% year-over-year in November, but source 1 states inflation was 3.7% in the year to November, unchanged for the year to September (not year-over-year November to November).",
+     "editor: Headline and in_brief contain minor inaccuracies regarding the phrasing of the 3.7% metric."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-11-house-passes-bill-banning-chinese-and-other-adversary-vehicl-188dd",
+   "date": "2026-12-11",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "House Passes Bill Banning Chinese and Other Adversary Vehicles Until 2042",
+   "in_brief": "The U.S. House approved the Connected Vehicle Security Act of 2026, which would bar vehicles from China, Russia, Iran and North Korea from being imported, sold or manufactured in the United States through at least 2042. The measure now heads to the Senate and requires presidential approval to become law.",
+   "so_what": "The legislation reflects growing bipartisan concern over national security and market competition as Chinese vehicle exports have surged to an estimated 11.7‪fillion this year. By prohibiting vehicles from designated adversary nations and setting ownership thresholds—more than 20 % Chinese ownership barred until 2029 and more than 15 % after 2030—the bill could reshape the U.S. automotive landscape and affect companies with partial Chinese stakes, such as Mercedes‑Benz. While the House moved the bill forward by voice vote, it still requires Senate consent and the President’s signature. Watch for Senate debate, potential exemptions, and any linkage to the 2027 National Defense Authorization Act, which may carry the language forward if the standalone bill stalls.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The House of Representatives approved a bill banning Chinese, Russian, Iranian and North Korean vehicles from being imported, sold or manufactured in the U.S. through at least 2042.",
+     "source": 1,
+     "quote": "The bipartisan bill bars vehicles from China, Russia, Iran and North Korea until at least 2042",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The bill, known as the Connected Vehicle Security Act of 2026, must now be approved unanimously by the Senate before it can take effect.",
+     "source": 1,
+     "quote": "However, it must now be supported unanimously by the Senate",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The legislation would prohibit automakers with more than 20 % Chinese ownership until 2029, dropping to a 15 % threshold in 2030.",
+     "source": 1,
+     "quote": "The legislation applies to automakers with ties to foreign adversaries as well as ownership by entities in those countries, including more than 20% Chinese ownership until 2029, followed by more than 15% by 2030",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Mercedes‑Benz has just under 20 % Chinese ownership, which could bring it under the ban’s scope.",
+     "source": 1,
+     "quote": "Mercedes-Benz has just under 20% Chinese ownership, including nearly 10% stakes each by state‑owned Chinese automaker BAIC Group and by Li Shufu",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Business",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+     "published": "Wed, 09 Dec 2026 23:24:09 GMT",
+     "published_iso": "2026-12-09T23:24:09+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/",
+     "published": "Thu, 10 Dec 2026 16:39:19 +0000",
+     "published_iso": "2026-12-10T16:39:19+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+    "https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/"
+   ],
+   "primary": [
+    {
+     "url": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7622",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7622"
+    }
+   ],
+   "truth": {
+    "total": 67,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: In_brief states the Senate must give 'unanimous approval' as a certainty, but sources note opposition (e.g., Sen. Rand Paul) making unanimous consent uncertain.",
+     "editor: In_brief says the bill now heads to the Senate, but omits the President's signature requirement before becoming law."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 542,
+  "stories_considered": 17,
+  "published": 10,
+  "outlets": 35
+ }
+}
