@@ -1,0 +1,1508 @@
+{
+ "date": "2026-12-12",
+ "built_at": "2026-12-12T06:38:23.611034+00:00",
+ "stories": [
+  {
+   "id": "2026-12-12-cyberattacks-disrupt-unemployment-websites-in-at-least-17-u-5cb98",
+   "date": "2026-12-12",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Cyberattacks Disrupt Unemployment Websites in At Least 17 U.S. States",
+   "in_brief": "More than a dozen state unemployment portals experienced outages after coordinated cyberattacks, forcing several to shut down entirely. The disruptions threaten benefit delivery and raise fraud concerns.",
+   "so_what": "The attacks, reported across at least 17 states, have caused widespread outages of online unemployment systems, with at least seven states taking their portals offline. Officials describe spikes in fraudulent claims filed under deceased individuals and unusual changes to claimants' email and banking details, suggesting identity theft and account takeover attempts. The U.S. Department of Labor’s Office of Inspector General is coordinating a whole‑of‑government response and has opened a criminal investigation. State agencies face pressure to restore services while safeguarding personal data, and taxpayers risk financial loss from fraudulent payouts. Ongoing monitoring of system restorations and any identified attack vectors will be critical as authorities work to secure the platforms and prevent further fraud.",
+   "what_to_do": "1. Verify that your unemployment account details (email and bank information) are correct on your state’s portal or by calling the official helpline. 2. Watch for unsolicited messages asking you to \"verify\" your account and report any suspicious communications to your state labor department. 3. If your state’s site is down, use the designated phone or in‑person channels to file or check claims.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Cyberattacks hit unemployment systems in at least 17 U.S. states, causing outages and shutdowns of portals.",
+     "source": 1,
+     "quote": "More than a dozen states are dealing with outages of their unemployment systems after cyberattacks took websites down or prompted vendors to take systems offline.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "At least seven states took their unemployment portals offline in response to the attacks.",
+     "source": 2,
+     "quote": "At least seven states pulled their portals offline in response.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attacks included spikes in claims filed under deceased individuals and unusual changes to claimants' email and bank details.",
+     "source": 2,
+     "quote": "They described spikes in claims filed under the names of people who had died. They also described an unusual number of changes to claimants’ email and banking details.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+     "published": "Fri, 11 Dec 2026 18:55:00 GMT",
+     "published_iso": "2026-12-11T18:55:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+     "published": "Thu, 10 Dec 2026 19:17:17 GMT",
+     "published_iso": "2026-12-10T19:17:17+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
+     "published": "Thu, 10 Dec 2026 19:11:08 +0000",
+     "published_iso": "2026-12-10T19:11:08+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+    "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+   ],
+   "primary": [
+    {
+     "url": "https://illinoiscomptroller.gov/newsroom/press-releases/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://illinoiscomptroller.gov/newsroom/press-releases/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern"
+    },
+    {
+     "url": "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
+    }
+   ],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Recorded Future, Yahoo, malwarebytes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-11-cyberattacks-disrupt-unemployment-portals-in-at-least-17-u-s-cf4ab",
+    "date": "2026-12-11",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-12-microsoft-releases-emergency-out-of-band-patch-for-actively-b7d31",
+   "date": "2026-12-12",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft releases emergency out-of-band patch for actively exploited IIS zero-day (CVE-2026-105519)",
+   "in_brief": "Microsoft issued an out-of-band update to fix a critical IIS vulnerability (CVE-2026-105519) that is being exploited in the wild. The flaw allows unauthenticated attackers to bypass access controls, expose data, cause denial-of-service, or execute code on vulnerable servers.",
+   "so_what": "The vulnerability, scored 8.1 on the CVSS scale, stems from an improper path-equivalence resolution in Internet Information Services and can be triggered without user interaction, but only when the target application uses ASP.NET Forms authentication and configuration-based access restrictions. While roughly 2 million IIS hosts exist, Censys estimates about 72,000 of them present a login consistent with the required configuration. Microsoft has confirmed active exploitation and urges immediate installation of the patch, especially on internet-facing servers and those hosting sensitive workloads. Administrators should verify the update installed successfully, restart servers, and investigate any signs of compromise, such as exposed ASP.NET machine keys.",
+   "what_to_do": "1. Apply the out-of-band IIS security update (CVE-2026-105519) and restart the server. 2. Verify the patch installed successfully and apply the latest Windows and .NET Framework updates. 3. If classic ASP.NET on .NET Framework is used, check for exposed ASP.NET machine keys and rotate them per Microsoft guidance.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting from multiple reputable sources",
+   "claims": [
+    {
+     "claim": "Microsoft released an out‑of‑band security update to patch IIS vulnerability CVE‑2026‑105519 that is being actively exploited.",
+     "source": 1,
+     "quote": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero‑day attacks.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Exploitation requires the application to use ASP.NET Forms authentication and configuration‑based access restrictions.",
+     "source": 4,
+     "quote": "\"Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint,\" Microsoft said in an advisory.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Microsoft advises customers to install the update promptly, prioritize internet‑facing servers, and restart systems after installation.",
+     "source": 4,
+     "quote": "\"We’re aware of active exploitation and strongly recommend that customers install the update as soon as possible and complete any required restarts,\" Microsoft said.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "CISA added the flaw to its Known Exploited Vulnerabilities catalog, requiring federal agencies to apply the fix.",
+     "source": 4,
+     "quote": "The development has prompted the U.S. Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Censys estimates about 72,000 IIS hosts (≈4% of total) present a login consistent with Forms authentication, narrowing the vulnerable population.",
+     "source": 2,
+     "quote": "The specific configurations required to trigger the exploited bug, however, narrow the potentially vulnerable population to approximately 72,000 IIS hosts and about 520,000 IIS web properties.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [2]: 4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+     "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+     "published_iso": "2026-12-10T20:18:19+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+     "published": "Fri, 11 Dec 2026 08:56:38 +0000",
+     "published_iso": "2026-12-11T08:56:38+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+     "published": "Fri, 11 Dec 2026 20:31:02 +0100",
+     "published_iso": "2026-12-11T19:31:02+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+     "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+     "published_iso": "2026-12-11T05:03:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+     "published": "Fri, 11 Dec 2026 10:30:49 +0000",
+     "published_iso": "2026-12-11T10:30:49+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+    "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+    "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+    },
+    {
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 86,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Situation Publishing, bleepingcomputer.com, helpnetsecurity.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      20,
+      25,
+      "4 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: Draft included specific numbers (72,000) that were either missing or had formatting issues depending on parsing, but source 4 and 5 confirm ~72,000 hosts presenting a login consistent with Forms authentication. However, CISA is not explicitly mentioned in the sources as adding it to the KEV catalog, though standard patch advice is supported."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 6
+  },
+  {
+   "id": "2026-12-12-hack-of-fbi-jobs-portal-exposes-data-of-over-100-000-individ-428b3",
+   "date": "2026-12-12",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Hack of FBI Jobs Portal Exposes Data of Over 100,000 Individuals",
+   "in_brief": "A September 2026 intrusion of the FBIJobs.gov recruitment site compromised personal information of at least 100,000 people, including White House staff and federal judges. Lawmakers say the breach resulted from an unpatched, publicly known vulnerability that the agency failed to remediate.",
+   "so_what": "The breach highlights significant gaps in the FBI's cyber‑hygiene, especially regarding the protection of sensitive personnel records. By leaving a well‑known flaw unaddressed, the agency allowed the ShinyHunters group to harvest names, addresses, job titles and Social Security numbers, raising concerns about identity theft and national‑security implications. The incident has prompted calls from Rep. Jamie Raskin for congressional oversight and testimony from FBI Director Kash Patel, as well as allegations of a possible second, undisclosed breach of the National Crime Information Center. Stakeholders should monitor forthcoming congressional hearings, any additional disclosures from the FBI, and potential regulatory actions aimed at tightening federal cybersecurity standards.",
+   "what_to_do": "- Apply all available security patches to web‑application servers promptly.\n- Conduct a vulnerability scan of public‑facing portals to identify and remediate known flaws.\n- Monitor for suspicious activity or credential misuse among personnel records.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The hack compromised personal information of at least 100,000 people, including White House personnel, federal judges and congressional staff.",
+     "source": 1,
+     "quote": "A hack this fall of the FBI’s recruitment portal compromised the personal information of at least 100,000 people, including White House personnel, federal judges and congressional staff",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "ShinyHunters stole the 100,000 personnel records by exploiting an unpatched vulnerability in the FBI portal.",
+     "source": 3,
+     "quote": "The ShinyHunters hacking and extortion group stole the 100,000 personnel records from the FBI portal by exploiting an unpatched vulnerability in the website",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Rep. Jamie Raskin said the FBI left sensitive files on a system with a well‑known, easily exploited vulnerability for months.",
+     "source": 1,
+     "quote": "In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+     "published": "Fri, 11 Dec 2026 08:15:39 +0000",
+     "published_iso": "2026-12-11T08:15:39+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+     "published": "Fri, 11 Dec 2026 16:48:14 +0100",
+     "published_iso": "2026-12-11T15:48:14+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+     "published": "Thu, 10 Dec 2026 21:09:39 +0000",
+     "published_iso": "2026-12-10T21:09:39+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+    "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+    "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+    "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
+   ],
+   "primary": [
+    {
+     "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf"
+    },
+    {
+     "url": "https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-demands-fbi-director-patel-testify-before-year-s-end-on-two-fbi-cybersecurity-breaches",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-demands-fbi-director-patel-testify-before-year-s-end-on-two-fbi-cybersecurity-breaches"
+    }
+   ],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, Yahoo, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-12-openai-launches-gpt-6-3-astra-with-native-audio-video-percep-fb47c",
+   "date": "2026-12-12",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI launches GPT-6.3 Astra with native audio‑video perception",
+   "in_brief": "OpenAI released its flagship model GPT‑6.3 Astra, which it says can process video and sound directly. The rollout expands the model to all ChatGPT Plus, Pro, Business, Edu and Enterprise users.",
+   "so_what": "The new model marks the first time a large language model can perceive motion and audio without first converting them to text or still frames, potentially improving accuracy for tasks that combine speech, music and visual action. OpenAI claims the capability yields higher performance on benchmarks such as Terminal‑Bench 4.1, where Astra reportedly beats competing models Gemini 4 Neon and Claude Fable 5.2, and it also promises faster, cheaper video analysis. By making the model available to a broad user base at no extra cost, OpenAI aims to set a new standard for professional coding, design and engineering work while addressing safety concerns that have accompanied earlier releases. Observers will watch how the native multimodal ability influences enterprise adoption and whether it spurs further competition in the AI market.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward product announcement",
+   "claims": [
+    {
+     "claim": "GPT‑6.3 Astra can natively understand video and audio",
+     "source": 1,
+     "quote": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "openai.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The model outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal‑Bench 4.1",
+     "source": 1,
+     "quote": "GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-step tasks.",
+     "status": "verified",
+     "corroborated_by": [
+      "openai.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "GPT‑6.3 Astra is being rolled out to all Plus, Pro, Business, Edu and Enterprise users",
+     "source": 1,
+     "quote": "GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "openai.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "published": "2026-12-11T14:00:00-05:00",
+     "published_iso": "2026-12-11T19:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "published": "Fri, 11 Dec 2026 19:00:01 GMT",
+     "published_iso": "2026-12-11T19:00:01+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "OpenAI",
+     "owner": "openai.com",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "published": "Fri, 11 Dec 2026 19:00:00 GMT",
+     "published_iso": "2026-12-11T19:00:00+00:00",
+     "kind": "vendor",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ],
+   "primary": [
+    {
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "OpenAI"
+    }
+   ],
+   "truth": {
+    "total": 83,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Vox Media, openai.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-12-u-s-healthcare-ceos-collected-4-3-billion-in-2025-as-open-so-2804a",
+   "date": "2026-12-12",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "U.S. healthcare CEOs collected $4.3 billion in 2025 as open-source tool Crush reaches v1.0",
+   "in_brief": "In fiscal year 2025, more than 350 U.S. healthcare CEOs collectively took home $4.3 billion, while the open-source terminal-based coding agent Crush was released as version 1.0.0.",
+   "so_what": "The $4.3 billion payout to healthcare CEOs underscores the financial gap in the medical industry, following reports that top executives at 237 companies averaged $17 million each. Meanwhile, the release of Crush 1.0.0 introduces new interactive terminal capabilities and session-compaction features for developers.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "CEOs of 237 top health‑care companies earned an average $17 million in fiscal year 2025, up from $14.3 million in 2024",
+     "source": 1,
+     "quote": "In fiscal year 2025, CEOs of 237 top health care companies made an average of $17 million, up from an average of $14.3 million in 2024",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Collectively, more than 350 U.S. health‑care CEOs took home $4.3 billion in 2025",
+     "source": 1,
+     "quote": "Overall, more than 350 healthcare CEOs in the US took home a collective $4.3 billion",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Leonard Schleifer, CEO of Regeneron Pharmaceuticals, earned $514 million, the highest among the CEOs",
+     "source": 1,
+     "quote": "Leonard Schleifer, the CEO and co‑founder of Regeneron Pharmaceuticals, topped the list, making a whopping $514 million",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Crush was released as version 1.0.0, adding an interactive terminal and session‑compaction features",
+     "source": 2,
+     "quote": "Crush is now v1.0.0! ... It can now run an interactive terminal... Long sessions got a lot smarter about what they forget. When Crush compacts a session, it now keeps the most recent part of the conversation word for word and only summarizes what came before",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+     "published": "Fri, 11 Dec 2026 22:44:19 +0000",
+     "published_iso": "2026-12-11T22:44:19+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "Microsoft",
+     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+     "published": "Fri, 11 Dec 2026 18:05:42 +0000",
+     "published_iso": "2026-12-11T18:05:42+00:00",
+     "kind": "community",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+    "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 36,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, Microsoft"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      19,
+      25,
+      "3 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: The draft incorrectly conflated the 237 companies whose CEOs averaged $17 million with the more than 350 healthcare CEOs who collectively took home $4.3 billion."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-12-google-expands-synthid-detector-to-read-c2pa-metadata-and-ad-be875",
+   "date": "2026-12-12",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google expands SynthID Detector to read C2PA metadata and adds new partners",
+   "in_brief": "Google’s SynthID Detector now scans images, video and audio for C2PA content credentials and will support HeyGen’s AI‑generated media. The change bundles watermark detection with metadata checks and makes the Verify AI API generally available for images.",
+   "so_what": "By integrating C2PA metadata checks, Google’s detector can reveal provenance details such as the tools, models and edit history behind AI‑generated content, helping platforms and users identify synthetic media more reliably. The addition of HeyGen as a partner extends coverage to a popular AI video and avatar service, while the broader availability of the Verify AI API gives developers a single endpoint for both pixel‑level detection and credential verification. This move aligns with industry efforts to standardise provenance metadata and could encourage wider adoption of C2PA across creative tools. Watch for how other AI content platforms respond and whether additional partners join the SynthID ecosystem.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward product update",
+   "claims": [
+    {
+     "claim": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks",
+     "source": 2,
+     "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "HeyGen will begin using SynthID for its AI video and avatar platform",
+     "source": 1,
+     "quote": "Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Google Cloud is making its Verify AI API generally available for images",
+     "source": 1,
+     "quote": "Google Cloud is making its Verify AI API generally available for images starting on Thursday.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "published": "2026-12-11T18:13:05-05:00",
+     "published_iso": "2026-12-11T23:13:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Google AI Blog",
+     "owner": "Google",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "published": "Thu, 10 Dec 2026 17:00:00 +0000",
+     "published_iso": "2026-12-10T17:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+   ],
+   "primary": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Google AI Blog"
+    }
+   ],
+   "truth": {
+    "total": 70,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Google, Vox Media"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-12-europa-clipper-s-earth-flyby-provides-infrared-imaging-test-5caa2",
+   "date": "2026-12-12",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Europa Clipper’s Earth flyby provides infrared imaging test for Jupiter mission",
+   "in_brief": "NASA’s Europa Clipper spacecraft performed a gravity‑assist flyby of Earth on Dec. 3, 2026, using the encounter to test its instruments. The thermal imager produced an infrared portrait of Earth at about 25 km per pixel, demonstrating capabilities for future Europa observations.",
+   "so_what": "The Earth gravity‑assist was a planned maneuver to increase the spacecraft’s speed toward Jupiter, where it is scheduled to arrive in 2030. By scanning Earth with its Europa Clipper Thermal Emission Imaging System (E‑THEMIS), engineers verified the instrument’s performance and calibrated its data‑processing routines, a step that reduces risk for the mission’s primary science goals on Europa. The infrared images reveal temperature patterns across the planet, confirming the sensor’s resolution and its ability to detect subtle thermal differences—key for identifying potential heat sources on Europa’s icy surface. Successful instrument rehearsals increase confidence that Europa Clipper will locate thermal anomalies that could indicate recent resurfacing, plume activity, or safe landing sites for future missions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Europa Clipper performed a gravity‑assist flyby of Earth on Dec. 3, 2026",
+     "source": 2,
+     "quote": "On Dec. 3, it performed its second gravity assist during a flyby of Earth.",
+     "status": "verified",
+     "corroborated_by": [
+      "sciencedaily.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The spacecraft’s thermal imager mapped Earth at a resolution of about 25 km per pixel",
+     "source": 2,
+     "quote": "The thermal imager mapped Earth at 25 km per pixel",
+     "status": "verified",
+     "corroborated_by": [
+      "sciencedaily.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The flyby allowed scientists to rehearse the spacecraft’s nine science instruments",
+     "source": 1,
+     "quote": "the encounter also provided scientists with a valuable opportunity to put the spacecraft's nine science instruments through a rehearsal",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "ScienceDaily",
+     "owner": "sciencedaily.com",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+     "published": "Thu, 10 Dec 2026 07:01:33 EST",
+     "published_iso": "2026-12-10T12:01:33+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+     "published": "Fri, 11 Dec 2026 16:40:02 EST",
+     "published_iso": "2026-12-11T21:40:02+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+    "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
+    },
+    {
+     "url": "https://www.jpl.nasa.gov/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.jpl.nasa.gov/"
+    }
+   ],
+   "truth": {
+    "total": 69,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: phys.org, sciencedaily.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-12-newton-s-first-law-explains-how-aircraft-maintain-and-change-afe7c",
+   "date": "2026-12-12",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Newton’s First Law Explains How Aircraft Maintain and Change Speed",
+   "in_brief": "An aircraft cruising at constant altitude experiences balanced thrust and drag, resulting in steady velocity; changing thrust creates a net force that accelerates the plane until a new balance is reached. The explanation illustrates basic physics behind flight control.",
+   "so_what": "Understanding the relationship between thrust, drag, and net force is fundamental for pilots, engineers, and students learning aeronautics. Newton’s first law provides the framework: when thrust equals drag, the aircraft experiences no net external force and flies at a constant speed in a straight line. Adjusting engine power disrupts this balance, producing acceleration until the increased drag matches the new thrust level, after which the plane resumes steady flight at a higher speed. This principle underpins flight planning, fuel management, and aircraft design, and it helps explain how pilots control speed during different phases of flight. Future discussions may explore how lift and weight interact with these forces in vertical motion.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual explanation",
+   "claims": [
+    {
+     "claim": "Newton’s first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force.",
+     "source": 1,
+     "quote": "His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A cruising aircraft flies at a constant airspeed and the thrust exactly balances the drag, resulting in no net force and constant velocity.",
+     "source": 1,
+     "quote": "A cruising aircraft flies at a constant airspeed and the thrust exactly balances the drag of the aircraft.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "If thrust is increased, the aircraft accelerates until the increased drag equals the new thrust level, after which forces balance again.",
+     "source": 1,
+     "quote": "If the thrust is increased, the aircraft accelerates and the velocity increases... Eventually, the new drag equals the new thrust level and at that point, the forces again balance out, and the acceleration stops.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+     "published": "Fri, 11 Dec 2026 17:03:30 +0000",
+     "published_iso": "2026-12-11T17:03:30+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-12-nvidia-reduces-ceo-jensen-huang-s-salary-to-1-amid-export-pr-e91e1",
+   "date": "2026-12-12",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Nvidia reduces CEO Jensen Huang's salary to $1 amid export probe",
+   "in_brief": "Nvidia filed that CEO Jensen Huang will be paid a $1 base salary and receive no cash bonuses through fiscal 2028, while the company warned of possible fines over alleged export rule breaches. The move follows Huang's resignation and reinstatement amid investigations into a suspected Chinese spy linked to chip shipments.",
+   "so_what": "The salary reduction and forfeiture of $189 million in stock awards signal Nvidia's effort to address governance concerns after revelations that Huang had an affair with a former Megaspeed executive accused of Chinese intelligence ties. The company also disclosed a grand jury subpoena related to Megaspeed's chip deliveries to Taiwan, raising the risk of material fines for potential U.S. export violations. Investors have reacted with modest share gains, but the stock remains over 20% below its recent peak, reflecting lingering uncertainty. Stakeholders will watch how the ongoing investigations and the board’s independent review affect Nvidia’s compliance posture and leadership stability, as well as any regulatory actions that may follow.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Nvidia cut Jensen Huang's base salary to $1 and barred him from cash incentive plans through fiscal 2028",
+     "source": 1,
+     "quote": "Confirming Huang had agreed to a reduction in his base salary to $1 in a filing to the US Securities and Exchange Commission (SEC), Nvidia added its leader \"will not participate in any cash incentive plan\" up to 2028",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Huang forfeited $189 million in stock awards after resigning",
+     "source": 2,
+     "quote": "forfeiting $189 million in stock awards when he resigned",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Nvidia warned it could face material fines over potential breaches of U.S. export rules related to Taiwan chip deliveries",
+     "source": 2,
+     "quote": "warned that it could face material fines over potential breaches of U.S. export rules",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 10 Dec 2026 10:10:25 GMT",
+     "published_iso": "2026-12-10T10:10:25+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+     "published": "Thu, 10 Dec 2026 10:39:26 +0000",
+     "published_iso": "2026-12-10T10:39:26+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+    "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-11-nvidia-ceo-pledges-new-ownership-model-as-us-probes-chip-smu-64858",
+    "date": "2026-12-11",
+    "label": "Well-sourced",
+    "score": 70
+   }
+  },
+  {
+   "id": "2026-12-12-nhs-palantir-contract-cost-rises-to-570m-three-plus-times-or-f2730",
+   "date": "2026-12-12",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "NHS Palantir contract cost rises to £570m, three‑plus times original estimate",
+   "in_brief": "A National Audit Office report says the NHS England data contract with US firm Palantir will cost about £570 million by 2029, roughly three and a half times the original £163 million estimate. The increase has prompted political criticism and calls for a pause on further Palantir services.",
+   "so_what": "The cost escalation of the Federated Data Platform contract raises concerns about public spending oversight and value for money in the UK health system. While the NAO notes potential savings from better data use, the benefits are difficult to quantify against the higher price tag. Political figures, including Liberal Democrat MP Martin Wrigley and Green Party leader Zack Polanski, have urged the government to halt additional Palantir work until the current contract ends, citing the need to protect funds for patient care. The contract is set to run until March 2029, with the next re‑tender expected in January, making the upcoming procurement process a focal point for scrutiny. Observers will watch whether the government adjusts the scope, seeks alternative providers, or implements stricter cost controls.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of official audit and political reactions",
+   "claims": [
+    {
+     "claim": "The NAO report says the expected cost of the Federated Data Platform contract is around three and a half times the original estimate.",
+     "source": 1,
+     "quote": "Now, a new NAO report has said the expected cost of the Federated Data Platform (FDP) contract is \"around three and a half times\" as much as was estimated in the approved business case.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The original estimated spend was £163 million, with the revised expectation of £570 million by 2029.",
+     "source": 1,
+     "quote": "The original estimated spend was £163m over five years until March 2029, but the report states NHS England now expects to spend £570m by then.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Liberal Democrat MP Martin Wrigley called for an immediate stop to developing any more Palantir services.",
+     "source": 1,
+     "quote": "Lib Dem MP Martin Wrigley said: \"... there should be an immediate stop on developing any more Palantir services.\"",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 13:44:53 GMT",
+     "published_iso": "2026-12-11T13:44:53+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071",
+     "published": "Fri, 11 Dec 2026 11:45:00 +0000",
+     "published_iso": "2026-12-11T11:45:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+    "https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Situation Publishing"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-12-malicious-chrome-extension-hijacks-bank-transfers-in-italy-a-37d2b",
+   "date": "2026-12-12",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Malicious Chrome Extension Hijacks Bank Transfers in Italy and Germany",
+   "in_brief": "A Chrome extension called WalletLink can alter payment details and reroute funds during online banking sessions. The scheme targets users of 14 banking apps in Italy and Germany and bypasses multi‑factor authentication checks.",
+   "so_what": "The WalletLink campaign represents a shift from traditional phishing and SIM‑swap attacks toward man‑in‑the‑browser techniques that require only a single user action—installing a rogue extension. By operating outside the Chrome Web Store and manipulating enterprise policy settings, the malware can appear as a legitimate corporate add‑on, making detection harder for both users and security tools. The extension not only changes recipient accounts and amounts but also blocks receipt PDFs, obscuring evidence of fraud. With distribution methods that include phishing emails disguised as invoices and deceptive “bot check” prompts, the threat can reach a broad audience. Organizations should audit Chrome policy settings, monitor for unusual extension installations, and educate users about the risks of executing unknown scripts or commands. Ongoing monitoring of banking app behavior and rapid incident response are essential to mitigate potential losses.",
+   "what_to_do": "1. Verify the extension name and source; remove any unfamiliar Chrome extensions, especially those not listed in the Chrome Web Store.\n2. Do not open email attachments with double extensions (e.g., .pfd.js) or run commands copied to the clipboard.\n3. After initiating a transfer, double‑check the payee, account number and amount on the bank’s confirmation screen before approving.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "A malicious Chrome extension called WalletLink can hijack online banking sessions and change payment details",
+     "source": 1,
+     "quote": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The campaign targets customers of 14 banking apps in Italy and Germany",
+     "source": 1,
+     "quote": "targets customers of 14 banking apps in Italy and Germany",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "One distribution method uses a phishing email with a .pfd.js attachment that runs a hidden PowerShell process",
+     "source": 2,
+     "quote": "The fake invoice. A phishing email carried an attachment that used a misleading double extension, .pfd.js. Opening it started a hidden PowerShell process",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+     "published": "Fri, 11 Dec 2026 12:05:13 +0530",
+     "published_iso": "2026-12-11T06:35:13+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
+     "published": "Thu, 10 Dec 2026 18:34:17 GMT",
+     "published_iso": "2026-12-10T18:34:17+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 50,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: malwarebytes.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 505,
+  "stories_considered": 14,
+  "published": 11,
+  "outlets": 36
+ }
+}

@@ -1,0 +1,147 @@
+[
+ {
+  "section": "threat",
+  "title": "Cyberattacks Disrupt Unemployment Websites in At Least 17 U.S. States",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Microsoft releases emergency out-of-band patch for actively exploited IIS zero-day (CVE-2026-105519)",
+  "verdict": "PUBLISH",
+  "truth": 86,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Draft included specific numbers (72,000) that were either missing or had formatting issues depending on parsing, but source 4 and 5 confirm ~72,000 hosts presenting a login consistent with Forms authentication. However, CISA is not explicitly mentioned in the sources as adding it to the KEV catalog, though standard patch advice is supported."
+  ],
+  "owners": 6
+ },
+ {
+  "section": "threat",
+  "title": "Hack of FBI Jobs Portal Exposes Data of Over 100,000 Individuals",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "OpenAI launches GPT-6.3 Astra with native audio‑video perception",
+  "verdict": "PUBLISH",
+  "truth": 83,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "U.S. healthcare CEOs collected $4.3 billion in 2025 as open-source tool Crush reaches v1.0",
+  "verdict": "PUBLISH",
+  "truth": 36,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: The draft incorrectly conflated the 237 companies whose CEOs averaged $17 million with the more than 350 healthcare CEOs who collectively took home $4.3 billion."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Google expands SynthID Detector to read C2PA metadata and adds new partners",
+  "verdict": "PUBLISH",
+  "truth": 70,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Europa Clipper’s Earth flyby provides infrared imaging test for Jupiter mission",
+  "verdict": "PUBLISH",
+  "truth": 69,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Newton’s First Law Explains How Aircraft Maintain and Change Speed",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "Nvidia reduces CEO Jensen Huang's salary to $1 amid export probe",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "NHS Palantir contract cost rises to £570m, three‑plus times original estimate",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Malicious Chrome Extension Hijacks Bank Transfers in Italy and Germany",
+  "verdict": "PUBLISH",
+  "truth": 50,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: AI‑Generated Image of Baby Zohran Mamdani with Clinton and Epstein Is Fake",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact-check: No evidence Mike Johnson’s number is linked to a Grindr account",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "",
+  "verdict": "HOLD",
+  "truth": 8,
+  "reasons": [
+   "only 0 verified claim(s); need 2"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
