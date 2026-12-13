@@ -1,0 +1,151 @@
+[
+ {
+  "section": "threat",
+  "title": "GitHub breach exposes ~4,300 internal repositories, limited customer data leaked",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Hackers breach US Cyber Command networks, prompting Pentagon software safeguards",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "threat",
+  "title": "Microsoft reports Windows Hello sign‑in problems and releases emergency IIS patch",
+  "verdict": "PUBLISH",
+  "truth": 72,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Border system flaws exposed passport data of world leaders in six countries",
+  "verdict": "PUBLISH",
+  "truth": 66,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: So_what section includes hype language and speculative warnings about AI ('Experts warn that similar vulnerabilities may exist elsewhere, and that the use of AI could accelerate exploitation') and advice ('Stakeholders should review...'), which violates PDB style and instructions."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Ledger warns Taproot Bitcoin users to update firmware and move funds",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Google Home Speaker offers Gemini AI as alternative to Amazon Echo",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Ancient Hominins Butchered Giant Elephant 2.6 Million Years Ago in Ethiopia",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Asteroid 3200 Phaethon to Pass Near Earth as Geminid Meteor Shower Peaks",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "NHS Palantir contract cost rises to £570m, over three times original estimate",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "WhatsApp introduces optional scam‑alert feature to flag suspicious messages",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Malicious Chrome Extension Hijacks Bank Transfers in Italy and Germany",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated image linking baby Zohran Mamdani to Clinton and Epstein debunked",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: in_brief incorrectly states that the caption asserted the child is now NYC's mayor, whereas sources state the text read 'The baby in this photo is currently the mayor of NYC' (and Mamdani is not actually the mayor of NYC, so stating it as a fact of his current status is incorrect).",
+   "editor: so_what contains prescriptive advice and general commentary ('Audiences should verify...', 'Monitoring similar AI-generated claims...') which should be concise or removed.",
+   "editor: so_what includes minor speculation."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact‑check: No evidence Mike Johnson’s number is linked to a Grindr account",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: Okdiario Did NOT Publish Article, Video About Catalan Leader Carles Puigdemont Meeting Former Azov Commander Andriy Biletsky -- Story Came From Clone Website",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'str' object has no attribute 'get'"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

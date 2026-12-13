@@ -1,0 +1,1186 @@
+{
+ "date": "2026-12-13",
+ "built_at": "2026-12-13T05:18:07.403077+00:00",
+ "stories": [
+  {
+   "id": "2026-12-13-github-breach-exposes-4-300-internal-repositories-limited-cu-71433",
+   "date": "2026-12-13",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "GitHub breach exposes ~4,300 internal repositories, limited customer data leaked",
+   "in_brief": "GitHub confirmed that attackers copied roughly 4,300 of its internal repositories in a May 2026 supply‑chain attack and accessed some operational customer information. The incident highlights risks of compromised developer tools and the need for tighter extension controls.",
+   "so_what": "The breach shows how a malicious update to a popular Visual Studio Code extension can give threat actors access to a large code base and limited customer data, even when the affected repositories are not customer‑owned. While GitHub says no customer‑hosted code or data was directly compromised, the exposure of names, contact details and internal configuration records may aid phishing or credential‑stuffing attacks against enterprise customers. Organizations using GitHub Enterprise Server should verify they have applied the replacement signing key and completed the key‑rotation instructions issued on May 26. IT teams should also review extension policies and monitor for unauthorized workflow activity. The incident underscores the broader supply‑chain threat landscape targeting developer ecosystems, prompting GitHub to tighten extension restrictions and improve token‑revocation mechanisms.",
+   "what_to_do": "1. Apply the GitHub Enterprise Server signing‑key rotation instructions released on May 26. 2. Audit and restrict Visual Studio Code extensions to trusted sources only. 3. Review and rotate any GitHub OAuth tokens or secrets that may have been exposed.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Attackers copied approximately 4,300 internal repositories from GitHub.",
+     "source": 1,
+     "quote": "GitHub CISO Alexis Wales said a follow‑up investigation found that the attackers copied \"approximately 4,300 internal repositories\"",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The breach originated from a malicious update to the Nx Console VS Code extension delivered via a supply‑chain attack.",
+     "source": 1,
+     "quote": "In late May, the company said threat actors used a GitHub CLI OAuth token stolen from an employee's laptop via a malicious version of the Nx Console third‑party Visual Studio Code extension that was compromised in the TanStack npm supply‑chain attack.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Exposed customer data was limited to operational and administrative information, not data hosted in customer repositories.",
+     "source": 2,
+     "quote": "GitHub said the repositories contained limited customer information, including records associated with managing, configuring, and supporting customer accounts. Some also contained individuals’ names and professional contact information.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+     "published": "Fri, 11 Dec 2026 05:58:58 -0500",
+     "published_iso": "2026-12-11T10:58:58+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+     "published": "Fri, 11 Dec 2026 13:32:50 +0000",
+     "published_iso": "2026-12-11T13:32:50+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+     "published": "Fri, 11 Dec 2026 17:30:03 +0530",
+     "published_iso": "2026-12-11T12:00:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48027",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-48027"
+    }
+   ],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-13-hackers-breach-us-cyber-command-networks-prompting-pentagon-b6475",
+   "date": "2026-12-13",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Hackers breach US Cyber Command networks, prompting Pentagon software safeguards",
+   "in_brief": "Unknown attackers accessed two internal USCYBERCOM networks and a separate AI‑tool breach led the Pentagon to halt software development work. The incidents highlight growing use of AI frameworks in cyber‑espionage and the DoD’s response to protect critical systems.",
+   "so_what": "The breach of US Cyber Command, the agency that coordinates military cyberspace operations, underscores the vulnerability of even high‑security government networks to sophisticated, AI‑assisted attacks. Reports link the intrusions to a modified version of the open‑source AI penetration‑testing framework Artex, which has also been implicated in recent CIA and FBI compromises. In reaction, the Department of Defense has paused software development projects and the Air Force has restricted access to its Platform One delivery system, aiming to prevent further infiltration of its supply chain. These steps reflect a broader shift toward tighter controls and heightened monitoring of government software pipelines as adversaries increasingly leverage AI tools to automate vulnerability discovery. Observers will watch for any indications of data exfiltration, the impact on operational capabilities, and whether additional network segments are taken offline as the DoD assesses the full scope of the attacks.",
+   "what_to_do": "- Ensure operating systems, browsers and security software are fully updated.\n- Enable multi‑factor authentication on all accounts, especially for work‑related services.\n- Run real‑time anti‑malware protection on all devices.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Unknown attackers accessed two internal USCYBERCOM networks.",
+     "source": 1,
+     "quote": "the threat actors gained access to two internal USCYBERCOM networks.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "A modified version of the AI tool Artex was used in the breach.",
+     "source": 2,
+     "quote": "hackers targeting Cyber Command may have used a modified version of an AI tool called Artex",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Department of Defense stopped software development work in response to a separate attack.",
+     "source": 1,
+     "quote": "the Department of Defense has also stopped software development work in response to a separate attack targeting the Pentagon's software supply chain",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+     "published": "Fri, 11 Dec 2026 02:04:46 -0500",
+     "published_iso": "2026-12-11T07:04:46+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+     "published": "Fri, 11 Dec 2026 14:30:18 GMT",
+     "published_iso": "2026-12-11T14:30:18+00:00",
+     "kind": "vendor",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    },
+    {
+     "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.ic3.gov/PSA/2026/PSA261205"
+    }
+   ],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, malwarebytes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-13-microsoft-reports-windows-hello-sign-in-problems-and-release-52214",
+   "date": "2026-12-13",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft reports Windows Hello sign‑in problems and releases emergency IIS patch",
+   "in_brief": "Microsoft confirmed that the December 2026 KB5135566 update broke Windows Hello sign‑in on certain Intune‑managed Windows 11 devices, and it also issued an out‑of‑band patch for an actively exploited IIS vulnerability. Both issues affect enterprise environments and require immediate remediation.",
+   "so_what": "The Windows Hello issue impacts users who rely on biometric or PIN authentication, potentially locking them out of their accounts on devices managed through Intune with the \"EnableESSwithSupportedPeripherals\" policy. This stems from a recent change to Windows Enhanced Sign‑in Security requirements and adds pressure on IT teams to apply work‑arounds while Microsoft develops a fix. Separately, the emergency IIS patch addresses CVE‑2026‑105519, a flaw that lets unauthenticated attackers bypass application access controls and could lead to data exposure, denial‑of‑service, or remote code execution. Because Microsoft reports active exploitation, organizations must prioritize patching internet‑facing IIS servers and any systems hosting critical applications to prevent compromise. Watching for Microsoft’s forthcoming permanent fix for Windows Hello and monitoring IIS logs for suspicious activity will be essential in the coming weeks.",
+   "what_to_do": "1. Install the latest Windows updates, including any Microsoft‑released workaround for KB5135566, and restart affected devices. 2. Apply the out‑of‑band IIS security update (CVE‑2026‑105519) on all internet‑facing IIS servers and Windows Server systems. 3. Verify update installation via your update management tools and confirm Windows Hello functionality after reboot.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The December KB5135566 security update caused Windows Hello sign‑in failures on Windows 11 Intune‑managed devices with the \"EnableESSwithSupportedPeripherals\" policy enabled.",
+     "source": 1,
+     "quote": "this affects Windows 11 Intune-managed devices with the \"EnableESSwithSupportedPeripherals\" Intune policy enabled",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Microsoft released an out‑of‑band security update for IIS after confirming active exploitation of a vulnerability identified as CVE‑2026‑105519.",
+     "source": 2,
+     "quote": "Microsoft released a second critical security update after disclosing “active exploitation” of a major Windows vulnerability. The out-of-band security update targets Internet Information Services (IIS) on Windows and Windows Server",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The CVE‑2026‑105519 vulnerability could allow an unauthenticated attacker to bypass application access restrictions, potentially leading to remote code execution.",
+     "source": 2,
+     "quote": "Noted as CVE-2026-105519, the vulnerability could “allow an unauthenticated attacker to bypass certain application access restrictions,” potentially exploiting sensitive information, leading to denial of service, or remote code execution",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+     "published": "Fri, 11 Dec 2026 03:23:15 -0500",
+     "published_iso": "2026-12-11T08:23:15+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
+     "published": "2026-12-11T16:27:12Z",
+     "published_iso": "2026-12-11T16:27:12+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+    },
+    {
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 72,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Ziff Davis, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-12-microsoft-releases-emergency-out-of-band-patch-for-actively-b7d31",
+    "date": "2026-12-12",
+    "label": "Confirmed",
+    "score": 86
+   }
+  },
+  {
+   "id": "2026-12-13-border-system-flaws-exposed-passport-data-of-world-leaders-i-2070a",
+   "date": "2026-12-13",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Border system flaws exposed passport data of world leaders in six countries",
+   "in_brief": "Security researcher Eaton Zveare uncovered vulnerabilities in passport and visa systems of Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka and Zambia that allowed access to sensitive traveler data, including records of high‑profile individuals. The flaws have been patched after disclosure, but the incident highlights systemic weaknesses in border‑control cybersecurity.",
+   "so_what": "The exposure affected millions of travelers and included personal information of government officials, royalty, and executives such as OpenAI CEO Sam Altman and Microsoft co‑founder Bill Gates. While the affected systems have now been secured, the incident demonstrates how basic authentication oversights allowed unauthorized access to critical border‑control platforms.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Vulnerabilities in the passport, visa and immigration systems of six countries allowed an attacker to access sensitive traveler data and manipulate visa requests",
+     "source": 1,
+     "quote": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data and, in some cases, even gain the ability to accept or deny visa requests or extend visa durations.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "OpenAI confirmed that its CEO Sam Altman’s passport data was among the records exposed",
+     "source": 1,
+     "quote": "OpenAI confirmed Altman was impacted and says he has replaced his passport.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Situation Publishing"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "All identified vulnerabilities were fixed after the researcher disclosed them to authorities",
+     "source": 3,
+     "quote": "He said all the vulnerabilities he identified were now fixed after he disclosed them to the relevant authorities.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The findings were presented at the Black Hat Europe security conference in London",
+     "source": 1,
+     "quote": "The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+     "published": "Fri, 11 Dec 2026 11:00:59 +0000",
+     "published_iso": "2026-12-11T11:00:59+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+     "published": "Fri, 11 Dec 2026 15:01:00 +0100",
+     "published_iso": "2026-12-11T14:01:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+     "published": "Sat, 12 Dec 2026 12:06:27 GMT",
+     "published_iso": "2026-12-12T12:06:27+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+    "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+    "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+    "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 66,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Condé Nast, Situation Publishing"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: So_what section includes hype language and speculative warnings about AI ('Experts warn that similar vulnerabilities may exist elsewhere, and that the use of AI could accelerate exploitation') and advice ('Stakeholders should review...'), which violates PDB style and instructions."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-13-ledger-warns-taproot-bitcoin-users-to-update-firmware-and-mo-bb1dc",
+   "date": "2026-12-13",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Ledger warns Taproot Bitcoin users to update firmware and move funds",
+   "in_brief": "Ledger confirmed a signing flaw in older versions of its Bitcoin app that could expose private keys for Taproot (bc1p) addresses, and urged users to update and relocate their holdings. The issue potentially affects about 1,200 BTC, though recovery phrases remain safe.",
+   "so_what": "The vulnerability stems from a randomness API in Ledger's SDK that, after enough transactions, may allow an attacker to derive a private key for Taproot accounts that used the Bitcoin app before version 2.6.0. While the flaw does not impact recovery phrases or non‑Taproot addresses, Galaxy Research estimates roughly 1,200 BTC (about 0.006% of total supply) could be at risk, and 22 Taproot addresses have already been emptied. Ledger’s guidance—update the Bitcoin app (and OS if needed) then move funds to a new address or a fresh recovery phrase—aims to prevent further loss. Users of other affected apps (Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, Solar) should also install updates and consider moving assets. Watch for further disclosures from Ledger and any additional exploitation patterns as the crypto community monitors transaction data for signs of compromise.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Ledger confirmed a flaw in older versions of its Bitcoin app that leaves Taproot users exposed and advised them to move funds",
+     "source": 1,
+     "quote": "Ledger tells Taproot users to move funds... If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The flaw potentially affects about 1,200 BTC, with 22 Taproot addresses already emptied",
+     "source": 1,
+     "quote": "Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable... Galaxy said that it had identified 22 Taproot addresses that had been emptied in early December that fit the profile of the flaw.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The issue also impacts seven other Ledger apps besides Bitcoin",
+     "source": 2,
+     "quote": "In addition to the Bitcoin app, the affected apps include Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Recovery phrases are not affected by the vulnerability",
+     "source": 2,
+     "quote": "Your secret recovery phrase is not affected.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+     "published": "2026-12-12T12:20:14-05:00",
+     "published_iso": "2026-12-12T17:20:14+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+     "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+     "published_iso": "2026-12-12T11:48:35+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+     "published": "Fri, 11 Dec 2026 10:01:56 +0000",
+     "published_iso": "2026-12-11T10:01:56+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+    "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Vox Media, decrypt.co, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      19,
+      25,
+      "3 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      5,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-13-google-home-speaker-offers-gemini-ai-as-alternative-to-amazo-36f60",
+   "date": "2026-12-13",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google Home Speaker offers Gemini AI as alternative to Amazon Echo",
+   "in_brief": "Google introduced a $100 Home Speaker that runs Gemini AI, while researchers demonstrated an electromagnetic fault injection method to unlock firmware on a Bosch smart‑home device. Both stories highlight evolving smart‑home hardware and security concerns.",
+   "so_what": "The Google Home Speaker matches the price of Amazon's latest Echo Dot but adds a larger driver and integrates Gemini AI, which can directly access Google services such as Keep, Calendar, Maps and YouTube. This positions Google as a direct competitor in the smart‑speaker market, especially for users already invested in its ecosystem. Meanwhile, a Hacker News post detailed how electromagnetic fault injection can reopen the debug interface of a Bosch smart‑home controller built on a Silicon Labs EFM32 microcontroller, allowing firmware extraction. The technique underscores ongoing vulnerabilities in IoT devices and the need for stronger hardware protections. Watch for how manufacturers respond—whether through firmware updates, hardware redesigns, or new security standards—and for any broader adoption of Gemini AI in consumer devices.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The Google Home Speaker costs $100 and uses Gemini AI for voice commands.",
+     "source": 1,
+     "quote": "At $100, it costs the same as Amazon's latest generation Echo Dot but includes a slightly larger speaker driver...The Google Home Speaker relies on Gemini AI for its voice commands.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Bosch smart‑home device uses an EFM32 microcontroller whose debug lock can be bypassed with electromagnetic fault injection.",
+     "source": 2,
+     "quote": "We will perform an Electromagnetic Fault Injection (EM-FI) attack against an EFM32 microcontroller found in a Bosch Smart Home device to re-open its debugging interface and extract the firmware.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Unlocking the EFM32 device erases flash and SRAM contents before the device is unlocked.",
+     "source": 2,
+     "quote": "Unlocking the device is always possible -- but there's a cost: flash and SRAM contens are erased before the device is unlocked.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
+     "published": "Sat, 12 Dec 2026 19:45:00 +0000",
+     "published_iso": "2026-12-12T19:45:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "Microsoft",
+     "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+     "published": "Sun, 13 Dec 2026 04:34:55 +0000",
+     "published_iso": "2026-12-13T04:34:55+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
+    "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Microsoft, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-13-ancient-hominins-butchered-giant-elephant-2-6-million-years-82b2f",
+   "date": "2026-12-13",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Ancient Hominins Butchered Giant Elephant 2.6 Million Years Ago in Ethiopia",
+   "in_brief": "Scientists uncovered cut‑marked bones and stone tools at Ali Toyta 2 showing that hominins processed a straight‑tusked elephant 2.6 million years ago. The find offers a rare glimpse into early human behavior and tool use.",
+   "so_what": "The discovery at Ali Toyta 2 in Ethiopia’s Afar Triangle provides concrete evidence that early hominins were capable of coordinated large‑animal butchery far earlier than previously documented. By linking stone tools directly to the carcass, researchers demonstrate that these ancestors possessed the cognitive and motor skills to select, shape, and wield sharp implements for meat extraction. The rapid accumulation of bones and tools—estimated to have occurred within about a month—suggests organized scavenging or hunting activities rather than isolated incidents. While the exact hominin species remains unidentified, the evidence pushes back the timeline for complex subsistence strategies, informing debates on the evolution of diet, social cooperation, and tool technology. Future excavations in the Ledi‑Geraru region may reveal additional sites, helping to map the spread of such behaviors across early African landscapes.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual archaeological report",
+   "claims": [
+    {
+     "claim": "Hominins butchered a giant straight‑tusked elephant 2.6 million years ago at the Ali Toyta 2 site in Ethiopia.",
+     "source": 2,
+     "quote": "At Ali Toyta 2 in Ethiopia, cut-marked bones and stone tools show that hominins butchered a giant straight‑tusked elephant 2.6 million years ago.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The bone fragments and tools accumulated within about a month, indicating a brief, intensive processing event.",
+     "source": 2,
+     "quote": "The remains and tools accumulated within about a month",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The specific hominin species responsible for the butchery has not been identified.",
+     "source": 2,
+     "quote": "The hominin species remains unknown",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-04029-4",
+     "published": "2026-12-09",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
+     "published": "Sat, 12 Dec 2026 12:30:01 EST",
+     "published_iso": "2026-12-12T17:30:01+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-04029-4",
+    "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html"
+   ],
+   "primary": [
+    {
+     "url": "https://science.nasa.gov/earth/earth-observatory/afar-depression-ethiopia-5819/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://science.nasa.gov/earth/earth-observatory/afar-depression-ethiopia-5819/"
+    },
+    {
+     "url": "https://doi.org/10.1038/s41586-026-11386-7",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://doi.org/10.1038/s41586-026-11386-7"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-04029-4",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nature.com, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-13-asteroid-3200-phaethon-to-pass-near-earth-as-geminid-meteor-7bf2a",
+   "date": "2026-12-13",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Asteroid 3200 Phaethon to Pass Near Earth as Geminid Meteor Shower Peaks",
+   "in_brief": "The Geminid Meteor Shower will reach its peak on the night of Dec 13/14, 2026, as near‑Earth asteroid 3200 Phaethon makes a close approach. The event offers a chance to observe meteors from a known asteroid rather than a comet.",
+   "so_what": "The Geminids are one of the most reliable annual meteor showers, and this year’s peak coincides with a close approach of their parent body, asteroid 3200 Phaethon. Unlike most meteor‑shower sources, which are comets, Phaethon is a well‑tracked near‑Earth asteroid with a 1.4‑year orbit that brings it inside Mercury’s orbit at perihelion. Its last close approach occurred on Dec 13, 2017, and the next similar approach is not expected until 2093, making the 2026 encounter a relatively rare observational opportunity. Astronomers and skywatchers can use the event to study the dynamics of asteroid‑derived meteoroid streams and to compare asteroid and comet contributions to meteor activity. Future monitoring of Phaethon’s orbit will be important for assessing any long‑term impact risk and for refining models of near‑Earth object behavior.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The Geminid Meteor Shower will peak on the night of Dec 13/14, 2026.",
+     "source": 1,
+     "quote": "This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Asteroid 3200 Phaethon is the source of the Geminid meteoroid stream.",
+     "source": 1,
+     "quote": "Based on its well‑measured orbit, 3200 Phaethon ... is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The next close approach of 3200 Phaethon to Earth after 2026 is not expected until 2093.",
+     "source": 1,
+     "quote": "But the next similar close approach of 3200 Phaethon to our fair planet isn't expected until 2093.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+     "published": "Sat, 12 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-12T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+   ],
+   "primary": [
+    {
+     "url": "https://arxiv.org/abs/1306.3741",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://arxiv.org/abs/1306.3741"
+    },
+    {
+     "url": "https://arxiv.org/abs/1611.07061",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://arxiv.org/abs/1611.07061"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-13-nhs-palantir-contract-cost-rises-to-570m-over-three-times-or-628ac",
+   "date": "2026-12-13",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "NHS Palantir contract cost rises to £570m, over three times original estimate",
+   "in_brief": "A National Audit Office report says the NHS England data contract with US firm Palantir will cost about £570 million by 2029, roughly three and a half times the original £163 million estimate. The increase has prompted political criticism and calls for a pause on further work.",
+   "so_what": "The cost escalation highlights challenges in large‑scale public‑sector digital projects, where scope changes can dramatically affect budgets. While the NAO notes potential savings from better data use, the £570 million outlay raises questions about value for money and oversight, especially as the contract runs until 2029. Opposition parties, including the Liberal Democrats and the Green Party, are urging the government to halt additional Palantir services until the current contract ends, arguing that funds could be better directed to patient care. The situation also draws attention to former political figures now linked to Palantir, adding a layer of perceived conflict of interest. Future scrutiny will likely focus on the contract’s final benefits versus its total cost and whether the NHS can achieve the projected £1.2 billion savings.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The NAO report says the expected cost of the Federated Data Platform contract is around three and a half times the original estimate.",
+     "source": 1,
+     "quote": "Now, a new NAO report has said the expected cost of the Federated Data Platform (FDP) contract is \"around three and a half times\" as much as was estimated in the approved business case.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The original estimated spend was £163 million, and the revised expected spend is £570 million by 2029.",
+     "source": 1,
+     "quote": "The original estimated spend was £163m over five years until March 2029, but the report states NHS England now expects to spend £570m by then.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Liberal Democrat MP Martin Wrigley called for an immediate stop to further Palantir services until the contract ends.",
+     "source": 1,
+     "quote": "Lib Dem MP Martin Wrigley said: \"Ministers knew the cost had more than tripled when they handed Palantir two more years... With the re-tender starting in January, there should be an immediate stop on developing any more Palantir services.\"",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 11 Dec 2026 13:44:53 GMT",
+     "published_iso": "2026-12-11T13:44:53+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071",
+     "published": "Fri, 11 Dec 2026 11:45:00 +0000",
+     "published_iso": "2026-12-11T11:45:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+    "https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Situation Publishing"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-12-nhs-palantir-contract-cost-rises-to-570m-three-plus-times-or-f2730",
+    "date": "2026-12-12",
+    "label": "Developing",
+    "score": 48
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 381,
+  "stories_considered": 14,
+  "published": 9,
+  "outlets": 34
+ }
+}

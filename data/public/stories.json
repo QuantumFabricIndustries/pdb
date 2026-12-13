@@ -10276,5 +10276,117 @@
    "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
    "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers"
   ]
+ },
+ {
+  "id": "2026-12-13-github-breach-exposes-4-300-internal-repositories-limited-cu-71433",
+  "date": "2026-12-13",
+  "section": "threat",
+  "headline": "GitHub breach exposes ~4,300 internal repositories, limited customer data leaked",
+  "label": "Well-sourced",
+  "score": 68,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+  ]
+ },
+ {
+  "id": "2026-12-13-hackers-breach-us-cyber-command-networks-prompting-pentagon-b6475",
+  "date": "2026-12-13",
+  "section": "threat",
+  "headline": "Hackers breach US Cyber Command networks, prompting Pentagon software safeguards",
+  "label": "Developing",
+  "score": 51,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks"
+  ]
+ },
+ {
+  "id": "2026-12-13-microsoft-reports-windows-hello-sign-in-problems-and-release-52214",
+  "date": "2026-12-13",
+  "section": "threat",
+  "headline": "Microsoft reports Windows Hello sign‑in problems and releases emergency IIS patch",
+  "label": "Well-sourced",
+  "score": 72,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+  ]
+ },
+ {
+  "id": "2026-12-13-border-system-flaws-exposed-passport-data-of-world-leaders-i-2070a",
+  "date": "2026-12-13",
+  "section": "ai",
+  "headline": "Border system flaws exposed passport data of world leaders in six countries",
+  "label": "Well-sourced",
+  "score": 66,
+  "also_covered_urls": [
+   "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+   "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+   "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+   "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+  ]
+ },
+ {
+  "id": "2026-12-13-ledger-warns-taproot-bitcoin-users-to-update-firmware-and-mo-bb1dc",
+  "date": "2026-12-13",
+  "section": "ai",
+  "headline": "Ledger warns Taproot Bitcoin users to update firmware and move funds",
+  "label": "Developing",
+  "score": 51,
+  "also_covered_urls": [
+   "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+  ]
+ },
+ {
+  "id": "2026-12-13-google-home-speaker-offers-gemini-ai-as-alternative-to-amazo-36f60",
+  "date": "2026-12-13",
+  "section": "ai",
+  "headline": "Google Home Speaker offers Gemini AI as alternative to Amazon Echo",
+  "label": "Developing",
+  "score": 46,
+  "also_covered_urls": [
+   "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
+   "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/"
+  ]
+ },
+ {
+  "id": "2026-12-13-ancient-hominins-butchered-giant-elephant-2-6-million-years-82b2f",
+  "date": "2026-12-13",
+  "section": "science",
+  "headline": "Ancient Hominins Butchered Giant Elephant 2.6 Million Years Ago in Ethiopia",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://www.nature.com/articles/d41586-026-04029-4",
+   "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html"
+  ]
+ },
+ {
+  "id": "2026-12-13-asteroid-3200-phaethon-to-pass-near-earth-as-geminid-meteor-7bf2a",
+  "date": "2026-12-13",
+  "section": "science",
+  "headline": "Asteroid 3200 Phaethon to Pass Near Earth as Geminid Meteor Shower Peaks",
+  "label": "Well-sourced",
+  "score": 59,
+  "also_covered_urls": [
+   "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+  ]
+ },
+ {
+  "id": "2026-12-13-nhs-palantir-contract-cost-rises-to-570m-over-three-times-or-628ac",
+  "date": "2026-12-13",
+  "section": "money",
+  "headline": "NHS Palantir contract cost rises to £570m, over three times original estimate",
+  "label": "Developing",
+  "score": 48,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+   "https://www.theregister.com/public-sector/2026/12/11/nhs-spending-on-palantir-project-will-be-three-times-more-than-planned/5316071"
+  ]
  }
 ]
