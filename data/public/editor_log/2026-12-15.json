@@ -1,0 +1,142 @@
+[
+ {
+  "section": "threat",
+  "title": "Mailbird Next 4.38.2 Windows Installer Compromised in Supply‑Chain Attack",
+  "verdict": "PUBLISH",
+  "truth": 64,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "International law enforcement operation disrupts Akira ransomware infrastructure",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 5
+ },
+ {
+  "section": "threat",
+  "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'str' object has no attribute 'get'"
+  ],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Kryptos Logic supplied zero‑day exploits used in Intellexa’s Predator spyware",
+  "verdict": "PUBLISH",
+  "truth": 56,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "OpenAI launches Skydive, a voice‑controlled desktop assistant for macOS",
+  "verdict": "PUBLISH",
+  "truth": 75,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "Google launches free Gemini Agent in four countries",
+  "verdict": "PUBLISH",
+  "truth": 69,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Anthropic adds widget creation to Claude; Peach releases clean‑room mobile simulator",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'list' object has no attribute 'setdefault'"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Lake Magadi’s Color Shifts Linked to Microbes and Thick Trona Crust",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "NASA Opens Media Accreditation for Uncrewed Starliner‑1 Launch Planned for Early 2027",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Microsoft 365 flaw enabled spoofed phishing from over 100 brands",
+  "verdict": "PUBLISH",
+  "truth": 55,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "Video of fainting nurse misrepresented as proof of COVID‑19 vaccine risk",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Social‑media image of barbed‑wire fence around White House is fabricated",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Blue Cross COVID‑variant warning claim debunked",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

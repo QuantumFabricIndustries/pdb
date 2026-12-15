@@ -1,0 +1,1281 @@
+{
+ "date": "2026-12-15",
+ "built_at": "2026-12-15T10:54:59.864935+00:00",
+ "stories": [
+  {
+   "id": "2026-12-15-mailbird-next-4-38-2-windows-installer-compromised-in-supply-acd4c",
+   "date": "2026-12-15",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Mailbird Next 4.38.2 Windows Installer Compromised in Supply‑Chain Attack",
+   "in_brief": "Official Windows installers and in‑app updates for Mailbird Next version 4.38.2 were modified to include malware, affecting a limited number of users. The vendor has released version 4.39.1 to detect and remove the malicious code and recommends immediate remediation.",
+   "so_what": "The compromise demonstrates that even trusted software distribution channels can be subverted, exposing users to broad‑access malware that could allow attackers to control infected Windows machines. Mailbird, a desktop email client with over 3.3 million registered users, confirmed that the tampered packages shared the same version number as legitimate releases, making detection difficult without the corrective update. While the company cannot confirm any abuse of the access, the incident underscores the importance of rapid patching, robust endpoint protection, and verification of software sources. Users should upgrade to version 4.39.1, run updated antivirus scans, and reset credentials from a trusted device. IT administrators should block the identified malicious domain and monitor for related indicators in network logs.",
+   "what_to_do": "1. Update Mailbird Next to version 4.39.1 or later and watch for the in‑app security alert.\n2. Run a full scan with up‑to‑date antivirus software.\n3. Change email and other sensitive passwords from a trusted device, revoke active sessions, and enable MFA.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Official Windows installers and in‑app updates for Mailbird Next version 4.38.2 were modified to include malware",
+     "source": 1,
+     "quote": "Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Both direct downloads and in‑app updates were potentially affected, and not every installation of 4.38.2 was infected",
+     "source": 3,
+     "quote": "Original and modified packages shared the same version number, so not every installation of 4.38.2 was affected. Both direct downloads and in‑app updates were potentially affected",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Updating to version 4.39.1 detects and removes the identified malware, showing a security alert if found",
+     "source": 2,
+     "quote": "Updating to version 4.39.1 or later is how a user finds out whether malware is on their computer: the update detects the malware, shows a security alert in the app, and removes it",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+     "published": "Mon, 14 Dec 2026 15:59:49 -0500",
+     "published_iso": "2026-12-14T20:59:49+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+     "published": "Mon, 14 Dec 2026 16:29:08 +0530",
+     "published_iso": "2026-12-14T10:59:08+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
+     "published": "Tue, 15 Dec 2026 10:38:47 +0000",
+     "published_iso": "2026-12-15T10:38:47+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 64,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-15-international-law-enforcement-operation-disrupts-akira-ranso-3339f",
+   "date": "2026-12-15",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "International law enforcement operation disrupts Akira ransomware infrastructure",
+   "in_brief": "Law enforcement agencies from 13 countries seized or disrupted over 300 servers and domains used by the Akira ransomware gang and arrested a suspected host in Romania. The action, dubbed Operation Dystopia, also recovered more than €3 million in cryptocurrency and fiat assets.",
+   "so_what": "The takedown of Akira's infrastructure represents a rare coordinated strike against a ransomware-as-a-service operation that has extorted an estimated €355 million from more than 12,000 victims worldwide since its emergence in March 2023. By seizing servers, domains, and cryptocurrency wallets, authorities have disrupted the gang's ability to launch new attacks and have gathered forensic evidence that could lead to further prosecutions. The operation also highlighted Akira's unusual business model, where members are hired, vetted, and assigned specific roles rather than operating as independent affiliates. Future monitoring will focus on whether remaining affiliates rebrand or migrate to other ransomware groups, and on the continued recovery of victim funds. Organizations should remain vigilant for residual threats and consider reviewing any prior exposure to Akira.",
+   "what_to_do": "1. Apply all available security patches and update antivirus/EDR solutions. 2. Verify that no unknown or suspicious servers are communicating with your network; block any identified Akira-related IPs or domains. 3. Review recent backups and ensure they are clean before restoring any encrypted data.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based multi‑source reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Law enforcement seized or disrupted over 300 servers and domains used by the Akira ransomware gang.",
+     "source": 2,
+     "quote": "Over 300 servers and domains seized or disrupted.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "Situation Publishing",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The operation resulted in the seizure of more than €3 million in cryptocurrency and fiat currency.",
+     "source": 2,
+     "quote": "Over €3 million in cryptocurrency and fiat currency seized.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "An arrest was made in Romania of a 25‑year‑old Ukrainian suspect linked to bullet‑proof hosting for Akira.",
+     "source": 4,
+     "quote": "The arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a bulletproof hosting provider for the gang.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Akira operates with a structured model where members are hired, vetted, and assigned specific roles.",
+     "source": 4,
+     "quote": "Unlike many ransomware operations that function as 'software leases'... 'Akira' operates in a highly structured way.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Akira has extorted an estimated €355 million from over 12,000 victim organizations worldwide.",
+     "source": 5,
+     "quote": "Active since March 2023, the ‘Akira’ ransomware group has extorted an estimated EUR 355 million globally, with about EUR 224 million in ransom proceeds since September 2025.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [5]: 12000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/akira-ransomware-takedown",
+     "published": "Mon, 14 Dec 2026 17:09:00 GMT",
+     "published_iso": "2026-12-14T17:09:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+     "published": "Mon, 14 Dec 2026 11:36:17 -0500",
+     "published_iso": "2026-12-14T16:36:17+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+     "published": "Mon, 14 Dec 2026 18:10:38 +0100",
+     "published_iso": "2026-12-14T17:10:38+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+     "published": "Mon, 14 Dec 2026 22:22:05 +0530",
+     "published_iso": "2026-12-14T16:52:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+     "published": "Mon, 14 Dec 2026 14:51:36 +0000",
+     "published_iso": "2026-12-14T14:51:36+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/akira-ransomware-takedown",
+    "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+    "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+    "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation"
+    },
+    {
+     "url": "https://www.justice.gov/sites/default/files/2026-12/seizure_warrant.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/sites/default/files/2026-12/seizure_warrant.pdf"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Recorded Future, Situation Publishing, bleepingcomputer.com, helpnetsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      20,
+      25,
+      "4 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-15-kryptos-logic-supplied-zero-day-exploits-used-in-intellexa-s-2fd28",
+   "date": "2026-12-15",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Kryptos Logic supplied zero‑day exploits used in Intellexa’s Predator spyware",
+   "in_brief": "Researchers say US firm Kryptos Logic provided the code that powered Predator spyware attacks on phones from 2021‑2024. The firm says it ended its work with Intellexa after learning of U.S. Treasury sanctions in early 2024.",
+   "so_what": "The disclosure links a U.S. cybersecurity company to the supply chain of a surveillance tool that has been used to infiltrate smartphones worldwide. While Kryptos Logic denies selling \"hacking tools\" or malware, its provision of zero‑day exploits—software flaws that were unknown to vendors—enabled Intellexa’s Predator spyware to operate for several years. The timing of the relationship’s termination, after Treasury sanctions on Intellexa’s founder and entities in March 2024, suggests compliance with U.S. export controls but raises questions about earlier transactions that may have occurred despite the July 2023 Commerce Department Entity List placement. Authorities and security researchers will likely examine how such exploit markets function and whether additional oversight is needed to prevent the misuse of vulnerabilities. Organizations should monitor for patches related to the exploited flaws and assess any exposure to Predator‑related code.",
+   "what_to_do": "1. Apply the latest security patches to mobile operating systems and apps. 2. Review and restrict the use of third‑party security tools that may incorporate zero‑day code. 3. Conduct a security audit for signs of unauthorized spyware on devices.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Kryptos Logic supplied the zero‑day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024.",
+     "source": 1,
+     "quote": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks... supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024",
+     "status": "verified",
+     "corroborated_by": [
+      "lighthousereports.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Kryptos Logic says it stopped working with Intellexa after learning of U.S. Treasury sanctions in March 2024.",
+     "source": 1,
+     "quote": "The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of which came in March 2024.",
+     "status": "verified",
+     "corroborated_by": [
+      "lighthousereports.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The investigation does not allege that Kryptos Logic made or sold spyware, only that it provided exploits.",
+     "source": 1,
+     "quote": "The investigation does not allege that Kryptos Logic made or sold spyware. Its findings concern exploits, the code that uses a software flaw to get onto a device",
+     "status": "verified",
+     "corroborated_by": [
+      "lighthousereports.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+     "published": "Mon, 14 Dec 2026 18:46:33 +0530",
+     "published_iso": "2026-12-14T13:16:33+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "lighthousereports.com",
+     "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+     "published": "Mon, 14 Dec 2026 17:30:31 +0000",
+     "published_iso": "2026-12-14T17:30:31+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "https://www.lighthousereports.com/investigation/hidden-exploits/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2023-07-19/html/2023-15343.htm",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.govinfo.gov/content/pkg/FR-2023-07-19/html/2023-15343.htm"
+    }
+   ],
+   "truth": {
+    "total": 56,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: lighthousereports.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-15-openai-launches-skydive-a-voice-controlled-desktop-assistant-dce63",
+   "date": "2026-12-15",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI launches Skydive, a voice‑controlled desktop assistant for macOS",
+   "in_brief": "OpenAI released Skydive, a new ChatGPT interface that lets users control their Mac computers by speaking or typing, claiming it operates up to 17 times faster than the prior tool. The feature is being rolled out to Pro and Business Premium subscribers outside the EEA, UK and Switzerland.",
+   "so_what": "Skydive represents the latest step in AI‑driven computer interaction, moving from screenshot‑based loops to continuous video and audio streams that enable near‑real‑time execution of tasks. By leveraging the GPT‑6.1 Terra model, OpenAI says the system can complete typical desktop tasks in about two minutes versus eleven minutes previously, potentially reshaping workflows for power users and people with disabilities. The rollout is limited to macOS for now, with plans to expand to Windows, and it includes on‑screen overlays that show actions and allow immediate user interruption. Observers will watch how the speed and safety safeguards perform in real‑world use and whether competitors adopt similar streaming architectures.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based product announcement with limited self‑interest",
+   "claims": [
+    {
+     "claim": "Skydive operates up to 17 times faster than OpenAI's previous computer‑use tool.",
+     "source": 4,
+     "quote": "By default, Skydive is 17 times faster than ChatGPT's existing computer use tool.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "decrypt.co",
+      "openai.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "In benchmark tests Skydive completed tasks in about two minutes, compared with eleven minutes for the prior implementation.",
+     "source": 5,
+     "quote": "Skydive averaged two minutes per task compared to 11 minutes using the previous implementation of the same model.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "openai.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The rollout is limited to macOS Pro and Business Premium users outside the EEA, UK and Switzerland.",
+     "source": 3,
+     "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media",
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "OpenAI says no audio or video from Skydive is stored, though transcripts may be kept if safety checks flag a concern.",
+     "source": 4,
+     "quote": "none of the audio or video streamed by Skydive is stored by OpenAI, and the company won't do any training on that data.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "openai.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Skydive can control a computer by seeing the screen, clicking, typing and navigating apps.",
+     "source": 1,
+     "quote": "Skydive can see what's on a user's computer screen, and can click, type and navigate across different apps and software on their desktop.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "published": "2026-12-14T14:00:00-05:00",
+     "published_iso": "2026-12-14T19:00:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+     "published": "Mon, 14 Dec 2026 20:12:47 GMT",
+     "published_iso": "2026-12-14T20:12:47+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "OpenAI",
+     "owner": "openai.com",
+     "url": "https://openai.com/index/meet-skydive",
+     "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+     "published_iso": "2026-12-14T18:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+     "published": "Mon, 14 Dec 2026 19:00:00 +0000",
+     "published_iso": "2026-12-14T19:00:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+     "published": "Mon, 14 Dec 2026 20:36:02 +0000",
+     "published_iso": "2026-12-14T20:36:02+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+    "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "https://openai.com/index/meet-skydive",
+    "https://openai.com/index/meet-skydive/",
+    "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+   ],
+   "primary": [
+    {
+     "url": "https://openai.com/index/meet-skydive",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "OpenAI"
+    }
+   ],
+   "truth": {
+    "total": 75,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Comcast, Vox Media, Yahoo, decrypt.co, openai.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      20,
+      25,
+      "4 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-15-google-launches-free-gemini-agent-in-four-countries-757b6",
+   "date": "2026-12-15",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google launches free Gemini Agent in four countries",
+   "in_brief": "Google began rolling out its new Gemini Agent in the United States, Canada, Australia and South Korea. The proactive AI assistant can access personal Google services to handle tasks like email, calendar and online shopping.",
+   "so_what": "Google’s Gemini Agent is the latest consumer‑focused AI assistant that moves beyond simple chat. By integrating tightly with Google’s existing ecosystem—Gmail, Calendar, Drive, Messages and Password Manager—the agent can perform multi‑step actions such as reading and drafting emails, scheduling events, making phone calls and completing purchases. The rollout is free for personal Google accounts in the four launch markets, with plans to expand internationally next year. This launch intensifies the competition among major AI firms, as Meta’s Muse and OpenAI’s Dots aim for similar capabilities. Observers will watch how users adopt the continuous‑conversation model, how privacy controls are exercised, and whether Google’s ecosystem advantage translates into broader market share.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward product rollout reporting",
+   "claims": [
+    {
+     "claim": "The Gemini Agent began rolling out in the Gemini app today in the United States, Canada, Australia and South Korea.",
+     "source": 1,
+     "quote": "The free Gemini Agent begins rolling out in Gemini app today... rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Yahoo",
+      "gemini.google"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "With permission, the Gemini Agent can read and send email, access Drive files, and manage a user's calendar.",
+     "source": 1,
+     "quote": "With your permission, the Gemini Agent can use Personal Intelligence to read and send email, access your Drive files, and manage your calendar without additional setup.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The redesigned Gemini agent can make phone calls, shop online, monitor prices, sign into websites and proactively surface information from a user's emails and calendar.",
+     "source": 2,
+     "quote": "The Alphabet-owned company... announced a redesigned Gemini agent that can make phone calls, shop online, monitor prices, sign into websites and proactively surface information from a user's emails, calendar, and other connected apps.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "published": "Mon, 14 Dec 2026 17:00:04 +0000",
+     "published_iso": "2026-12-14T17:00:04+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+     "published": "Mon, 14 Dec 2026 19:41:38 GMT",
+     "published_iso": "2026-12-14T19:41:38+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+     "published_iso": "2026-12-14T17:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Hacker News",
+     "owner": "gemini.google",
+     "url": "https://gemini.google/overview/agent/",
+     "published": "Mon, 14 Dec 2026 17:12:31 +0000",
+     "published_iso": "2026-12-14T17:12:31+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "https://gemini.google/overview/agent/",
+    "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 69,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Comcast, Condé Nast, Yahoo, gemini.google"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-15-anthropic-adds-widget-creation-to-claude-peach-releases-clea-070e3",
+   "date": "2026-12-15",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic adds widget creation to Claude; Peach releases clean‑room mobile simulator",
+   "in_brief": "Anthropic announced that its Claude chatbot can now generate personalized home‑screen widgets for iOS and Android devices, a feature currently in beta on its highest‑tier plans. Separately, the Peach project released a clean‑room iOS and Android simulator that runs unmodified apps compiled from source.",
+   "so_what": "The widget capability expands Claude's utility beyond conversational tasks, allowing users to surface dynamic information such as meeting details or sports scores directly on their device homescreen, though usage will count against plan limits and requires recent OS versions. This mirrors similar efforts by Google on Android, indicating a broader industry move toward AI‑driven personalization of mobile interfaces. Meanwhile, Peach's simulator offers developers a platform‑agnostic way to test apps without relying on Apple or Google’s proprietary emulators, potentially accelerating cross‑platform development and research. Watching how developers adopt these tools and whether Anthropic expands widget access beyond its premium tiers will clarify their impact on mobile productivity and AI integration.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Claude can now create personalized widgets for iOS and Android home screens",
+     "source": 1,
+     "quote": "Anthropic's chatbot can now create personalized widgets for a mobile device's home screen.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The widget feature is in beta and limited to Pro, Max and Ultra subscriptions",
+     "source": 1,
+     "quote": "This feature is currently being beta tested by customers on Anthropic's priciest plans: the Pro, Max and Ultra subscriptions.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Peach is a clean‑room iOS and Android simulator that compiles unmodified apps from source",
+     "source": 2,
+     "quote": "Peach is a clean-room iOS and Android simulator. It compiles unmodified apps from source against our own implementations of the platform frameworks.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "As of Dec 14, Peach has run 130 real third‑party apps unchanged from public source",
+     "source": 2,
+     "quote": "As of December 14, Peach has run 130 real third-party apps unchanged from their public source.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+     "published": "Mon, 14 Dec 2026 21:21:53 +0000",
+     "published_iso": "2026-12-14T21:21:53+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "peachsim.com",
+     "url": "https://peachsim.com/why",
+     "published": "Mon, 14 Dec 2026 18:45:56 +0000",
+     "published_iso": "2026-12-14T18:45:56+00:00",
+     "kind": "community",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+    "https://peachsim.com/why"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, peachsim.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-15-lake-magadi-s-color-shifts-linked-to-microbes-and-thick-tron-c6402",
+   "date": "2026-12-15",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Lake Magadi’s Color Shifts Linked to Microbes and Thick Trona Crust",
+   "in_brief": "Lake Magadi in Kenya displayed vivid pink, green and red hues in late 2026 as microbial activity and water salinity changed, while its salt crust reached up to 40 m thick. The lake also supports the unique Magadi tilapia, the only vertebrate able to live in its alkaline hot springs.",
+   "so_what": "The striking color variations at Lake Magadi illustrate how extreme environments host specialized life, with halophilic microorganisms thriving at specific salinity levels and tinting the water. The thick trona crust, a source of soda ash, underscores the lake’s long‑standing economic role, harvested for over a century via dredging and evaporation. The presence of the Magadi tilapia, described as the hottest fish on Earth, highlights the lake’s unique biodiversity and its importance for scientific study of extremophile adaptation. Monitoring these natural processes can inform both ecological research and mineral extraction practices, while changes in climate or geothermal activity could alter the lake’s chemistry, affecting both its biology and commercial value.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The bright red color indicates the water is at the right salinity for halophilic, or salt‑loving, microorganisms to flourish.",
+     "source": 1,
+     "quote": "The bright red color indicates the water is at the right salinity for halophilic, or salt-loving, microorganisms to flourish.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The lake’s salt crust is up to 40 meters (130 feet) thick and composed mostly of trona.",
+     "source": 1,
+     "quote": "This crust is up to 40 meters (130 feet) thick and composed mostly of trona, a salt that can be refined into sodium carbonate, or soda ash.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Magadi tilapia is the only vertebrate that lives in the lake.",
+     "source": 1,
+     "quote": "And one fish species, the Magadi tilapia (Alcolapia grahami), is the only vertebrate that lives in the lake.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+     "published": "Tue, 15 Dec 2026 05:01:00 +0000",
+     "published_iso": "2026-12-15T05:01:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
+   ],
+   "primary": [
+    {
+     "url": "https://reliefweb.int/map/kenya/kenya-ongoing-short-rainy-season-vuli-october-december-2026-dg-echo-daily-map-24112026",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://reliefweb.int/map/kenya/kenya-ongoing-short-rainy-season-vuli-october-december-2026-dg-echo-daily-map-24112026"
+    },
+    {
+     "url": "https://doi.org/10.1007/0-306-48053-0_6",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://doi.org/10.1007/0-306-48053-0_6"
+    },
+    {
+     "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-15-nasa-opens-media-accreditation-for-uncrewed-starliner-1-laun-c592f",
+   "date": "2026-12-15",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Opens Media Accreditation for Uncrewed Starliner‑1 Launch Planned for Early 2027",
+   "in_brief": "NASA and Boeing are preparing an uncrewed Starliner‑1 mission to the ISS, with media accreditation now open. The launch is slated for as early as January 2027 on an Atlas V rocket from Cape Canaveral.",
+   "so_what": "The Starliner‑1 flight will be the first orbital test of Boeing's CST‑100 capsule after previous setbacks, providing critical data on the vehicle's technical performance. Findings will guide redesigns needed for crewed missions that NASA hopes to begin by 2028, supporting the agency's shift toward deep‑space exploration under Artemis while commercial partners handle low‑Earth‑orbit transport. The mission also carries cargo to the International Space Station, maintaining a continuous supply chain. Observers will watch for the official launch date, the results of the engineering test, and how the data influence the schedule for crew rotations and future commercial crew contracts.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual announcement",
+   "claims": [
+    {
+     "claim": "NASA and Boeing are preparing to fly an uncrewed CST‑100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner‑1.",
+     "source": 1,
+     "quote": "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed to support future crew rotations as early as 2028.",
+     "source": 1,
+     "quote": "The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed to support future crew rotations as early as 2028.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Starliner will launch on a United Launch Alliance Atlas V rocket from Space Launch Complex‑41 at Cape Canaveral Space Force Station in Florida.",
+     "source": 1,
+     "quote": "Starliner will launch on a United Launch Alliance Atlas V rocket from Space Launch Complex-41 at Cape Canaveral Space Force Station in Florida.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "International and U.S. media must submit accreditation requests by 11:59 p.m., Friday, Dec 18.",
+     "source": 1,
+     "quote": "International media without U.S. citizenship interested in covering the launch must apply by 11:59 p.m., Friday, Dec 18.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+     "published": "Mon, 14 Dec 2026 21:57:22 +0000",
+     "published_iso": "2026-12-14T21:57:22+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-15-microsoft-365-flaw-enabled-spoofed-phishing-from-over-100-br-1e45a",
+   "date": "2026-12-15",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft 365 flaw enabled spoofed phishing from over 100 brands",
+   "in_brief": "A vulnerability in Microsoft 365 allowed attackers to send phishing emails that passed SPF, DMARC and ARC checks, impersonating more than 100 well‑known brands. Microsoft issued an out‑of‑band fix on Dec 6 2026 and recommends DKIM signing and DMARC quarantine settings.",
+   "so_what": "The SoftSeal vulnerability exploited a quirk in Exchange Online Protection’s Enhanced Filtering, letting threat actors relay forged messages through Microsoft’s own outbound infrastructure. Because the emails appeared to originate from legitimate corporate domains and passed all standard authentication checks, they landed directly in recipients’ inboxes, increasing the likelihood of successful credential theft or malware delivery. Guardio observed up to 50,000 phishing emails to its customers and estimated the campaign may have sent tens of millions of messages worldwide. Microsoft’s rapid response—deploying a containment rule in Defender for Office 365 and an out‑of‑band patch—stopped the active exploitation, but organizations should still harden their email security by enabling DKIM signing and configuring DMARC to quarantine or reject unauthenticated mail. Monitoring for anomalous outbound connectors and reviewing Exchange inbound connector settings will help detect similar abuse in the future.",
+   "what_to_do": "1. Verify that all outbound email is signed with DKIM. 2. Configure DMARC to quarantine or reject messages that fail authentication. 3. Review Exchange inbound connector settings and remove any unnecessary on‑premises connectors.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Attackers impersonated more than 100 well‑known brands in phishing messages that passed Microsoft 365 authentication checks",
+     "source": 1,
+     "quote": "Attackers impersonated more than 100 well-known brands in phishing messages that passed Microsoft 365 email authentication checks",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Microsoft deployed an out‑of‑band fix on Dec 6 2026 after being notified on Nov 9 2026",
+     "source": 1,
+     "quote": "The cybersecurity company reported its findings to the Microsoft Security Response Center (MSRC) on November 9, and the tech giant deployed a fix on December 6",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Guardio observed 50,000 phishing emails and extrapolated the campaign to about 10 million messages",
+     "source": 1,
+     "quote": "Over a period of two months, Guardio observed 50,000 phishing emails targeting its customers, which it extrapolated to an estimated 10 million emails for this campaign",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+     "published": "Mon, 14 Dec 2026 09:04:56 -0500",
+     "published_iso": "2026-12-14T14:04:56+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+     "published": "Mon, 14 Dec 2026 22:31:55 +0530",
+     "published_iso": "2026-12-14T17:01:55+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 390,
+  "stories_considered": 14,
+  "published": 9,
+  "outlets": 32
+ }
+}
