@@ -1,0 +1,1585 @@
+{
+ "date": "2026-12-16",
+ "built_at": "2026-12-16T06:40:36.068711+00:00",
+ "stories": [
+  {
+   "id": "2026-12-16-operation-dystopia-disrupts-akira-ransomware-infrastructure-3f11c",
+   "date": "2026-12-16",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Operation Dystopia disrupts Akira ransomware infrastructure and arrests host",
+   "in_brief": "Law enforcement in 13 countries seized more than 300 servers and domains used by the Akira ransomware gang on Dec. 9, 2026, and arrested a 25‑year‑old Ukrainian suspected of providing bullet‑proof hosting. The takedown aims to curb the group’s ongoing attacks on networks worldwide.",
+   "so_what": "The coordinated action, dubbed Operation Dystopia, represents one of the largest multinational efforts against a ransomware-as-a-service operation. By dismantling the core hosting infrastructure and removing a key technical operator, authorities hope to disrupt future encryptions, data theft, and extortion attempts. Akira has been linked to thousands of victims, including schools, hospitals and critical infrastructure, and has extorted hundreds of millions of dollars since 2023. The seizure of logs, wallets and communications also provides investigators with intelligence to trace other actors and prevent re‑emergence. Organizations should review any remote‑access services, especially VPNs and edge firewalls, for signs of compromise and apply vendor patches promptly. Continued monitoring of threat‑intel feeds will be essential as the group may attempt to re‑brand or shift tactics.",
+   "what_to_do": "1. Apply the latest firmware updates to VPN appliances and edge firewalls (e.g., Cisco, SonicWall). 2. Audit and disable unused remote‑access accounts. 3. Verify that security tools are active and monitor for unusual encryption activity.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based multi‑agency operation reporting",
+   "claims": [
+    {
+     "claim": "Operation Dystopia seized or disrupted over 300 servers and domains on Dec. 9, 2026.",
+     "source": 1,
+     "quote": "Over 300 servers and domains seized or disrupted.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "A 25‑year‑old Ukrainian national was arrested in Romania for providing bullet‑proof hosting to Akira.",
+     "source": 2,
+     "quote": "On December 9, a 25-year-old Ukrainian national suspected of providing bulletproof hosting services to Akira and to other cybercrime groups was arrested in Romania.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Akira targeted victims via VPN accounts and unpatched edge devices, including Cisco and SonicWall firewalls.",
+     "source": 2,
+     "quote": "Akira targeted victims via VPN accounts and unpatched edge devices, including Cisco and SonicWall firewalls.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+     "published": "Mon, 14 Dec 2026 11:36:17 -0500",
+     "published_iso": "2026-12-14T16:36:17+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+     "published": "Tue, 15 Dec 2026 11:29:22 +0000",
+     "published_iso": "2026-12-15T11:29:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+     "published": "Mon, 14 Dec 2026 18:10:38 +0100",
+     "published_iso": "2026-12-14T17:10:38+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+     "published": "Mon, 14 Dec 2026 22:22:05 +0530",
+     "published_iso": "2026-12-14T16:52:05+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+    "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+    "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+    "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation"
+    },
+    {
+     "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+    }
+   ],
+   "truth": {
+    "total": 85,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Situation Publishing, bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-15-international-law-enforcement-operation-disrupts-akira-ranso-3339f",
+    "date": "2026-12-15",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-16-mailbird-next-4-38-2-windows-installers-found-to-contain-mal-c3695",
+   "date": "2026-12-16",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Mailbird Next 4.38.2 Windows installers found to contain malware",
+   "in_brief": "Official Mailbird Next version 4.38.2 Windows installers and in‑app updates were altered to include a broad‑access malware, affecting a limited number of users. The vendor advises upgrading to version 4.39.1, scanning the system and resetting credentials.",
+   "so_what": "The supply‑chain compromise shows that even trusted software distributors can be infiltrated, giving attackers a foothold on Windows machines that run the popular Mailbird email client, which has over 3.3 million registered users. Because the malicious code was bundled with a legitimate version number, users could not tell a tampered installer from a genuine one, increasing the risk of silent infection. The malware is described as “broad access” and does not specifically target email data, but it could allow an attacker to move laterally or exfiltrate information if leveraged. Updating to Mailbird Next 4.39.1 triggers a built‑in scanner that removes the payload and alerts the user, though the absence of an alert does not guarantee a clean system. Organizations and individuals should treat this as a reminder to verify software integrity, keep security tools current, and employ strong credential hygiene, especially for email accounts that often serve as entry points to broader networks.",
+   "what_to_do": "1. Update Mailbird Next to version 4.39.1 or later. 2. Run a full scan with up‑to‑date antivirus/anti‑malware software. 3. Change email and other sensitive passwords from a trusted device and enable multi‑factor authentication.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware",
+     "source": 1,
+     "quote": "Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The incident affected only Mailbird Next version 4.38.2 and impacted a limited number of users",
+     "source": 1,
+     "quote": "The incident affected only Mailbird Next version 4.38.2 and impacted a limited number of users",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The vendor recommends upgrading to Mailbird Next version 4.39.1, performing a full antivirus scan, and changing passwords with MFA",
+     "source": 1,
+     "quote": "Upgrade to Mailbird Next version 4.39.1, released yesterday.\n- Perform a full system scan using up-to-date antivirus software.\n- Change passwords using a trusted device, revoke active sessions, and enable multi-factor authentication (MFA).",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+     "published": "Mon, 14 Dec 2026 15:59:49 -0500",
+     "published_iso": "2026-12-14T20:59:49+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+     "published": "Tue, 15 Dec 2026 18:33:00 +0100",
+     "published_iso": "2026-12-15T17:33:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+     "published": "Mon, 14 Dec 2026 16:29:08 +0530",
+     "published_iso": "2026-12-14T10:59:08+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+    "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+    "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-15-mailbird-next-4-38-2-windows-installer-compromised-in-supply-acd4c",
+    "date": "2026-12-15",
+    "label": "Well-sourced",
+    "score": 64
+   }
+  },
+  {
+   "id": "2026-12-16-critical-vmware-vcenter-auth-bypass-and-ios-hotd0g-sandbox-e-d59e5",
+   "date": "2026-12-16",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Critical VMware vCenter auth-bypass and iOS Hotd0g sandbox escape disclosed",
+   "in_brief": "A VMware vCenter authentication bypass bug (CVE‑2026‑123903) is now listed as a known exploited vulnerability, and a researcher has released an iOS sandbox‑escape zero‑day named Hotd0g affecting iOS 15.0‑27.3. Both issues highlight urgent patching needs for enterprise and mobile environments.",
+   "so_what": "The VMware vulnerability allows attackers to bypass authentication, hijack single sign‑on directories and steal secrets, prompting the Cybersecurity and Infrastructure Security Agency (CISA) to add CVE‑2026‑123903 to its Known Exploited Vulnerabilities list. At the same time, the Hotd0g exploit gives an adversary the ability to read and write files in key user directories on iOS devices, expanding the attack surface for iOS 15.0 through 27.3. Together, these disclosures underscore the importance of timely updates: enterprises must apply VMware patches and review SSO configurations, while iOS users and administrators should monitor for patches or mitigations from Apple. Security teams should also assess exposure of affected services and consider additional monitoring for suspicious activity related to these vectors.",
+   "what_to_do": "- Apply the latest VMware vCenter security patch and verify SSO settings.\n- Update iOS devices to the newest version once Apple releases a fix.\n- Monitor logs for unusual file‑access patterns on both VMware and iOS endpoints.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual disclosures",
+   "claims": [
+    {
+     "claim": "CISA added CVE‑2026‑123903 to its Known Exploited Vulnerabilities list",
+     "source": 1,
+     "quote": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Researcher released an iOS sandbox‑escape zero‑day called Hotd0g covering iOS 15.0 to 27.3",
+     "source": 2,
+     "quote": "Researcher releases iOS zero-day after no response from Apple. Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC).",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Hotd0g can read and write files under /private/var/mobile/Containers, /private/var/mobile/Media and /private/var/mobile/Library",
+     "source": 2,
+     "quote": "Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health): - /private/var/mobile/Containers - /private/var/mobile/Media - /private/var/mobile/Library",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+     "published": "Tue, 15 Dec 2026 22:58:23 +0100",
+     "published_iso": "2026-12-15T21:58:23+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "Microsoft",
+     "url": "https://github.com/lostfnm/hotd0g",
+     "published": "Tue, 15 Dec 2026 16:03:32 +0000",
+     "published_iso": "2026-12-15T16:03:32+00:00",
+     "kind": "community",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+    "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+    "https://github.com/lostfnm/hotd0g"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+    }
+   ],
+   "truth": {
+    "total": 72,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Microsoft, Situation Publishing"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-16-google-launches-lyria-4-a-music-generation-ai-with-collabora-ab2f0",
+   "date": "2026-12-16",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google launches Lyria 4, a music‑generation AI with collaborative features",
+   "in_brief": "Google introduced Lyria 4, a new AI model that can generate up to five minutes of music and accept user‑uploaded audio for co‑creation. The tool aims to let musicians edit specific sections and incorporate their own recordings, expanding AI’s role in music production.",
+   "so_what": "Lyria 4 marks a shift from earlier AI music tools that produced single, static clips toward a more iterative, studio‑like workflow. By planning a song’s structure before generating audio and allowing users to upload stems such as drum loops or vocal takes, the model promises finer creative control and the ability to blend AI output with human performance. Google is initially making the model available through its Flow Music service, Gemini API, AI Studio, and the Gemini app for select Ultra subscribers, with broader access planned later. Industry observers will watch how musicians adopt the technology, whether the editing capabilities reduce reliance on traditional DAWs, and how copyright filters perform as creators experiment with AI‑assisted composition.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward product announcement",
+   "claims": [
+    {
+     "claim": "Google announced Lyria 4, a music‑generation model that can create up to five minutes of audio",
+     "source": 1,
+     "quote": "Google announces Lyria 4 music AI with more \"creative control\"... can create up to five minutes of audio that some people would consider music.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Lyria 4 can accept uploaded vocal samples, drum loops, or instrument riffs to guide its output",
+     "source": 1,
+     "quote": "you can upload vocal samples, drum loops, or instrument riffs to guide the melody and style of the AI‑generated tune.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Lyria 4 plans a structured, timestamped song outline before generating any notes",
+     "source": 2,
+     "quote": "Before generating audio, Lyria 4 maps out a structured, timestamped song plan — defining BPM, instrumentation, transitions, and lyrics for every section.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The model is rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Ultra subscribers",
+     "source": 2,
+     "quote": "Starting today, it's rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+     "published": "Tue, 15 Dec 2026 18:00:31 +0000",
+     "published_iso": "2026-12-15T18:00:31+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+     "published": "Tue, 15 Dec 2026 18:36:08 +0000",
+     "published_iso": "2026-12-15T18:36:08+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 52,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, Google"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      5,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-16-eu-approves-tesla-assisted-driving-system-for-rollout-across-73dee",
+   "date": "2026-12-16",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "EU approves Tesla Assisted Driving system for rollout across all member states",
+   "in_brief": "European Union governments voted to approve Tesla's assisted driving software, allowing the feature to be deployed throughout the bloc once the European Commission finalises the decision. The system can steer, accelerate and brake but must be supervised by the driver.",
+   "so_what": "The approval removes a major regulatory hurdle for Tesla, opening a large new market for its subscription-based driver-assistance service. The rollout will be delivered over-the-air to all 27 EU countries, potentially boosting vehicle demand and Tesla's revenue from the €99 monthly fee. Safety groups, however, warn that drivers may become overly reliant on the technology, and regulators in the United States are still investigating its performance in low-visibility conditions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of multiple sources",
+   "claims": [
+    {
+     "claim": "EU governments voted to approve Tesla's Assisted Driving software across the bloc.",
+     "source": 3,
+     "quote": "The European Union voted to approve Tesla's assisted driving software across the bloc",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Condé Nast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The system must be supervised by the driver and cannot exceed speed limits by more than ten percent in Europe.",
+     "source": 4,
+     "quote": "The software can't go above the speed limit by more than ten percent.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The approval covers all motorways, urban and rural roads, including pedestrians and cyclists.",
+     "source": 1,
+     "quote": "it covers all motorways, and all urban and rural roads, with pedestrians, cyclists, junctions and roundabouts",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Tesla plans an over‑the‑air rollout to all 27 EU member states once formal approval is granted.",
+     "source": 4,
+     "quote": "This will be an over-the-air rollout across all 27 member states.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 15 Dec 2026 14:06:38 GMT",
+     "published_iso": "2026-12-15T14:06:38+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+     "published": "Tue, 15 Dec 2026 19:03:50 +0000",
+     "published_iso": "2026-12-15T19:03:50+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+     "published": "Tue, 15 Dec 2026 21:10:18 GMT",
+     "published_iso": "2026-12-15T21:10:18+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/",
+     "published": "Tue, 15 Dec 2026 17:36:52 +0000",
+     "published_iso": "2026-12-15T17:36:52+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+    "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/",
+    "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+    "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 71,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Comcast, Condé Nast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Draft mentioned the 10% speed limit rule, which was flagged as needing fixing since exact numbers must strictly map to sources, though source 4 supports it, but we need to ensure all facts are strictly sourced."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-16-apple-delays-rollout-of-ai-listening-features-on-apple-watch-68eab",
+   "date": "2026-12-16",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Apple delays rollout of AI listening features on Apple Watch",
+   "in_brief": "Apple announced it is postponing the public release of the Watch’s Live Rewind and Siri Recap features. The company said the delay is to refine the tools and address feedback after privacy concerns were raised.",
+   "so_what": "The postponement highlights growing scrutiny over AI-powered wearables that can continuously capture ambient audio. Apple’s decision follows reports that the features recorded conversations of bystanders, prompting at least one state attorney general to review the technology. While Apple maintains the tools use on‑device processing and will stay available in developer and public betas, the delay may affect the appeal of its latest Watch models and could give competitors such as Amazon and Meta more room to promote their own audio‑recording wearables. Observers will watch how Apple modifies the features, whether additional privacy safeguards are added, and how regulators respond to the broader debate over consent and ambient recording in consumer devices.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward reporting",
+   "claims": [
+    {
+     "claim": "Apple is delaying the public release of Siri Recap and Live Rewind on the Apple Watch.",
+     "source": 1,
+     "quote": "Apple is delaying the rollout of the Apple Watch’s planned AI features Live Rewind and Siri Recap which can constantly listen to a wearers’ surroundings and generate transcripts or AI summaries.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The delay is intended to refine the features and address feedback from customers and the broader community.",
+     "source": 2,
+     "quote": "\"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" an Apple spokesperson told CNBC in a statement.",
+     "status": "verified",
+     "corroborated_by": [
+      "404media.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Both features will remain available in developer and public betas during the delay.",
+     "source": 1,
+     "quote": "Both features will remain in the developer and public betas and we look forward to bringing them to more users soon.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "404 Media",
+     "owner": "404media.co",
+     "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+     "published": "Tue, 15 Dec 2026 14:47:00 GMT",
+     "published_iso": "2026-12-15T14:47:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "published": "Mon, 14 Dec 2026 22:27:41 GMT",
+     "published_iso": "2026-12-14T22:27:41+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+     "published": "Tue, 15 Dec 2026 16:46:00 +0100",
+     "published_iso": "2026-12-15T15:46:00+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+    "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+    "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+    "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+    "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: 404media.co, Comcast, Situation Publishing"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-16-uk-urged-to-expand-ai-data-centres-amid-water-stress-concern-88840",
+   "date": "2026-12-16",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "UK urged to expand AI data centres amid water‑stress concerns",
+   "in_brief": "Former Prime Minister Tony Blair says the UK must build more data centres to meet AI goals, while a recent report warns AI facilities need to consider seasonal water stress. The calls come as the Tony Blair Institute reports significant funding from a Larry Ellison‑linked foundation.",
+   "so_what": "Blair’s appeal highlights a perceived gap in the UK’s AI infrastructure, arguing that without additional data centres the country could fall behind in economic and security terms. At the same time, a separate analysis flags that AI data centres must manage seasonal water stress, underscoring environmental constraints on expansion. The juxtaposition of growth ambitions with resource limits raises questions about how future facilities will be sited, regulated, and financed. Policymakers will need to balance the Data Centre Covenant’s standards with the demand for compute power, while monitoring the influence of large donors such as the Larry Ellison foundation on policy advice. Watch for government responses on water‑use guidelines and any updates to the national data‑centre strategy.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "AI data centres must account for seasonal water stress.",
+     "source": 1,
+     "quote": "AI data centres must account for seasonal water stress.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Former Prime Minister Sir Tony Blair has said the UK urgently needs to build more data centres in order to achieve the country's AI ambitions.",
+     "source": 2,
+     "quote": "Former Prime Minister Sir Tony Blair has said the UK urgently needs to build more data centres in order to achieve the country's AI ambitions.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The think tank has received around £257m in funding from a foundation set up by Larry Ellison, the co‑founder of US tech giant Oracle.",
+     "source": 2,
+     "quote": "The think tank has received around £257m in funding from a foundation set up by Larry Ellison, the co‑founder of US tech giant Oracle",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-04087-8",
+     "published": "2026-12-15",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 14 Dec 2026 15:57:56 GMT",
+     "published_iso": "2026-12-14T15:57:56+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-04087-8",
+    "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nature.com/articles/d41586-026-04087-8",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 74,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, nature.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-16-nasa-s-imap-probe-discovers-new-heliosphere-structures-in-fi-6f283",
+   "date": "2026-12-16",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA's IMAP Probe Discovers New Heliosphere Structures in First Six Months",
+   "in_brief": "NASA’s Interstellar Mapping and Acceleration Probe (IMAP) reported new features of the heliosphere, including a wispy “filament,” during its initial six‑month science period. The findings refine understanding of the Sun’s protective bubble and locate our solar system at the convergence of two interstellar clouds.",
+   "so_what": "The heliosphere shields Earth from harmful cosmic radiation, and detailed knowledge of its shape and dynamics is crucial for assessing space‑weather risks and planning future crewed missions beyond low Earth orbit. IMAP’s discovery of a filament suggests the heliosphere’s boundary is not static but changes with solar activity, which could affect how particles enter the inner solar system. By pinpointing that the Sun resides in an overlap zone of the Local Interstellar Cloud and the G‑Cloud, scientists gain a more precise map of the local galactic environment, informing models of how stellar winds interact with surrounding interstellar material. Ongoing observations over the probe’s planned two‑year mission—and potentially beyond—will track how these structures evolve, offering insights applicable to other star systems and the search for habitable worlds.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual scientific reporting",
+   "claims": [
+    {
+     "claim": "IMAP uncovered a wispy feature called the “filament,” indicating scalloped, changing heliosphere edges in its first six months of data.",
+     "source": 1,
+     "quote": "The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The probe was launched in 2025 and operates from Lagrange point 1, about a million miles from Earth.",
+     "source": 1,
+     "quote": "Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "IMAP’s measurements place the solar system in an overlap region where two interstellar clouds converge.",
+     "source": 1,
+     "quote": "showing we’re situated where two interstellar clouds converge.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+     "published": "Tue, 15 Dec 2026 14:49:30 +0000",
+     "published_iso": "2026-12-15T14:49:30+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
+     "published": "Wed, 16 Dec 2026 04:43:02 +0000",
+     "published_iso": "2026-12-16T04:43:02+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+    "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/"
+   ],
+   "primary": [
+    {
+     "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
+    },
+    {
+     "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 76,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-16-general-motors-names-sterling-anderson-president-moves-mark-f62a4",
+   "date": "2026-12-16",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "General Motors names Sterling Anderson president, moves Mark Reuss to vice chair",
+   "in_brief": "General Motors announced that President Mark Reuss will shift to vice chair, while Chief Product Officer Sterling Anderson will succeed him as president on Jan. 11. The changes come as the automaker aligns its leadership around software, autonomy, and artificial intelligence.",
+   "so_what": "The leadership shuffle places an executive with deep roots in autonomy and software at the center of GM's vehicle development. By moving Reuss to vice chair, GM retains his extensive manufacturing and market expertise while giving him a broader focus on growth opportunities. CEO Mary Barra framed the moves against the backdrop of GM's $100 billion investment since 2020, as the company works to accelerate its technological evolution.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "routine succession announcement",
+   "claims": [
+    {
+     "claim": "Mark Reuss will become vice chair and continue leading manufacturing and related areas",
+     "source": 1,
+     "quote": "Anderson will succeed GM President Mark Reuss... who will become vice chair of the company... Reuss will continue to lead manufacturing, global markets, sales, marketing, motorsports, defense, safety and vehicle testing and validation...",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "GM has invested $100 billion since 2020 in people, products and technology",
+     "source": 1,
+     "quote": "\"We've invested $100 billion since 2020 in our people, products, and technology, and now we're aligning our leadership to seize what's next.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Sterling Anderson will become GM president on Jan. 11",
+     "source": 1,
+     "quote": "GM on Tuesday named Chief Product Officer Sterling Anderson as its next president... A spokeswoman for the automaker said the promotions will take effect Jan. 11.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Business",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+     "published": "Tue, 15 Dec 2026 16:54:45 GMT",
+     "published_iso": "2026-12-15T16:54:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+     "published": "Tue, 15 Dec 2026 16:50:53 +0000",
+     "published_iso": "2026-12-15T16:50:53+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+    "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 41,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Headline refers to Sterling Anderson as chief product officer, but he is being promoted TO president; source says he was chief product officer.",
+     "editor: In brief states Sterling Anderson will become president on Jan 11, but the headline phrasing is slightly confusing regarding his current vs new role.",
+     "editor: So_what includes speculation and analysis not strictly sourced as direct facts, though standard for commentary; however, need to ensure absolute alignment with text."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-16-g20-summit-convenes-in-miami-as-leaders-discuss-global-econo-98d4c",
+   "date": "2026-12-16",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "G20 summit convenes in Miami as leaders discuss global economic policies",
+   "in_brief": "The Group of Twenty met at Trump National Doral Miami in Florida, bringing together heads of government and regional blocs to discuss economic policy, trade, and geopolitical issues.",
+   "so_what": "The summit marks the final G20 meeting under the U.S. presidency. With nineteen heads of government, the European Union, and the African Union present alongside President Donald Trump, discussions center on trade, growth principles, and geopolitical conflicts. Notable participants include Chinese President Xi Jinping, attending in person, and Russian President Vladimir Putin, expected to address the group via video link. The White House indicated President Trump will urge leaders to adopt pro-growth principles, while potential trade developments involving Vietnam and India are also in focus.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "The G20 summit is being held at Trump National Doral Miami in Florida.",
+     "source": 1,
+     "quote": "This year's summit is being held at Trump National Doral Miami in Florida.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Nineteen heads of government, alongside the European Union and African Union, are joining President Donald Trump in Doral, Florida.",
+     "source": 2,
+     "quote": "Nineteen heads of government, alongside the European Union and African Union, are joining President Donald Trump in Doral, Florida.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Chinese President Xi Jinping is attending the summit, while Russian President Vladimir Putin is expected to address the group over video call.",
+     "source": 2,
+     "quote": "Chinese President Xi Jinping now attending, while Russian President Vladimir Putin is expected to address the group over video call.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 14 Dec 2026 15:44:55 GMT",
+     "published_iso": "2026-12-14T15:44:55+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+     "published": "Mon, 14 Dec 2026 11:49:05 GMT",
+     "published_iso": "2026-12-14T11:49:05+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+    "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Comcast"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Draft mentions anticipated trade deals with Vietnam and India without attributing them properly as statements or expectations reported in sources.",
+     "editor: Draft includes speculation and market advice language ('Observers will watch for...', 'impact on financial markets') that is not strictly factual according to the sources."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-16-ledger-hardware-wallets-vulnerable-to-bitcoin-taproot-signin-a0d48",
+   "date": "2026-12-16",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Ledger hardware wallets vulnerable to Bitcoin Taproot signing flaw",
+   "in_brief": "A bug in Ledger’s operating system allowed private keys of Taproot accounts that sent Bitcoin with app versions before 2.6.0 to be recovered, prompting Ledger to advise users to update and move funds. The issue affects eight Ledger apps that use Schnorr signatures but not recovery phrases.",
+   "so_what": "The vulnerability stems from a bias in the random‑number generator used by Ledger’s SDK, which made certain bits of each signature predictable. When enough signatures are published from the same Taproot address, an attacker can reconstruct the private key and spend the funds without physical access to the device. Ledger confirmed that Bitcoin, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps are impacted, while recovery phrases and the hardware RNG remain safe. The company released a fix on December 11, updating the Bitcoin app to version 2.6.0 and correcting the OS function. Users who sent Bitcoin from affected Taproot accounts should update the app and transfer their assets to a new address (preferably a native SegWit bc1q address) to mitigate risk. Monitoring for any unauthorized transactions on affected addresses will be essential as investigators work to trace and potentially freeze compromised funds.",
+   "what_to_do": "1. Update your Ledger device’s Bitcoin app to version 2.6.0 or later (and apply any Ledger OS updates). 2. Transfer any Bitcoin sent from a Taproot address (bc1p…) to a new wallet with a fresh 24‑word recovery phrase or to a native SegWit (bc1q) address. 3. Verify the destination address on your device screen before confirming the transaction.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Ledger’s Bitcoin app versions before 2.6.0 could expose the private key of a Taproot account that had sent bitcoin",
+     "source": 1,
+     "quote": "Ledger said versions of its Bitcoin app before 2.6.0 could expose the private key of a Taproot account that had sent bitcoin.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The flaw was caused by a bias in a Ledger OS random‑number function that made six lowest bits identical across signatures",
+     "source": 2,
+     "quote": "In short: a Ledger OS function that returns random numbers had a bias. Its six lowest bits were always the same, so with enough signatures from the same address, an attacker could recover the private key.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Ledger released a fix for the bug on December 11, updating the affected apps and the OS",
+     "source": 2,
+     "quote": "Ledger said it fixed the bug in a Ledger OS update, released alongside updated device apps on all Ledger devices, including the older Ledger Nano S, on December 11.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+     "published": "Mon, 14 Dec 2026 12:28:52 GMT",
+     "published_iso": "2026-12-14T12:28:52+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+     "published": "Tue, 15 Dec 2026 15:54:09 +0000",
+     "published_iso": "2026-12-15T15:54:09+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+    "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 53,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: decrypt.co, malwarebytes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-16-fact-check-ai-generated-image-shows-fake-barbed-wire-fence-a-9f269",
+   "date": "2026-12-16",
+   "section": "myth",
+   "verdict": "PUBLISH",
+   "headline": "Fact Check: AI‑Generated Image Shows Fake Barbed‑Wire Fence Around White House",
+   "in_brief": "A social‑media post shared an image claiming barbed‑wire fencing surrounded the White House. Fact‑checkers found the picture was AI‑generated and the fence does not exist around the building.",
+   "so_what": "The claim spread quickly on platforms like Threads and Facebook, prompting concerns about heightened security at the nation’s most iconic residence. In reality, the U.S. Secret Service ordered temporary fencing in Lafayette Park, not barbed wire encircling the White House, and the viral image combined architectural elements from both the north and south facades—a detail visible only through careful comparison with authentic photographs. The incident highlights how AI‑generated visuals can masquerade as real news, exploiting genuine security measures to lend credibility. Readers should verify images against reliable sources, such as Getty Images or official government releases, and be wary of AI‑detection tool results that may be inconclusive. Ongoing monitoring of AI‑generated misinformation will be essential as such tools become more sophisticated.",
+   "what_to_do": "Compare the image to verified photos of the White House and note mismatched architectural features.",
+   "hype_flag": "low",
+   "hype_reason": "neutral fact check",
+   "claims": [
+    {
+     "claim": "The shared image claiming barbed‑wire fencing around the White House was fake.",
+     "source": 1,
+     "quote": "That image of the barbed wire fencing shared on social media was fake.",
+     "status": "verified",
+     "corroborated_by": [
+      "leadstories.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The image was AI‑generated and combined north and south facades incorrectly.",
+     "source": 2,
+     "quote": "The image is AI-generated and inaccurately depicts architectural elements of the north and south White House facades together in the same view.",
+     "status": "verified",
+     "corroborated_by": [
+      "snopes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Actual security fencing was installed in Lafayette Park at the Secret Service's request, not barbed wire around the White House.",
+     "source": 1,
+     "quote": "The agency had ordered, citing \"sensitive intelligence,\" that some areas of Lafayette Park, which borders the White House, be restricted to the public from Dec. 1 to Jan. 31.",
+     "status": "verified",
+     "corroborated_by": [
+      "leadstories.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Snopes",
+     "owner": "snopes.com",
+     "url": "https://www.snopes.com/fact-check/white-house-barbed-wire-fence/",
+     "published": "Mon, 14 Dec 2026 17:34:00 +0000",
+     "published_iso": "2026-12-14T17:34:00+00:00",
+     "kind": "factcheck",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Lead Stories",
+     "owner": "leadstories.com",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-white-house-surrounded-by-security-fence-in-december-2026-is-ai-generated.html",
+     "published": "2026-12-15T23:20:51Z",
+     "published_iso": "2026-12-15T23:20:51+00:00",
+     "kind": "factcheck",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.snopes.com/fact-check/white-house-barbed-wire-fence/",
+    "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-white-house-surrounded-by-security-fence-in-december-2026-is-ai-generated.html",
+    "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-susan-dell-robot-assembled-in-white-house-oval-office-ai-generated.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nps.gov/whho/learn/management/rod_dec26.htm",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.nps.gov/whho/learn/management/rod_dec26.htm"
+    }
+   ],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: leadstories.com, snopes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam",
+  "myth"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 535,
+  "stories_considered": 12,
+  "published": 12,
+  "outlets": 36
+ }
+}

@@ -1,0 +1,127 @@
+[
+ {
+  "section": "threat",
+  "title": "Operation Dystopia disrupts Akira ransomware infrastructure and arrests host",
+  "verdict": "PUBLISH",
+  "truth": 85,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Mailbird Next 4.38.2 Windows installers found to contain malware",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Critical VMware vCenter auth-bypass and iOS Hotd0g sandbox escape disclosed",
+  "verdict": "PUBLISH",
+  "truth": 72,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Google launches Lyria 4, a music‑generation AI with collaborative features",
+  "verdict": "PUBLISH",
+  "truth": 52,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "EU approves Tesla Assisted Driving system for rollout across all member states",
+  "verdict": "PUBLISH",
+  "truth": 71,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Draft mentioned the 10% speed limit rule, which was flagged as needing fixing since exact numbers must strictly map to sources, though source 4 supports it, but we need to ensure all facts are strictly sourced."
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Apple delays rollout of AI listening features on Apple Watch",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "science",
+  "title": "UK urged to expand AI data centres amid water‑stress concerns",
+  "verdict": "PUBLISH",
+  "truth": 74,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA's IMAP Probe Discovers New Heliosphere Structures in First Six Months",
+  "verdict": "PUBLISH",
+  "truth": 76,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "General Motors names Sterling Anderson president, moves Mark Reuss to vice chair",
+  "verdict": "PUBLISH",
+  "truth": 41,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Headline refers to Sterling Anderson as chief product officer, but he is being promoted TO president; source says he was chief product officer.",
+   "editor: In brief states Sterling Anderson will become president on Jan 11, but the headline phrasing is slightly confusing regarding his current vs new role.",
+   "editor: So_what includes speculation and analysis not strictly sourced as direct facts, though standard for commentary; however, need to ensure absolute alignment with text."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "G20 summit convenes in Miami as leaders discuss global economic policies",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Draft mentions anticipated trade deals with Vietnam and India without attributing them properly as statements or expectations reported in sources.",
+   "editor: Draft includes speculation and market advice language ('Observers will watch for...', 'impact on financial markets') that is not strictly factual according to the sources."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Ledger hardware wallets vulnerable to Bitcoin Taproot signing flaw",
+  "verdict": "PUBLISH",
+  "truth": 53,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: AI‑Generated Image Shows Fake Barbed‑Wire Fence Around White House",
+  "verdict": "PUBLISH",
+  "truth": 58,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ }
+]
