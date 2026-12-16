@@ -10728,5 +10728,117 @@
    "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-white-house-surrounded-by-security-fence-in-december-2026-is-ai-generated.html",
    "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-susan-dell-robot-assembled-in-white-house-oval-office-ai-generated.html"
   ]
+ },
+ {
+  "id": "2026-12-16-cisa-flags-critical-iis-vmware-vcenter-and-onlyoffice-flaws-7a429",
+  "date": "2026-12-16",
+  "section": "threat",
+  "headline": "CISA flags critical IIS, VMware vCenter and ONLYOFFICE flaws as actively exploited",
+  "label": "Confirmed",
+  "score": 95,
+  "also_covered_urls": [
+   "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+  ]
+ },
+ {
+  "id": "2026-12-16-hackers-exploit-patched-fortiweb-authentication-bypass-to-cr-1c530",
+  "date": "2026-12-16",
+  "section": "threat",
+  "headline": "Hackers Exploit Patched FortiWeb Authentication Bypass to Create Rogue Admin Accounts",
+  "label": "Confirmed",
+  "score": 91,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
+  ]
+ },
+ {
+  "id": "2026-12-16-allstate-cites-ai-driven-cyberattacks-as-cause-of-november-s-ab7c2",
+  "date": "2026-12-16",
+  "section": "threat",
+  "headline": "Allstate cites AI-driven cyberattacks as cause of November service outage",
+  "label": "Well-sourced",
+  "score": 67,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
+   "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+  ]
+ },
+ {
+  "id": "2026-12-16-google-to-pay-1-billion-settlement-and-offer-ai-free-search-cee86",
+  "date": "2026-12-16",
+  "section": "ai",
+  "headline": "Google to pay $1 billion settlement and offer AI‑free Search for schools",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+  ]
+ },
+ {
+  "id": "2026-12-16-apple-delays-rollout-of-ai-listening-features-for-apple-watc-be6f9",
+  "date": "2026-12-16",
+  "section": "ai",
+  "headline": "Apple delays rollout of AI listening features for Apple Watch",
+  "label": "Developing",
+  "score": 52,
+  "also_covered_urls": [
+   "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+   "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+   "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"
+  ]
+ },
+ {
+  "id": "2026-12-16-nvidia-ceo-jensen-huang-discloses-additional-foreign-affairs-cf600",
+  "date": "2026-12-16",
+  "section": "ai",
+  "headline": "Nvidia CEO Jensen Huang discloses additional foreign affairs amid investigations",
+  "label": "Confirmed",
+  "score": 79,
+  "also_covered_urls": [
+   "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+   "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+   "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+  ]
+ },
+ {
+  "id": "2026-12-16-nasa-spacecraft-captures-earth-glint-to-test-exoplanet-habit-2b042",
+  "date": "2026-12-16",
+  "section": "science",
+  "headline": "NASA spacecraft captures Earth glint to test exoplanet habitability method",
+  "label": "Well-sourced",
+  "score": 74,
+  "also_covered_urls": [
+   "https://www.nature.com/articles/d41586-026-03857-8",
+   "https://www.nature.com/articles/s41586-026-11395-6",
+   "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+  ]
+ },
+ {
+  "id": "2026-12-16-hubble-images-type-ia-supernova-2023ono-to-refine-cosmic-exp-8905d",
+  "date": "2026-12-16",
+  "section": "science",
+  "headline": "Hubble images Type Ia supernova 2023ONO to refine cosmic expansion measurements",
+  "label": "Confirmed",
+  "score": 83,
+  "also_covered_urls": [
+   "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "https://phys.org/news/2026-12-nasa-hubble-star.html"
+  ]
  }
 ]
