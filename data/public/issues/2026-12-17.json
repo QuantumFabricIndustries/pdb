@@ -1,0 +1,1647 @@
+{
+ "date": "2026-12-17",
+ "built_at": "2026-12-17T18:33:58.162924+00:00",
+ "stories": [
+  {
+   "id": "2026-12-17-php-releases-updates-fixing-two-critical-apache-mod-php-flaw-0506e",
+   "date": "2026-12-17",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "PHP releases updates fixing two critical Apache mod_php flaws",
+   "in_brief": "The PHP project issued patches for two critical remote‑code‑execution vulnerabilities that affect Apache servers running PHP as a module. The fixes apply to all supported PHP versions and address flaws that have existed for decades.",
+   "so_what": "The vulnerabilities, tracked as CVE‑2026‑151113 and CVE‑2026‑150630, could allow unauthenticated attackers to crash Apache worker processes or execute code when PHP is used via the Apache mod_php module with certain configurations, such as custom error pages. Because the flaws date back to early PHP releases, many legacy installations may be exposed. The patches are included in PHP 8.2.37, 8.3.38, 8.4.29 and 8.5 series, and administrators are urged to upgrade promptly. While servers using PHP‑FPM or PHP‑CGI are not impacted, those that rely on mod_php should also consider temporary mitigations like reverting to Apache's built‑in error pages. Monitoring for updated Apache configurations and confirming the applied PHP version will help ensure the risk is mitigated.",
+   "what_to_do": "1. Update PHP to the latest patched versions (8.2.37, 8.3.38, 8.4.29, 8.5.x). 2. If using mod_php, configure Apache to serve built‑in static error pages instead of PHP scripts as a temporary workaround. 3. Verify the running PHP version and that the server is no longer using vulnerable mod_php configurations.",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "PHP fixes two critical RCE flaws in Apache mod_php.",
+     "source": 1,
+     "quote": "PHP fixes two critical RCE flaws in Apache mod_php.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The critical vulnerabilities only affect servers running PHP as an Apache module (mod_php) under specific configurations; servers using PHP‑FPM or PHP‑CGI are not affected.",
+     "source": 1,
+     "quote": "However, the critical vulnerabilities only affect servers running PHP as an Apache module (mod_php) under specific configurations. Servers using PHP-FPM or PHP-CGI are not affected by the two flaws.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Administrators are urged to upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.",
+     "source": 1,
+     "quote": "Administrators are urged to upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+     "published": "Thu, 17 Dec 2026 11:38:25 -0500",
+     "published_iso": "2026-12-17T16:38:25+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+     "published": "Thu, 17 Dec 2026 20:25:00 +0530",
+     "published_iso": "2026-12-17T14:55:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical",
+     "published": "Wed, 16 Dec 2026 11:53:19 GMT",
+     "published_iso": "2026-12-16T11:53:19+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 67,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, malwarebytes.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-17-doj-emergency-alert-system-breached-via-ai-assisted-exploit-be3a9",
+   "date": "2026-12-17",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "DOJ emergency alert system breached via AI‑assisted exploit of Microsoft IIS flaw",
+   "in_brief": "The U.S. Justice Department confirmed that hackers accessed its legacy emergency communications platform by exploiting the NemesIIS (CVE‑2026‑142748) vulnerability in Microsoft IIS. The incident highlights the rapid use of AI tools to weaponize newly disclosed flaws.",
+   "so_what": "The breach underscores how quickly threat actors can turn a freshly disclosed remote code execution flaw into a weapon, especially when AI‑driven tools automate discovery and exploitation. Microsoft released a patch for the critical NemesIIS vulnerability on December 8, yet attacks began within hours and spread to hundreds of government servers. The DOJ’s system, used to disseminate emergency alerts to federal personnel, was taken offline and is under investigation, with reports that attackers may have copied phone numbers and text communications of law‑enforcement staff. Organizations running IIS should verify patch deployment, monitor for unauthorized webshells, and review access logs for signs of AI‑assisted intrusion. Ongoing monitoring will be needed to assess whether further data was exfiltrated or additional systems were compromised.",
+   "what_to_do": "1. Apply Microsoft’s December 8 patch for CVE‑2026‑142748 on all IIS/ASP.NET servers. 2. Scan servers for unauthorized webshells or anomalous processes. 3. Reset credentials and review AWS GovCloud permissions for affected accounts.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting with multiple sources",
+   "claims": [
+    {
+     "claim": "The DOJ confirmed a breach of its emergency communications system.",
+     "source": 1,
+     "quote": "In a statement to Reuters on Wednesday, the Justice Department confirmed that the incident affected a legacy system that was already being decommissioned.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Hackers exploited the NemesIIS vulnerability (CVE‑2026‑142748) to gain access.",
+     "source": 2,
+     "quote": "They then exploited NemesIIS (CVE-2026-142748), an unauthenticated remote code execution vulnerability affecting ASP.NET on IIS.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Microsoft released a patch for the vulnerability on December 8.",
+     "source": 1,
+     "quote": "Microsoft patched the vulnerability on December 8, but threat actors have since exploited it in widespread attacks.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The compromised system was taken offline and no major service disruptions were reported.",
+     "source": 4,
+     "quote": "\"It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Attackers likely stole phone numbers and text communications of federal law‑enforcement personnel.",
+     "source": 4,
+     "quote": "\"We believe the data includes phone numbers as well as textual communication,\" the firm said in the report.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+     "published": "Wed, 16 Dec 2026 20:34:34 -0500",
+     "published_iso": "2026-12-17T01:34:34+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+     "published": "Thu, 17 Dec 2026 12:34:51 +0000",
+     "published_iso": "2026-12-17T12:34:51+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+     "published": "Thu, 17 Dec 2026 16:34:00 +0100",
+     "published_iso": "2026-12-17T15:34:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+     "published": "Thu, 17 Dec 2026 13:31:26 +0530",
+     "published_iso": "2026-12-17T08:01:26+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+     "published": "Thu, 17 Dec 2026 01:39:32 +0000",
+     "published_iso": "2026-12-17T01:39:32+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+    "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+    "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+    "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+    "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability"
+    },
+    {
+     "url": "https://sdcourt.ca.gov/news/san-diego-superior-court-computer-systems-affected-global-cybersecurity-incident",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://sdcourt.ca.gov/news/san-diego-superior-court-computer-systems-affected-global-cybersecurity-incident"
+    },
+    {
+     "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.ic3.gov/PSA/2026/PSA261205"
+    }
+   ],
+   "truth": {
+    "total": 98,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Situation Publishing, Yahoo, bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "5 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 6
+  },
+  {
+   "id": "2026-12-17-google-to-pay-1-billion-ftc-fine-and-offer-non-ai-search-opt-25dfb",
+   "date": "2026-12-17",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Google to pay $1 billion FTC fine and offer non‑AI search option for schools and children",
+   "in_brief": "Google agreed to a $1 billion settlement with the FTC over claims it turned on Gemini AI for users under 13 without parental consent. The deal requires the company to let schools and parents disable AI features in Search.",
+   "so_what": "The settlement marks the largest FTC penalty ever under the Children’s Online Privacy Protection Act, highlighting regulatory scrutiny of AI deployments in consumer products. By defaulting Gemini‑powered AI on children’s accounts, Google allegedly violated COPPA, which mandates parental consent before collecting personal data from minors. The company must now provide a version of Google Search without AI Overviews, AI Mode, or Lens, and delete data collected from children unless consent is obtained. This change gives parents and school administrators concrete control over AI exposure, potentially influencing how other tech firms design child‑focused services. Watch for the rollout of the non‑AI search version in the coming months and any further FTC guidance on AI compliance.",
+   "what_to_do": "1. Use Google Family Link or account settings to turn off Gemini‑powered AI features for children’s accounts. 2. Choose the non‑AI version of Google Search for school devices where available. 3. Review and delete any personal data Google may have collected from children under 13, if possible, through account settings or parental controls.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based regulatory settlement reporting",
+   "claims": [
+    {
+     "claim": "Google will pay a $1 billion fine to settle FTC claims it forced AI on children without parental consent",
+     "source": 2,
+     "quote": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Recorded Future",
+      "bleepingcomputer.com",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The FTC alleges Google enabled Gemini‑powered services by default for users under 13 in May 2025",
+     "source": 5,
+     "quote": "According to the U.S. government agency, Google enabled Gemini-powered services by default for users under the age of 13, without notifying their parents or obtaining their consent.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Google must allow parents and schools to disable AI features in Search and provide a non‑AI version",
+     "source": 4,
+     "quote": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Condé Nast",
+      "Recorded Future",
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/google-ai-overview-ftc",
+     "published": "Thu, 17 Dec 2026 14:30:00 GMT",
+     "published_iso": "2026-12-17T14:30:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 21:15:58 GMT",
+     "published_iso": "2026-12-16T21:15:58+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "published": "Wed, 16 Dec 2026 17:49:10 +0000",
+     "published_iso": "2026-12-16T17:49:10+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+     "published": "Wed, 16 Dec 2026 18:19:17 -0500",
+     "published_iso": "2026-12-16T23:19:17+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+     "published": "Thu, 17 Dec 2026 10:29:51 -0500",
+     "published_iso": "2026-12-17T15:29:51+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/google-ai-overview-ftc",
+    "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Condé Nast, Recorded Future, bleepingcomputer.com, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 6,
+   "previously": {
+    "id": "2026-12-16-google-to-pay-1-billion-settlement-and-offer-ai-free-search-cee86",
+    "date": "2026-12-16",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-17-four-us-states-sue-major-ai-firms-over-alleged-ultrahazardou-43c3e",
+   "date": "2026-12-17",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Four US states sue major AI firms over alleged ultrahazardous risks",
+   "in_brief": "Four state attorneys general filed a federal lawsuit seeking to block the development of what they call \"ultrahazardous\" AI. The complaint targets nine U.S. and Chinese AI companies and asks a court to impose independent safety oversight.",
+   "so_what": "The lawsuit represents a coordinated effort by state officials to curb the rapid advancement of frontier AI models that they say could threaten public safety, privacy and critical infrastructure. By naming both U.S. giants such as Anthropic, OpenAI, Meta, Google/Alphabet and SpaceX and Chinese firms including Alibaba and DeepSeek, the case underscores growing bipartisan concern over AI's societal impact. The states are requesting a preliminary injunction to halt training and release of high‑risk models until independent verification confirms safety, and they seek measures such as dedicated safety research computing power and strict liability for harms. If granted, the ruling could set a precedent for how AI development is regulated in the United States, potentially prompting federal legislation or broader industry self‑regulation. Observers will watch the court’s response and any subsequent policy moves at both state and federal levels.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced multi‑state legal action",
+   "claims": [
+    {
+     "claim": "Four US states have filed a joint federal complaint seeking to block major firms from developing \"ultrahazardous\" AI",
+     "source": 1,
+     "quote": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The complaint names U.S. firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, and Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai",
+     "source": 1,
+     "quote": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Yahoo",
+      "malwarebytes.com",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The states request at least 10% of computing power for safety research and strict liability for harms from high‑risk AI",
+     "source": 1,
+     "quote": "They want \"at least 10% of computing power\" from the firms to be used specifically for safety research, and for the companies to be held \"strictly liable\" for \"harms caused by their development of high-risk AI\".",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 01:19:32 GMT",
+     "published_iso": "2026-12-17T01:19:32+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+     "published": "Wed, 16 Dec 2026 08:00:03 -0500",
+     "published_iso": "2026-12-16T13:00:03+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "published": "Wed, 16 Dec 2026 19:15:44 GMT",
+     "published_iso": "2026-12-16T19:15:44+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
+     "published": "Thu, 17 Dec 2026 15:38:00 GMT",
+     "published_iso": "2026-12-17T15:38:00+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+     "published": "Wed, 16 Dec 2026 21:43:25 +0000",
+     "published_iso": "2026-12-16T21:43:25+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
+    "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+    "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+    "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+   ],
+   "primary": [
+    {
+     "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+    },
+    {
+     "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
+    }
+   ],
+   "truth": {
+    "total": 85,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Comcast, Yahoo, malwarebytes.com, npr.org"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-17-california-police-recover-200m-of-nvidia-chips-from-stolen-t-abba5",
+   "date": "2026-12-17",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "California police recover $200M of Nvidia chips from stolen trailers",
+   "in_brief": "Police in Southern California intercepted two tractor‑trailers and recovered more than $200 million worth of Nvidia AI chips. The arrests of two suspects and claims of a sophisticated criminal syndicate highlight growing concerns over high‑value hardware theft.",
+   "so_what": "The recovery underscores the vulnerability of supply chains for advanced AI components, which are both expensive and strategically sensitive. Law enforcement’s involvement, including the Fontana Police Department and the Inland Empire Cargo Theft Task Force, demonstrates a coordinated response to a crime that could have national‑security implications. The suspects, identified as Amrinder Singh, 25, and Partap Rana Bhanu, 36, are also alleged to be in the country illegally, prompting ICE interest. Authorities returned all chips to their carriers, but the investigation continues amid broader congressional scrutiny of Nvidia’s distribution practices and past controversies involving its CEO. Watch for further federal inquiries and potential policy actions on export controls for AI hardware.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "Police recovered more than $200 million worth of Nvidia chips from two stolen tractor‑trailers in California",
+     "source": 1,
+     "quote": "California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Situation Publishing",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Two suspects, Amrinder Singh, 25, and Partap Rana Bhanu, 36, were arrested in connection with the thefts",
+     "source": 1,
+     "quote": "public records showed two suspects have been charged with grand theft: Amrinder Singh, 25, and Partap Rana Bhanu, 36",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Fontana Police Department sergeant said the operation involved a “sophisticated criminal syndicate”",
+     "source": 1,
+     "quote": "Nathan Weiske, a Fontana Police Department sergeant, ... said cops think the operation involved a “sophisticated criminal syndicate.”",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+     "published": "Thu, 17 Dec 2026 16:51:38 +0000",
+     "published_iso": "2026-12-17T16:51:38+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+     "published": "Wed, 16 Dec 2026 18:08:14 +0000",
+     "published_iso": "2026-12-16T18:08:14+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+     "published": "Wed, 16 Dec 2026 23:11:24 GMT",
+     "published_iso": "2026-12-16T23:11:24+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+     "published": "Thu, 17 Dec 2026 16:37:24 +0000",
+     "published_iso": "2026-12-17T16:37:24+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+    "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Comcast, Condé Nast, Situation Publishing, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-17-eu-fines-tiktok-1-91-bn-over-addictive-design-orders-feature-99091",
+   "date": "2026-12-17",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "EU fines TikTok €1.91 bn over addictive design, orders feature changes",
+   "in_brief": "The European Commission imposed a €1.91 billion penalty on TikTok for breaching the Digital Services Act by not mitigating addictive design features. The regulator also ordered the platform to disable infinite scroll and introduce night‑time curfews, with an action‑plan deadline of May 2027.",
+   "so_what": "The record fine underscores the EU’s tightening enforcement of the Digital Services Act, signalling that large platforms must prioritize user well‑being over engagement‑driven design. By targeting features such as infinite scroll, autoplay and personalised feeds, regulators aim to curb compulsive use that research links to mental‑health issues, especially among minors. TikTok’s 189 million EU users will face altered app functionality, including disabled infinite scroll and enforced screen‑time breaks, while the company must submit a compliance plan by May 2027 or face further penalties. The decision may set a precedent for future actions against other social‑media services whose designs are deemed harmful, prompting industry-wide reassessments of user‑experience strategies.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).",
+     "source": 1,
+     "quote": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The company has until May 2027 to submit an action plan - with the EU saying it must change its design to disable key features such as infinite scroll.",
+     "source": 1,
+     "quote": "The company has until May 2027 to submit an action plan - with the EU saying it must change its design to disable key features such as infinite scroll.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media",
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The platform, which has 189 million users in the EU, said the fine should not have been imposed.",
+     "source": 1,
+     "quote": "The platform, which has 189 million users in the EU, said the fine should not have been imposed.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Condé Nast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 17 Dec 2026 14:03:48 GMT",
+     "published_iso": "2026-12-17T14:03:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+     "published": "Thu, 17 Dec 2026 08:24:48 -0500",
+     "published_iso": "2026-12-17T13:24:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+     "published": "Thu, 17 Dec 2026 13:10:27 +0000",
+     "published_iso": "2026-12-17T13:10:27+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+     "published": "2026-12-17T08:07:21-05:00",
+     "published_iso": "2026-12-17T13:07:21+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+     "published": "Thu, 17 Dec 2026 12:17:23 GMT",
+     "published_iso": "2026-12-17T12:17:23+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+    "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+    "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+    "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+   ],
+   "primary": [
+    {
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+    },
+    {
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_926",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_926"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Comcast, Condé Nast, Vox Media, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 6
+  },
+  {
+   "id": "2026-12-17-nasa-uses-earth-glint-to-test-exoplanet-habitability-detecti-12f75",
+   "date": "2026-12-17",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA uses Earth glint to test exoplanet habitability detection",
+   "in_brief": "NASA’s OSIRIS‑APEX spacecraft observed Earth from about 10 million miles, capturing sunlight reflected off the oceans. The experiment shows how similar glints could reveal liquid water on distant worlds, aiding future exoplanet missions.",
+   "so_what": "The observation demonstrates a practical method for identifying surface oceans on exoplanets by detecting reflected sunlight, a key habitability marker. By treating Earth as a stand‑in exoplanet, researchers can calibrate models that will be used by upcoming missions such as NASA’s proposed Habitable Worlds Observatory, the first telescope designed to study the atmospheres of Earth‑like planets in habitable zones. Successful validation of this technique could streamline target selection and improve the interpretation of faint planetary signals, accelerating the search for life beyond the Solar System. Watch for further publications on model refinements and for updates on the Habitable Worlds Observatory development schedule.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure scientific reporting",
+   "claims": [
+    {
+     "claim": "NASA’s OSIRIS‑APEX spacecraft was pointed at Earth to test detection of ocean glints as a habitability indicator.",
+     "source": 2,
+     "quote": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid‑bound OSIRIS‑APEX … toward Earth.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The glint signal was recorded from roughly 10 million miles away during a gravity‑assist trajectory.",
+     "source": 2,
+     "quote": "The data was collected starting from about 10 million miles away as OSIRIS‑APEX flew toward Earth for a gravity assist to its mission target, the near‑Earth asteroid Apophis.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The findings were published on 16 December 2026 in Nature.",
+     "source": 2,
+     "quote": "The findings were published on Dec. 16, 2026 in Nature.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The results will help refine models for NASA’s planned Habitable Worlds Observatory.",
+     "source": 2,
+     "quote": "This new data will help refine models used by scientists as practice for interpreting results from future missions like NASA’s Habitable Worlds Observatory concept.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-03857-8",
+     "published": "2026-12-16",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+     "published": "Wed, 16 Dec 2026 16:00:54 +0000",
+     "published_iso": "2026-12-16T16:00:54+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-03857-8",
+    "https://www.nature.com/articles/s41586-026-11395-6",
+    "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nature.com/articles/s41586-026-11395-6",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.nature.com/articles/s41586-026-11395-6"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-03857-8",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    },
+    {
+     "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 74,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nasa.gov, nature.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-16-nasa-spacecraft-captures-earth-glint-to-test-exoplanet-habit-2b042",
+    "date": "2026-12-16",
+    "label": "Well-sourced",
+    "score": 74
+   }
+  },
+  {
+   "id": "2026-12-17-nasa-roman-space-telescope-to-release-first-images-and-demon-948fa",
+   "date": "2026-12-17",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Roman Space Telescope to Release First Images and Demonstrate Star‑Light Suppression",
+   "in_brief": "NASA will unveil its Roman Space Telescope's first science-quality images on Dec. 7 and has shown the instrument can block over 99.9999% of a star’s light. The releases highlight the telescope’s data‑rich capabilities and its potential for exoplanet imaging.",
+   "so_what": "The debut images will be the first panoramic, high‑resolution views from the Nancy Grace Roman Space Telescope, a mission that completed commissioning after its Aug. 30 launch. By delivering 1.4 terabytes of data each day that are freely accessible, the observatory will enable scientists and citizen researchers worldwide to study dark energy, dark matter, and the frequency of solar‑system‑like planets. In a separate test, the telescope’s Coronagraph Instrument suppressed more than 99.9999% of the light from Beta Carinae, proving the technology needed to directly image faint, Earth‑size exoplanets that orbit bright stars. Together, the image release and the coronagraph breakthrough signal a new era of wide‑field surveys and high‑contrast imaging, setting the stage for future missions that aim to detect and characterize potentially habitable worlds. Observers should watch for the public data releases and follow‑up studies that will exploit the telescope’s unprecedented field of view and contrast performance.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "NASA will unveil the first science-quality images from the Roman Space Telescope on Dec. 7.",
+     "source": 1,
+     "quote": "On Monday, Dec. 7, NASA will unveil the first science-quality images from the Nancy Grace Roman Space Telescope.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Roman telescope can block more than 99.9999% of a star’s light.",
+     "source": 2,
+     "quote": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The observatory will generate 1.4 terabytes of data daily, all of which will be freely accessible.",
+     "source": 1,
+     "quote": "The observatory will generate a staggering 1.4 terabytes of data daily, and all of it will be freely accessible",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+     "published": "Wed, 16 Dec 2026 21:08:26 +0000",
+     "published_iso": "2026-12-16T21:08:26+00:00",
+     "kind": "primary",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "ScienceDaily",
+     "owner": "sciencedaily.com",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+     "published": "Tue, 15 Dec 2026 19:19:24 EST",
+     "published_iso": "2026-12-16T00:19:24+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+    "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+    "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+    "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+   ],
+   "primary": [
+    {
+     "url": "https://archive.stsci.edu/prepds/wfc3bulge/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://archive.stsci.edu/prepds/wfc3bulge/"
+    },
+    {
+     "url": "https://science.nasa.gov/missions/hubble/hubble-uncovers-fading-cinders-of-some-of-our-galaxys-earliest-homesteaders/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://science.nasa.gov/missions/hubble/hubble-uncovers-fading-cinders-of-some-of-our-galaxys-earliest-homesteaders/"
+    },
+    {
+     "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nasa.gov, sciencedaily.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-17-uk-culture-secretary-proposes-universal-150-bbc-licence-from-db590",
+   "date": "2026-12-17",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "UK Culture Secretary proposes universal £150 BBC licence from 2028",
+   "in_brief": "The government plans to replace the current £180 TV licence with a £150 annual fee for every household starting in 2028. The proposal includes retained exemptions and a discounted £100 rate for eligible users.",
+   "so_what": "The shift to a universal licence fee aims to address the decline in paying households, which fell from over 90% in 2016/17 to around 80% today, and to prevent a projected £600 million annual funding shortfall for the BBC by 2038. By broadening the revenue base, the government seeks to secure sustainable financing for the public broadcaster while maintaining existing concessions for seniors and the visually impaired. The plan also introduces a £100 discounted licence for those meeting criteria to be set next year. Stakeholders such as the BBC’s director‑general and opposition parties have voiced both support for stable funding and concerns about the policy’s impact, suggesting future parliamentary debate and possible amendments before implementation.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Plans to charge every household an annual £150 for the BBC, replacing the £180 TV licence, have been set out by Culture Secretary Lisa Nandy.",
+     "source": 1,
+     "quote": "Plans to charge every household an annual £150 for the BBC, replacing the £180 TV licence, have been set out by Culture Secretary Lisa Nandy.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Currently, households have to pay a £180 annual TV licence if they use BBC iPlayer or watch or record live TV on any channel or service.",
+     "source": 1,
+     "quote": "Currently, households have to pay a £180 annual TV licence if they use BBC iPlayer or watch or record live TV on any channel or service.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A discounted £100 licence will be introduced, with eligibility criteria to be decided next year.",
+     "source": 1,
+     "quote": "A discounted £100 licence will be introduced, with eligibility criteria to be decided next year.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+     "published_iso": "2026-12-16T21:27:42+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
+     "published": "Thu, 17 Dec 2026 11:13:54 +0000",
+     "published_iso": "2026-12-17T11:13:54+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Situation Publishing"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-17-congress-passes-connected-vehicle-security-act-banning-chine-a2397",
+   "date": "2026-12-17",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Congress Passes Connected Vehicle Security Act Banning Chinese Cars",
+   "in_brief": "Congress approved the Connected Vehicle Security Act of 2026, prohibiting vehicles from China, Russia, Iran and North Korea through at least 2042. The bill now heads to President Donald Trump for signature and includes revised foreign‑ownership thresholds for automakers.",
+   "so_what": "The legislation represents a significant protectionist measure in the U.S. automotive sector, targeting vehicles designed or built in four designated foreign adversary nations. By barring cars from these countries for a minimum 15‑year period, the act aims to address national‑security risks tied to connected‑vehicle technology. It also adjusts foreign‑ownership limits, allowing automakers to comply with revised thresholds to keep companies like Mercedes‑Benz operating in the United States despite Chinese stakes. Stakeholders are watching for the President’s decision and potential Commerce Department exemptions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Congress passed a bill banning Chinese vehicles from the United States for at least the next 15 years and sent it to President Donald Trump for signature.",
+     "source": 1,
+     "quote": "Congress passed a bill Thursday banning Chinese vehicles from the United States for at least the next 15 years, sending the legislation to President Donald Trump to be signed into law.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The bill also bars vehicles from Russia, Iran and North Korea until at least 2042 and allows the Commerce Department to grant exemptions.",
+     "source": 1,
+     "quote": "The bill bars vehicles from China, Russia, Iran and North Korea until at least 2042, with leeway for the Commerce Department to offer exemptions and extend the ban's time period.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The revised bill raises foreign‑ownership thresholds to more than 25% by Dec. 31, 2029 and more than 20% by Jan. 1, 2030, allowing Mercedes‑Benz to remain in the U.S. market.",
+     "source": 2,
+     "quote": "It raises foreign ownership thresholds to more than 25 percent by December 31, 2029, before lowering it a bit to more than 20 percent by January  1, 2030.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Business",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+     "published": "Thu, 17 Dec 2026 18:03:06 GMT",
+     "published_iso": "2026-12-17T18:03:06+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+     "published": "Thu, 17 Dec 2026 03:41:54 +0000",
+     "published_iso": "2026-12-17T03:41:54+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+    "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/"
+   ],
+   "primary": [
+    {
+     "url": "https://clerk.house.gov/Votes",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://clerk.house.gov/Votes"
+    }
+   ],
+   "truth": {
+    "total": 50,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Headline included a specific year 2042 which should be verified carefully, though sources mention 'until at least 2042'.",
+     "editor: In_brief mentioned Jan. 1, 2027 which is not supported by sources (sources say 'take effect Jan. 1' or 'by January 1')."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-17-hostelworld-data-breach-leads-to-whatsapp-booking-scams-cb5f0",
+   "date": "2026-12-17",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Hostelworld data breach leads to WhatsApp booking scams",
+   "in_brief": "Hostelworld disclosed a breach on Dec. 10 that exposed guest names, emails, phone numbers and booking details. Scammers are using that information to send fraudulent WhatsApp messages that request payment.",
+   "so_what": "The breach highlights how personal travel data can be weaponised for targeted scams, even when financial details are not directly compromised. While Hostelworld says passwords and payment information were not accessed, the exposed booking information is sufficient for fraudsters to craft convincing messages that appear to come from the platform. Victims are being urged to verify any booking confirmations through official channels and to avoid replying to unsolicited WhatsApp messages. The incident underscores the importance of robust security controls for travel platforms and the need for users to remain vigilant about how their data is used after a breach. Watch for further updates from Hostelworld and data‑protection authorities regarding the scope of the breach and any additional mitigation steps.",
+   "what_to_do": "1. Do not click links or reply to unsolicited WhatsApp messages that reference your booking. 2. Verify any booking requests directly with the hostel using contact details from your original confirmation email or the Hostelworld app. 3. If you have already shared payment information, contact your bank or card issuer immediately to report the fraud and consider freezing your credit.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Hostelworld experienced a data breach on December 10 that exposed guest booking information.",
+     "source": 1,
+     "quote": "The breach occurred on December 10, and the company notified impacted properties of the incident in an email sent yesterday.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Scammers are sending WhatsApp messages that contain the stolen booking details and ask recipients to confirm via a link.",
+     "source": 2,
+     "quote": "Affected customers reported receiving scam messages on WhatsApp that included their exact arrival and departure dates. The messages use customers’ real names, hostel names, and stay dates, and tell them to confirm their booking through a link or risk losing it.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Exposed data included full names, email addresses, phone numbers, booking dates and booked properties.",
+     "source": 1,
+     "quote": "According to notifications published online by security researcher Joshua Rogers ... the following data may have been exposed: Full names, Email addresses, Phone numbers, Booking dates, Booked properties.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+     "published": "Wed, 16 Dec 2026 16:37:40 -0500",
+     "published_iso": "2026-12-16T21:37:40+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+     "published": "Thu, 17 Dec 2026 11:51:00 GMT",
+     "published_iso": "2026-12-17T11:51:00+00:00",
+     "kind": "vendor",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 42,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, malwarebytes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 538,
+  "stories_considered": 16,
+  "published": 11,
+  "outlets": 36
+ }
+}

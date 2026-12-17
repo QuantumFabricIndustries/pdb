@@ -1,0 +1,177 @@
+[
+ {
+  "section": "threat",
+  "title": "PHP releases updates fixing two critical Apache mod_php flaws",
+  "verdict": "PUBLISH",
+  "truth": 67,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "DOJ emergency alert system breached via AI‑assisted exploit of Microsoft IIS flaw",
+  "verdict": "PUBLISH",
+  "truth": 98,
+  "reasons": [],
+  "edits": [],
+  "owners": 6
+ },
+ {
+  "section": "threat",
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'str' object has no attribute 'get'"
+  ],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Cisco VPN RCE Flaw CVE-2026-131524 Actively Exploited, Patches Available",
+  "verdict": "HOLD",
+  "truth": 88,
+  "reasons": [
+   "copied 25 long word-for-word run(s) from a source, e.g. \"asa versions 9 16 4 103 9 18 4 94 9 20\""
+  ],
+  "edits": [
+   "editor rewrote what_to_do",
+   "editor: Included a long word-for-word run from the source in the what_to_do section."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Google to pay $1 billion FTC fine and offer non‑AI search option for schools and children",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 6
+ },
+ {
+  "section": "ai",
+  "title": "Four US states sue major AI firms over alleged ultrahazardous risks",
+  "verdict": "PUBLISH",
+  "truth": 85,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "California police recover $200M of Nvidia chips from stolen trailers",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "EU fines TikTok €1.91 bn over addictive design, orders feature changes",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 6
+ },
+ {
+  "section": "science",
+  "title": "NASA uses Earth glint to test exoplanet habitability detection",
+  "verdict": "PUBLISH",
+  "truth": 74,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "European Space Agency reallocates €260 million to launch human spaceflight studies",
+  "verdict": "HOLD",
+  "truth": 74,
+  "reasons": [
+   "only 1 verified claim(s); need 2"
+  ],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA Roman Space Telescope to Release First Images and Demonstrate Star‑Light Suppression",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "UK Culture Secretary proposes universal £150 BBC licence from 2028",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "Congress Passes Connected Vehicle Security Act Banning Chinese Cars",
+  "verdict": "PUBLISH",
+  "truth": 50,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Headline included a specific year 2042 which should be verified carefully, though sources mention 'until at least 2042'.",
+   "editor: In_brief mentioned Jan. 1, 2027 which is not supported by sources (sources say 'take effect Jan. 1' or 'by January 1')."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Hostelworld data breach leads to WhatsApp booking scams",
+  "verdict": "PUBLISH",
+  "truth": 42,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: No Evidence of 10,000‑Person Survey on Jacky Liang Attack Punishment",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Viral White House image with security fence is AI-generated",
+  "verdict": "HOLD",
+  "truth": 20,
+  "reasons": [
+   "truth score 20 below publish bar 35"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Draft claimed AI-detection tools gave low confidence/uncertainty, whereas the source says traditional verification methods confirmed it, and detection tools gave mixed/uncertain readings.",
+   "editor: Draft included minor inaccuracies about AI detection confidence."
+  ],
+  "owners": 1
+ }
+]
