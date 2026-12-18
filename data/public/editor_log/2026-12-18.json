@@ -1,0 +1,160 @@
+[
+ {
+  "section": "threat",
+  "title": "Booking.com alerts users to third‑party ID verification breach",
+  "verdict": "PUBLISH",
+  "truth": 85,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Google to pay $1 billion settlement and add parental controls for Gemini AI",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Barracuda Email Security Gateway flaw exploited; patches released",
+  "verdict": "PUBLISH",
+  "truth": 84,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Anthropic releases catalog of AI‑generated biology conjectures, offers up to $100 million for testing",
+  "verdict": "PUBLISH",
+  "truth": 95,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: The draft incorrectly states that the first round of grant awards happens in early January, whereas sources state that Anthropic will begin reviewing applications in the first week of January."
+  ],
+  "owners": 7
+ },
+ {
+  "section": "ai",
+  "title": "Anna's Archive goes offline following enforcement action",
+  "verdict": "PUBLISH",
+  "truth": 64,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Draft mentioned 'Anthropic settled a $1.5 billion copyright claim', but sources state Anthropic settled a $1.5 billion copyright settlement (Source 4 indicates Anthropic paid $1.5B to settle, but the claim number in verified claims was slightly imprecise about the exact phrasing)."
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Google launches Gemini Helium AI model as lightweight upgrade to Gemini Hydrogen",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word string from source regarding pricing."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "science",
+  "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'str' object has no attribute 'get'"
+  ],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Astronomers Identify Chemically Pristine Galaxy UMP‑DLA‑1 at 12.6 Billion Light‑Years",
+  "verdict": "PUBLISH",
+  "truth": 56,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "science",
+  "title": "Priapulid Worm Genomes Offer Insight into Early Animal Evolution",
+  "verdict": "HOLD",
+  "truth": 19,
+  "reasons": [
+   "truth score 19 below publish bar 35"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Arctic bacterium uses acetone and sunlight to capture carbon, study finds",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "UK Culture Secretary proposes universal £150 BBC licence from 2028",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "1Password breach traced to fake job interview on LinkedIn",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: AI‑Generated Clip Misrepresents 5‑Year‑Old Destroying $100,000 LEGO Taj Mahal",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Number '80' does not appear in any source (source says 83.2%)"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check Finds No Evidence Behind Viral Survey Graphic on Jacky Liang Attackers",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

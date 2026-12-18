@@ -1,0 +1,1411 @@
+{
+ "date": "2026-12-18",
+ "built_at": "2026-12-18T18:13:37.288678+00:00",
+ "stories": [
+  {
+   "id": "2026-12-18-booking-com-alerts-users-to-third-party-id-verification-brea-d3843",
+   "date": "2026-12-18",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Booking.com alerts users to third‑party ID verification breach",
+   "in_brief": "Booking.com says an independent identity verification provider was breached, potentially exposing customers' ID documents and photos. The travel platform urges users to watch for phishing and secure their accounts.",
+   "so_what": "The breach highlights the risk of outsourcing sensitive verification processes to third‑party vendors. While Booking.com confirms its own systems remain secure, attackers could misuse stolen passport, ID card or selfie data for identity fraud and targeted phishing, especially if combined with earlier reservation‑data leaks. Users should remain vigilant for unsolicited requests for personal information and monitor financial statements. Organizations relying on external KYC services may need to reassess vendor security controls and incident‑response plans. Future updates may clarify the number of affected customers and any link to other recent AU10TIX incidents reported by Coinbase and Saxo Bank.",
+   "what_to_do": "1. Review recent emails, calls or texts for unexpected requests for personal or payment information and delete suspicious messages. 2. Use unique passwords for each online account and enable two‑factor authentication where available. 3. Regularly check bank and credit‑card statements for unauthorized activity.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Booking.com disclosed that a third‑party identity verification provider was breached, potentially exposing personal information from identification documents, images, and verification results.",
+     "source": 1,
+     "quote": "Booking.com warns of third-party breach exposing ID verification data.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "helpnetsecurity.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Booking.com stated its own systems were not affected by the incident.",
+     "source": 2,
+     "quote": "“We would like to assure you that Booking.com’s own systems were not affected by this incident; our systems and platforms remain safe and secure,”",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "decrypt.co",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The provider has investigated, remediated, contained the breach and added extra security measures.",
+     "source": 3,
+     "quote": "The provider has investigated and contained the incident, and added security measures.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Booking.com advises customers to watch for phishing attempts and to use unique passwords for online accounts.",
+     "source": 1,
+     "quote": "The company is warning affected individuals to watch for potential phishing and fraud attempts... Booking.com also recommends that recipients use unique passwords for their online accounts",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The breach may involve passports, ID cards and selfies, according to reports citing the provider.",
+     "source": 3,
+     "quote": "AD quotes a Booking.com spokesperson who named ID cards and passports among the potentially exposed data.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+     "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+     "published_iso": "2026-12-17T20:19:23+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+     "published": "Fri, 18 Dec 2026 09:46:05 +0000",
+     "published_iso": "2026-12-18T09:46:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+     "published": "Fri, 18 Dec 2026 15:02:26 GMT",
+     "published_iso": "2026-12-18T15:02:26+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+     "published": "Fri, 18 Dec 2026 17:52:03 +0000",
+     "published_iso": "2026-12-18T17:52:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+    "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+    "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+   ],
+   "primary": [
+    {
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Malwarebytes Labs"
+    }
+   ],
+   "truth": {
+    "total": 85,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: bleepingcomputer.com, decrypt.co, helpnetsecurity.com, malwarebytes.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-18-google-to-pay-1-billion-settlement-and-add-parental-controls-259e5",
+   "date": "2026-12-18",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Google to pay $1 billion settlement and add parental controls for Gemini AI",
+   "in_brief": "Google has agreed to a $1 billion FTC settlement over alleged violations of children’s privacy rules. The deal requires the company to let parents and schools turn off Gemini‑powered AI features in Search.",
+   "so_what": "The settlement is the largest ever under the Children’s Online Privacy Protection Act, highlighting regulatory scrutiny of AI tools that collect data from minors. By defaulting Gemini on accounts of children under 13, Google exposed young users to potentially harmful content without parental consent, prompting protests from educators, employees, and consumer‑rights groups. The FTC’s remedy mandates a child‑specific version of Gemini, a non‑AI Search option, and mechanisms for families and schools to disable AI via Family Link or similar controls. Organizations should monitor Google’s rollout of these controls and verify that the default settings align with the settlement terms, while policymakers may use this case as a precedent for future AI‑related privacy enforcement.",
+   "what_to_do": "1. Review your child’s Google account settings in Family Link and disable Gemini AI if it is enabled. 2. For schools, configure the new Google Search version that excludes AI Overviews, AI Mode, and Google Lens. 3. Regularly check for updates from Google confirming the implementation of the settlement controls.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Google has agreed to pay $1 billion to settle FTC charges",
+     "source": 3,
+     "quote": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC)",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Parents and schools will be able to enable or disable Gemini on children’s accounts",
+     "source": 2,
+     "quote": "parents will be able to configure the same for their children's accounts through Family Link",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Gemini was enabled by default for users under 13 without parental consent",
+     "source": 2,
+     "quote": "Google enabled Gemini-powered services by default for users under the age of 13, without notifying their parents or obtaining their consent",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Gemini will be disabled by default for schools under the settlement",
+     "source": 2,
+     "quote": "Gemini will now be disabled by default for schools",
+     "status": "verified",
+     "corroborated_by": [
+      "npr.org",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+     "published": "Wed, 16 Dec 2026 18:19:17 -0500",
+     "published_iso": "2026-12-16T23:19:17+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+     "published": "Thu, 17 Dec 2026 10:29:51 -0500",
+     "published_iso": "2026-12-17T15:29:51+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+     "published": "Thu, 17 Dec 2026 17:00:39 +0530",
+     "published_iso": "2026-12-17T11:30:39+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+    "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, npr.org, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-17-google-to-pay-1-billion-ftc-fine-and-offer-non-ai-search-opt-25dfb",
+    "date": "2026-12-17",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-18-barracuda-email-security-gateway-flaw-exploited-patches-rele-b8e51",
+   "date": "2026-12-18",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Barracuda Email Security Gateway flaw exploited; patches released",
+   "in_brief": "A command‑injection vulnerability (CVE‑2026‑151754) in Barracuda Email Security Gateway appliances is being actively exploited to gain root access. Barracuda and CISA have issued patches and urged immediate remediation.",
+   "so_what": "The vulnerability allows unauthenticated attackers to execute operating‑system commands via the ESG web interface, potentially compromising the appliance, installing persistent malware, and erasing logs. Successful exploitation has been confirmed on a limited number of devices, prompting CISA to add the flaw to its Known Exploited Vulnerabilities catalog and set a December 20 deadline for federal agencies. Barracuda released firmware patch BNSF‑40690 for versions 9.2.x, 9.3.x and 9.4.x, and recommends upgrading older installations to 9.4.0.033. While the patch stops further exploitation, it does not remove any malicious changes already made, so administrators must also check for signs of compromise. Watch for vendor advisories on remediation status and any disclosures about the attackers or data exfiltration.",
+   "what_to_do": "1. Apply the Barracuda ESG patch BNSF-40690 (or upgrade to firmware 9.4.0.033) immediately. 2. Restrict ESG web‑interface access to trusted networks or use network access controls. 3. Review appliance logs and file system for unexpected files or scheduled tasks and contact Barracuda Support if compromise is suspected.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting from multiple sources",
+   "claims": [
+    {
+     "claim": "CVE‑2026‑151754 is a command‑injection flaw that lets unauthenticated attackers execute OS commands on Barracuda ESG appliances.",
+     "source": 1,
+     "quote": "allows unprivileged threat actors to inject operating-system commands as the ESG web worker in low-complexity attacks targeting a mail log-related web endpoint that lacks authentication.",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "CISA added the vulnerability to its KEV catalog and set a remediation deadline for federal agencies.",
+     "source": 2,
+     "quote": "CISA added CVE-2026-151754 to its KEV catalog on Thursday, setting a December 20 remediation deadline for federal agencies",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Exploitation has allowed attackers to gain root access, install persistent malware, and delete log entries.",
+     "source": 3,
+     "quote": "obtain root access to the device, install persistent malicious files, and remove log entries.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "There is no patch for ESG firmware 9.1.x and older; those systems must upgrade to 9.4.0.033.",
+     "source": 4,
+     "quote": "There will be no patch for 9.1.x and older versions, so those customers must upgrade to firmware 9.4.0.033.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Barracuda released a patch (BNSF‑40690) for ESG firmware version 9.4.0.033 and earlier 9.2.x/9.3.x releases.",
+     "source": 1,
+     "quote": "Barracuda fixed the vulnerability in Email Security Gateway version 9.4.0.033",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [1]: 9.2, 9.3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "published": "Fri, 18 Dec 2026 06:24:48 -0500",
+     "published_iso": "2026-12-18T11:24:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+     "published": "Fri, 18 Dec 2026 09:12:30 +0000",
+     "published_iso": "2026-12-18T09:12:30+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+     "published_iso": "2026-12-18T08:56:08+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+     "published": "Fri, 18 Dec 2026 13:02:58 +0000",
+     "published_iso": "2026-12-18T13:02:58+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-151754",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-151754"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 84,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: bleepingcomputer.com, helpnetsecurity.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      20,
+      25,
+      "4 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      6,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-18-anthropic-releases-catalog-of-ai-generated-biology-conjectur-176e5",
+   "date": "2026-12-18",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic releases catalog of AI‑generated biology conjectures, offers up to $100 million for testing",
+   "in_brief": "Anthropic unveiled an open catalogue of hundreds of biology “conjectures” generated by its Claude AI and is inviting external scientists to investigate them. The company says it will provide up to $100 million in grants and AI credits to support the research.",
+   "so_what": "Anthropic’s move marks a shift from AI‑driven mathematics to biology, where experimental validation is essential. By publishing thousands of AI‑identified patterns from public genomic data, the firm hopes to accelerate discovery across the tree of life, from novel enzymes to unexplored gene functions. The $100 million grant pool and Claude credits aim to attract academic labs that can test these ideas in wet‑lab settings, potentially yielding new tools for medicine, agriculture, and basic science. However, Anthropic acknowledges many conjectures may prove false or already be known, underscoring the need for rigorous validation. Watch for Anthropic to begin reviewing grant applications in early January and for any early experimental results that could confirm or refute the AI‑generated hypotheses.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "Anthropic released an open catalogue of hundreds of potential biological discoveries generated by Claude and is inviting scientists to investigate them.",
+     "source": 2,
+     "quote": "On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude...the company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Thousands of Claude agents analyzed public genomic data over two months, identifying tens of thousands of candidate discoveries.",
+     "source": 3,
+     "quote": "the AI company said thousands of Claude agents analysed public genomic data over two months, identifying tens of thousands of potential discoveries",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic will award up to $120,000 in cash and $100,000 in Claude credits per accepted project, contributing to a total grant pool of up to $100 million.",
+     "source": 4,
+     "quote": "Scientists wanting to explore a conjecture can apply for a grant... Awards will take the form of cash — up to $120,000 — and $100,000 in Claude credits through the company’s AI for Science program.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/d41586-026-04156-y",
+     "published": "2026-12-17",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "published": "Fri, 18 Dec 2026 17:00:22 +0000",
+     "published_iso": "2026-12-18T17:00:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 18 Dec 2026 07:06:04 GMT",
+     "published_iso": "2026-12-18T07:06:04+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "published": "2026-12-18T08:00:03-05:00",
+     "published_iso": "2026-12-18T13:00:03+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+     "published": "Fri, 18 Dec 2026 16:23:46 +0000",
+     "published_iso": "2026-12-18T16:23:46+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/d41586-026-04156-y",
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+    "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+    "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nature.com/articles/d41586-026-04156-y",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+     "url": "https://www.nature.com/articles/d41586-026-04156-y",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 95,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Condé Nast, Situation Publishing, Vox Media, nature.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: The draft incorrectly states that the first round of grant awards happens in early January, whereas sources state that Anthropic will begin reviewing applications in the first week of January."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 7
+  },
+  {
+   "id": "2026-12-18-anna-s-archive-goes-offline-following-enforcement-action-c1090",
+   "date": "2026-12-18",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anna's Archive goes offline following enforcement action",
+   "in_brief": "Anna's Archive, a shadow library indexing pirated books, has shut down after an enforcement action locked its operators out of their servers. No party has claimed responsibility for the shutdown.",
+   "so_what": "The disappearance of Anna's Archive removes a major resource used for accessing books and academic papers. The shutdown highlights ongoing tensions around digital archiving, copyright enforcement, and the use of similar shadow-library data by AI companies for model training, leading to significant legal settlements.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Anna's Archive was taken down after an enforcement action that locked its operators out of the servers",
+     "source": 1,
+     "quote": "Pirated book search index Anna's Archive sunk after 'enforcement action'.",
+     "status": "verified",
+     "corroborated_by": [
+      "carette.xyz",
+      "murugappan.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "No party has claimed responsibility for the shutdown",
+     "source": 4,
+     "quote": "locked out of its servers by what looks like an enforcement action, with nobody claiming responsibility.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic settled a $1.5 billion copyright claim for using data from shadow libraries",
+     "source": 4,
+     "quote": "Anthropic did the same with LibGen, and paid $1.5 billion to settle.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+     "published": "Thu, 17 Dec 2026 21:04:24 +0000",
+     "published_iso": "2026-12-17T21:04:24+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "github.io",
+     "url": "https://project-elyx.github.io/ATor/",
+     "published": "Fri, 18 Dec 2026 18:06:01 +0000",
+     "published_iso": "2026-12-18T18:06:01+00:00",
+     "kind": "community",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Hacker News",
+     "owner": "murugappan.com",
+     "url": "https://murugappan.com/long-live-annas-archive/",
+     "published": "Fri, 18 Dec 2026 13:33:32 +0000",
+     "published_iso": "2026-12-18T13:33:32+00:00",
+     "kind": "community",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Hacker News",
+     "owner": "carette.xyz",
+     "url": "https://carette.xyz/posts/money_vs_justice/",
+     "published": "Fri, 18 Dec 2026 12:27:33 +0000",
+     "published_iso": "2026-12-18T12:27:33+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+    "https://project-elyx.github.io/ATor/",
+    "https://murugappan.com/long-live-annas-archive/",
+    "https://carette.xyz/posts/money_vs_justice/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 64,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Situation Publishing, carette.xyz, github.io, murugappan.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Draft mentioned 'Anthropic settled a $1.5 billion copyright claim', but sources state Anthropic settled a $1.5 billion copyright settlement (Source 4 indicates Anthropic paid $1.5B to settle, but the claim number in verified claims was slightly imprecise about the exact phrasing)."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-18-google-launches-gemini-helium-ai-model-as-lightweight-upgrad-030be",
+   "date": "2026-12-18",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google launches Gemini Helium AI model as lightweight upgrade to Gemini Hydrogen",
+   "in_brief": "Google released Gemini Helium, a new lightweight AI model that promises faster coding tasks and lower token usage than its predecessor Gemini Hydrogen. The rollout targets developers via the Gemini API, Google AI Studio and other Google services.",
+   "so_what": "Gemini Helium represents Google's effort to broaden its AI portfolio with a model optimized for high-volume, multi-step workloads while keeping costs low for developers. By delivering up to twice the coding speed of Hydrogen and cutting estimated coding costs by 20 to 30 percent, the model aims to attract developers who need rapid, inexpensive code edits and tool-driven automation. Google also highlights improvements in token efficiency, scoring 55 on the Artificial Analysis Intelligence Index—five points higher than Hydrogen—and achieving higher benchmark scores in Zapier's AutomationBench and multi-domain reasoning tests. The model costs one dollar and fifty cents per million input tokens and seven dollars and fifty cents per million output tokens, and is being rolled out across the Gemini API, Google Search, Workspace and the Gemini app. Observers will watch how developers adopt Helium, whether the cost and speed claims hold up in real-world use, and how the launch influences competition with OpenAI and Anthropic.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Google released Gemini Helium as a replacement for Gemini Hydrogen",
+     "source": 1,
+     "quote": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Google"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Helium completes coding tasks up to twice as fast as Hydrogen",
+     "source": 2,
+     "quote": "Google said Helium completes coding turns up to twice as fast as Gemini Hydrogen, its existing model for everyday use.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Google"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Google estimates Helium can lower coding costs by 20% to 30%",
+     "source": 2,
+     "quote": "Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30%.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Helium scores 55 on the Artificial Analysis Intelligence Index, five points higher than Hydrogen",
+     "source": 1,
+     "quote": "According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen.",
+     "status": "verified",
+     "corroborated_by": [
+      "Google"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens",
+     "source": 3,
+     "quote": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "published": "Fri, 18 Dec 2026 16:33:45 +0000",
+     "published_iso": "2026-12-18T16:33:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "published": "Fri, 18 Dec 2026 16:35:38 GMT",
+     "published_iso": "2026-12-18T16:35:38+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Hacker News",
+     "owner": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "published": "Fri, 18 Dec 2026 16:33:12 +0000",
+     "published_iso": "2026-12-18T16:33:12+00:00",
+     "kind": "community",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Condé Nast, Google"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Copied word-for-word string from source regarding pricing."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-18-astronomers-identify-chemically-pristine-galaxy-ump-dla-1-at-386fa",
+   "date": "2026-12-18",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Astronomers Identify Chemically Pristine Galaxy UMP‑DLA‑1 at 12.6 Billion Light‑Years",
+   "in_brief": "A team using the Gemini South telescope’s GHOST instrument detected galaxy UMP‑DLA‑1, a chemically pristine system composed almost entirely of hydrogen and helium. The find challenges existing ideas about when and how the first stars enriched the universe.",
+   "so_what": "The galaxy, located about 12.6 billion light‑years from Earth, dates to when the universe was roughly 1.1 billion years old, a period previously thought to be dominated by stars that had already seeded space with heavier elements. Its near‑absence of metals provides a rare laboratory for studying star formation under conditions similar to the immediate post‑Big Bang era, potentially revising models of early cosmic chemical evolution. Researchers uncovered the object unintentionally while mapping the cosmic web, highlighting the value of high‑resolution spectroscopic surveys for unexpected discoveries. Future observations, especially with next‑generation telescopes, will aim to characterize the galaxy’s stellar population and assess whether it hosts the elusive Population III stars that theory predicts formed from pristine gas.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely scientific discovery without promotional bias",
+   "claims": [
+    {
+     "claim": "The discovery was accidental during observations for the GHOSTLy program using Gemini South’s GHOST spectrograph",
+     "source": 2,
+     "quote": "Astronomers were not specifically searching for UMP‑DLA‑1 when they encountered it… the discovery occurred during observations for a research program known as GHOSTLy, which uses the Gemini High‑Resolution Optical SpecTrograph (GHOST) installed on Gemini South.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "UMP‑DLA‑1 was observed as it existed when the universe was about 1.1 billion years old, the lowest heavy‑element concentration measured in any galaxy",
+     "source": 2,
+     "quote": "Observed as it existed when the Universe was just 1.1 billion years old, UMP‑DLA‑1 has the lowest concentration of heavy elements ever measured in a galaxy.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Galaxy UMP‑DLA‑1 is about 12.6 billion light‑years from Earth and is made almost entirely of hydrogen and helium",
+     "source": 1,
+     "quote": "Dubbed UMP‑DLA‑1, the galaxy is about 12.6 billion light‑years from Earth… When the researchers analyzed the galaxy’s spectrum… they found it was made up of hydrogen and helium, with only trace amounts of other elements.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+     "published": "Thu, 17 Dec 2026 11:30:00 +0000",
+     "published_iso": "2026-12-17T11:30:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "ScienceDaily",
+     "owner": "sciencedaily.com",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+     "published": "Thu, 17 Dec 2026 03:16:48 EST",
+     "published_iso": "2026-12-17T08:16:48+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
+     "published": "Fri, 18 Dec 2026 11:20:04 EST",
+     "published_iso": "2026-12-18T16:20:04+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+    "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+    "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html"
+   ],
+   "primary": [
+    {
+     "url": "https://dx.doi.org/10.1038/s41586-026-11349-y",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://dx.doi.org/10.1038/s41586-026-11349-y"
+    },
+    {
+     "url": "https://noirlab.edu/public/news/noirlab2632/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://noirlab.edu/public/news/noirlab2632/"
+    }
+   ],
+   "truth": {
+    "total": 56,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Condé Nast, phys.org, sciencedaily.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-18-uk-culture-secretary-proposes-universal-150-bbc-licence-from-db590",
+   "date": "2026-12-18",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "UK Culture Secretary proposes universal £150 BBC licence from 2028",
+   "in_brief": "The government has outlined a plan to replace the current £180 TV licence with a £150 universal fee for every household, starting in 2028. The proposal includes a discounted £100 rate for eligible households and aims to secure sustainable funding for the BBC.",
+   "so_what": "The shift to a universal licence fee marks a significant change in how the BBC would be funded, moving away from the current model where only households that watch live TV or use iPlayer pay. By extending the charge to all households, the government seeks to address the decline in licence fee payers, which fell from over 90% in 2016/17 to around 80% today, and to prevent a projected £600 million annual shortfall by 2038. The plan also retains existing exemptions for seniors and the visually impaired, introduces a £100 discounted rate for those meeting criteria to be set next year, and proposes moving enforcement from criminal to civil penalties. Political parties have responded, with the Conservatives and Reform UK stating they would reverse the plan if elected. Watching parliamentary debates and the detailed implementation guidelines will be key to understanding the final impact on the BBC’s finances and public service remit.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The government plans to charge every household an annual £150 licence fee from 2028, replacing the current £180 TV licence.",
+     "source": 1,
+     "quote": "Plans to charge every household an annual £150 for the BBC, replacing the £180 TV licence, have been set out by Culture Secretary Lisa Nandy.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A discounted £100 licence will be introduced for eligible households, with eligibility criteria to be decided next year.",
+     "source": 1,
+     "quote": "A discounted £100 licence will be introduced, with eligibility criteria to be decided next year",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Current exemptions will remain, including free licences for those aged 75 or over who receive pension credit and a 50% reduction for the registered blind.",
+     "source": 1,
+     "quote": "Current exemptions will remain, including free licences for those aged 75 or over who receive pension credit and a 50% reduction for the registered blind",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+     "published_iso": "2026-12-16T21:27:42+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
+     "published": "Thu, 17 Dec 2026 11:13:54 +0000",
+     "published_iso": "2026-12-17T11:13:54+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Situation Publishing"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-17-uk-culture-secretary-proposes-universal-150-bbc-licence-from-db590",
+    "date": "2026-12-17",
+    "label": "Developing",
+    "score": 48
+   }
+  },
+  {
+   "id": "2026-12-18-1password-breach-traced-to-fake-job-interview-on-linkedin-d1c5c",
+   "date": "2026-12-18",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "1Password breach traced to fake job interview on LinkedIn",
+   "in_brief": "A fake recruiter on LinkedIn convinced a 1Password developer to run a malicious coding challenge on Nov. 14, leading to a breach that exposed customer data. The incident highlights risks of supply‑chain attacks on developers and the need for stronger endpoint controls.",
+   "so_what": "The breach shows how social engineering can compromise even security‑focused companies by targeting developers’ personal devices. Attackers leveraged a stolen GitHub token to push unreviewed code into production, exfiltrating customer names, email addresses, IDs and authentication tokens, though encrypted vaults remained safe. Organizations should review developer onboarding, enforce strict code‑review policies, and ensure personal devices used for work have full security tooling. Users of 1Password should verify that their vaults are intact, rotate any passwords reused elsewhere, and watch for suspicious account activity. The episode also underscores the importance of monitoring for anomalous CI/CD activity and promptly revoking compromised credentials.",
+   "what_to_do": "1. Change your 1Password master password and enable two‑factor authentication if not already active.\n2. Review recent account activity for unknown logins or data exports and report any anomalies to 1Password support.\n3. Avoid running unknown code or coding challenges on personal devices; use isolated, fully‑secured work environments for any development tasks.",
+   "hype_flag": "low",
+   "hype_reason": "Straightforward reporting of facts without promotional language",
+   "claims": [
+    {
+     "claim": "A fake recruiter on LinkedIn approached a 1Password developer with a bogus job offer, leading to a malicious code download on November 14.",
+     "source": 4,
+     "quote": "The intrusion began on LinkedIn, where a fake recruiter approached one of the company's developers about a backend job at a large European financial technology company and sent a coding exercise.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attacker used a stolen GitHub token to tag and release unreviewed code, which was deployed to production on November 19.",
+     "source": 4,
+     "quote": "On November 19, the attacker tagged their own unreviewed commit as a release, and the pipeline built and deployed it.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Stolen data included customer names, email addresses, IDs and authentication tokens, but no encrypted vaults were accessed.",
+     "source": 1,
+     "quote": "The stolen data includes customers' names and email addresses, account and user IDs, Secure Remote Password (SRP) protocol parameters, invitation, provisioning, and account recovery tokens, as well as internal account metadata... no customer encrypted vaults were stolen in the incident.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "published": "Fri, 18 Dec 2026 03:13:51 -0500",
+     "published_iso": "2026-12-18T08:13:51+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+     "published": "Fri, 18 Dec 2026 14:31:09 +0000",
+     "published_iso": "2026-12-18T14:31:09+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+     "published": "Fri, 18 Dec 2026 15:27:00 +0100",
+     "published_iso": "2026-12-18T14:27:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "published": "Fri, 18 Dec 2026 11:34:58 +0530",
+     "published_iso": "2026-12-18T06:04:58+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Situation Publishing, bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 543,
+  "stories_considered": 14,
+  "published": 9,
+  "outlets": 34
+ }
+}
