@@ -669,5 +669,49 @@
   "from_score": 73,
   "to_score": 85,
   "note": "Rating changed from Well-sourced (73) to Confirmed (85) as new evidence came in."
+ },
+ {
+  "date": "2026-12-19",
+  "story_id": "2026-12-19-barracuda-email-security-gateway-flaw-exploited-patches-rele-b8e51",
+  "prior_id": "2026-12-18-barracuda-email-security-gateway-flaw-exploited-patches-rele-b8e51",
+  "headline": "Barracuda Email Security Gateway flaw exploited; patches released",
+  "from": "Confirmed",
+  "to": "Well-sourced",
+  "from_score": 84,
+  "to_score": 74,
+  "note": "Rating changed from Confirmed (84) to Well-sourced (74) as new evidence came in."
+ },
+ {
+  "date": "2026-12-19",
+  "story_id": "2026-12-19-anthropic-releases-claude-conjectures-catalog-and-offers-up-2cfbf",
+  "prior_id": "2026-12-18-anthropic-releases-catalog-of-ai-generated-biology-conjectur-176e5",
+  "headline": "Anthropic releases Claude Conjectures catalog and offers up to $100 million for external testing",
+  "from": "Confirmed",
+  "to": "Well-sourced",
+  "from_score": 95,
+  "to_score": 55,
+  "note": "Rating changed from Confirmed (95) to Well-sourced (55) as new evidence came in."
+ },
+ {
+  "date": "2026-12-19",
+  "story_id": "2026-12-19-google-releases-gemini-helium-ai-model-successor-to-gemini-4-dcf13",
+  "prior_id": "2026-12-18-google-launches-gemini-helium-ai-model-as-lightweight-upgrad-030be",
+  "headline": "Google releases Gemini Helium AI model, successor to Gemini 4 Hydrogen",
+  "from": "Well-sourced",
+  "to": "Developing",
+  "from_score": 65,
+  "to_score": 51,
+  "note": "Rating changed from Well-sourced (65) to Developing (51) as new evidence came in."
+ },
+ {
+  "date": "2026-12-19",
+  "story_id": "2026-12-19-1password-breach-traced-to-fake-job-interview-that-compromis-b6e82",
+  "prior_id": "2026-12-18-1password-breach-traced-to-fake-job-interview-on-linkedin-d1c5c",
+  "headline": "1Password breach traced to fake job interview that compromised developer credentials",
+  "from": "Well-sourced",
+  "to": "Developing",
+  "from_score": 57,
+  "to_score": 52,
+  "note": "Rating changed from Well-sourced (57) to Developing (52) as new evidence came in."
  }
 ]

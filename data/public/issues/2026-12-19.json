@@ -1,0 +1,1460 @@
+{
+ "date": "2026-12-19",
+ "built_at": "2026-12-19T17:44:00.178040+00:00",
+ "stories": [
+  {
+   "id": "2026-12-19-booking-com-warns-of-third-party-identity-verification-breac-7e884",
+   "date": "2026-12-19",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Booking.com warns of third‑party identity verification breach exposing ID data",
+   "in_brief": "Booking.com says an unauthorized third party may have accessed personal information submitted for identity verification through an independent provider. The travel platform stresses its own systems were not compromised and urges users to watch for phishing attempts.",
+   "so_what": "The breach highlights the risk of relying on external vendors for sensitive KYC data, as compromised passports, ID cards and selfies can be used for identity fraud and targeted phishing. While Booking.com’s own platforms remain secure, the incident underscores the cumulative danger of multiple data exposures, as the company also faced a reservation‑data breach earlier this year. Users should remain vigilant for unsolicited contacts requesting personal details or payments, and organizations must ensure third‑party providers maintain robust security and rapid response capabilities. Monitoring for suspicious activity and adopting strong authentication practices will be critical as investigations continue and additional security measures are implemented by the provider.",
+   "what_to_do": "1. Review recent emails, texts or calls for unexpected requests for personal or payment information and ignore them. 2. Use unique passwords for each online account and consider enabling two‑factor authentication where available. 3. Regularly check bank and credit‑card statements for unauthorized transactions.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Booking.com warned that an unauthorized third party may have accessed personal information submitted for identity verification through an independent provider.",
+     "source": 1,
+     "quote": "unauthorized third parties may have accessed personal information previously submitted as part of the company's identity verification process",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "helpnetsecurity.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Booking.com stated its own systems and platforms were not affected by the incident.",
+     "source": 2,
+     "quote": "We would like to assure you that Booking.com’s own systems were not affected by this incident; our systems and platforms remain safe and secure",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "decrypt.co",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The third‑party provider has investigated, remediated, contained the breach and added additional security measures.",
+     "source": 1,
+     "quote": "the third-party provider has investigated, remediated, and contained the breach and implemented additional security measures to protect its systems",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "helpnetsecurity.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Customers are advised to watch for phishing attempts and use unique passwords for their online accounts.",
+     "source": 1,
+     "quote": "The company is warning affected individuals to watch for potential phishing and fraud attempts, particularly unsolicited emails, phone calls, and text messages requesting personal information or bank transfers",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+     "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+     "published_iso": "2026-12-17T20:19:23+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+     "published": "Fri, 18 Dec 2026 09:46:05 +0000",
+     "published_iso": "2026-12-18T09:46:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+     "published": "Fri, 18 Dec 2026 15:02:26 GMT",
+     "published_iso": "2026-12-18T15:02:26+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+     "published": "Fri, 18 Dec 2026 17:52:03 +0000",
+     "published_iso": "2026-12-18T17:52:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+    "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+    "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+   ],
+   "primary": [
+    {
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Malwarebytes Labs"
+    }
+   ],
+   "truth": {
+    "total": 87,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: bleepingcomputer.com, decrypt.co, helpnetsecurity.com, malwarebytes.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-18-booking-com-alerts-users-to-third-party-id-verification-brea-d3843",
+    "date": "2026-12-18",
+    "label": "Confirmed",
+    "score": 85
+   }
+  },
+  {
+   "id": "2026-12-19-barracuda-email-security-gateway-flaw-exploited-patches-rele-b8e51",
+   "date": "2026-12-19",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Barracuda Email Security Gateway flaw exploited; patches released",
+   "in_brief": "A command‑injection vulnerability (CVE‑2026‑151754) in Barracuda Email Security Gateway appliances is being actively exploited to gain root access. Barracuda and CISA have issued patches and urged immediate remediation.",
+   "so_what": "The vulnerability allows unauthenticated attackers to execute operating‑system commands via the ESG web interface, potentially compromising the appliance, installing persistent malware, and erasing logs. Exploitation has been confirmed on a limited number of devices, prompting CISA to add the flaw to its Known Exploited Vulnerabilities catalog and set a December 20 deadline for federal agencies. Barracuda released firmware patch BNSF‑40690 for versions 9.2.x, 9.3.x and 9.4.x, and recommends customers on 9.1.x or older upgrade to 9.4.0.033. While the patch stops further abuse, it does not remove any malicious changes already made, so administrators must also check for signs of compromise. Ongoing monitoring of ESG appliances and network‑level restrictions are advised as the threat landscape evolves.",
+   "what_to_do": "1. Apply the Barracuda ESG patch BNSF-40690 (or upgrade to firmware 9.4.0.033 if on 9.1.x or older). 2. Restrict ESG web‑interface access to trusted networks or use network access controls. 3. Inspect appliances for unexpected files, scheduled tasks, or log gaps and contact Barracuda Support if compromise is suspected.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting from multiple sources",
+   "claims": [
+    {
+     "claim": "CVE‑2026‑151754 is a command‑injection flaw that can be exploited remotely without authentication.",
+     "source": 2,
+     "quote": "The flaw, tracked as CVE-2026-151754 with a CVSS score of 9.2, is described as a command injection issue that can be exploited remotely without authentication.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Exploitation allows attackers to gain root access, install persistent malware, and delete log entries.",
+     "source": 3,
+     "quote": "Successful exploitation ... could allow a remote, unauthenticated attacker to execute commands on the appliance and, as observed in the activity we investigated, obtain root access to the device, install persistent malicious files, and remove log entries.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "helpnetsecurity.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "CISA added the flaw to its KEV catalog and set a remediation deadline of December 20 for federal agencies.",
+     "source": 2,
+     "quote": "CISA added CVE-2026-151754 to its KEV catalog on Thursday, setting a December 20 remediation deadline for federal agencies.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Barracuda fixed the vulnerability in Email Security Gateway version 9.4.0.033 and released patch BNSF‑40690 for firmware 9.2.x, 9.3.x and 9.4.x.",
+     "source": 1,
+     "quote": "Barracuda fixed the vulnerability in Email Security Gateway version 9.4.0.033 ... released a security patch, BNSF-40690, for affected ESG firmware versions.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]",
+      "not in source [1]: 9.2, 9.3"
+     ]
+    },
+    {
+     "claim": "Approximately 3,400–3,440 ESG appliances have internet‑accessible mail services, but the number actually vulnerable is unknown.",
+     "source": 2,
+     "quote": "Censys reported identifying roughly 3,400 ESG appliances with internet-accessible mail services",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [2]: 3440"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "published": "Fri, 18 Dec 2026 06:24:48 -0500",
+     "published_iso": "2026-12-18T11:24:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+     "published": "Fri, 18 Dec 2026 09:12:30 +0000",
+     "published_iso": "2026-12-18T09:12:30+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+     "published_iso": "2026-12-18T08:56:08+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+     "published": "Fri, 18 Dec 2026 13:02:58 +0000",
+     "published_iso": "2026-12-18T13:02:58+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-151754",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-151754"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 74,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: bleepingcomputer.com, helpnetsecurity.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      15,
+      25,
+      "3 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      6,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -10,
+      0,
+      "2 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 2 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-18-barracuda-email-security-gateway-flaw-exploited-patches-rele-b8e51",
+    "date": "2026-12-18",
+    "label": "Confirmed",
+    "score": 84
+   }
+  },
+  {
+   "id": "2026-12-19-sonicwall-issues-emergency-patches-for-critical-sma-1000-aut-9e211",
+   "date": "2026-12-19",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "SonicWall issues emergency patches for critical SMA 1000 authentication bypass",
+   "in_brief": "SonicWall released firmware updates to fix CVE‑2026‑152654, a critical authentication‑bypass flaw in SMA 1000 series appliances. The company warns of suspected exploitation attempts but says no confirmed compromises.",
+   "so_what": "The vulnerability affects the management console REST API of SMA 1000 models 6210, 7210 and 8200v running firmware 12.4.x, allowing unauthenticated remote attackers to read or modify configurations and, where SSH is reachable, potentially take over the underlying operating system. Although SonicWall has not confirmed successful attacks, the high CVSS score of 9.8 and reports of suspected exploitation make rapid remediation essential, especially for organizations that expose the management interface or SSH to the internet. The emergency patches are available in firmware version 12.4.3-04052 and later, and administrators should also restrict management (TCP 8443) and SSH (TCP 22) access to trusted networks. Ongoing monitoring for indicators such as unexpected API calls, SSH logins, or changes to authorized keys is advised to detect any compromise.",
+   "what_to_do": "1. Update SMA 1000 appliances to firmware 12.4.3-04052 or newer. 2. Restrict management interface (TCP 8443) and SSH (TCP 22) access to trusted administrative networks. 3. Review logs for suspicious API requests, SSH logins, or unauthorized configuration changes.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based advisory with multiple sources, no promotional language",
+   "claims": [
+    {
+     "claim": "CVE‑2026‑152654 is a critical authentication‑bypass vulnerability in the management console REST API of SMA 1000 series appliances running firmware 12.4.x.",
+     "source": 1,
+     "quote": "\"SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SonicWall released emergency fixes in firmware version 12.4.3-04052 (platform‑hotfix) and higher.",
+     "source": 2,
+     "quote": "Patches were included in firmware version 12.4.3-04052 (platform-hotfix).",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SonicWall says exploitation attempts are suspected but no confirmed customer compromises have been observed.",
+     "source": 3,
+     "quote": "\"SonicWall has been made aware of suspected exploitation attempts targeting this vulnerability\" but said exploitation affecting customer systems remains unconfirmed.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+     "published": "Fri, 18 Dec 2026 04:16:32 -0500",
+     "published_iso": "2026-12-18T09:16:32+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+     "published": "Fri, 18 Dec 2026 09:06:31 +0000",
+     "published_iso": "2026-12-18T09:06:31+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+     "published": "Fri, 18 Dec 2026 10:51:26 +0530",
+     "published_iso": "2026-12-18T05:21:26+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-152654",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-152654"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/07/14/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/07/14/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-19-commerce-secretary-defends-chip-export-stance-as-senate-prob-7601b",
+   "date": "2026-12-19",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Commerce Secretary defends chip export stance as Senate probes Nvidia ties",
+   "in_brief": "Commerce Secretary Howard Lutnick faced Senate questions over why Megaspeed was not placed on the entity list despite an internal no‑sell listing. Lawmakers also signaled they may compel Nvidia’s board chair to testify about AI chip exports to China.",
+   "so_what": "The hearing highlights a clash between the Commerce Department’s export‑control processes and industry‑self‑imposed restrictions, raising concerns about the effectiveness of U.S. safeguards against advanced AI chips reaching China. Senators emphasized that the government’s entity list carries legal enforcement power that private no‑sell lists lack, suggesting a gap that could be exploited by firms diverting technology. The prospect of compelling Nvidia’s chairman and general counsel to appear before the committee adds pressure on the company to clarify its oversight mechanisms, especially as a new export‑control board was only recently formed. Future scrutiny will focus on whether the Commerce Department accelerates blacklist actions and how Nvidia’s internal controls evolve under congressional oversight.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Lutnick asserted that placing Megaspeed on Nvidia’s internal no‑sell list in June 2025 was \"effectively the same\" as being on the government entity list",
+     "source": 2,
+     "quote": "That is the same as being on the entity list. It has the exact same effect. There is no different — one is public and one is private, but that’s it.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Senators noted that the export‑control entity list has enforcement teeth that a private no‑sell list does not",
+     "source": 2,
+     "quote": "The export-control list has enforcement teeth that a company’s private no-sell list does not, and it applies beyond that one company.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Senate Banking Committee chair said the panel would vote to compel Nvidia Chairman Harvey Jones and General Counsel Tim Teter to testify if they decline to appear voluntarily",
+     "source": 4,
+     "quote": "Senate Banking Committee Chair Tim Scott said Thursday the panel would vote to force Nvidia Chairman Harvey Jones and General Counsel Tim Teter to testify if they decline to appear voluntarily.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "npr.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+     "published": "Thu, 17 Dec 2026 13:25:13 -0500",
+     "published_iso": "2026-12-17T18:25:13+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "FactCheck.org",
+     "owner": "factcheck.org",
+     "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+     "published": "Fri, 18 Dec 2026 17:08:46 +0000",
+     "published_iso": "2026-12-18T17:08:46+00:00",
+     "kind": "factcheck",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+     "published": "Thu, 17 Dec 2026 21:15:30 GMT",
+     "published_iso": "2026-12-17T21:15:30+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+     "published": "Thu, 17 Dec 2026 21:35:52 +0000",
+     "published_iso": "2026-12-17T21:35:52+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+    "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+    "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+    "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+   ],
+   "primary": [
+    {
+     "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf"
+    },
+    {
+     "url": "https://giving.aws.cloud.upenn.edu/fund?fastStart=simpleForm&amp;program=ANS&amp;fund=602014",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://giving.aws.cloud.upenn.edu/fund?fastStart=simpleForm&amp;program=ANS&amp;fund=602014"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Comcast, decrypt.co, factcheck.org, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-19-anthropic-releases-claude-conjectures-catalog-and-offers-up-2cfbf",
+   "date": "2026-12-19",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic releases Claude Conjectures catalog and offers up to $100 million for external testing",
+   "in_brief": "Anthropic unveiled an open catalog of several hundred AI‑generated biology hypotheses and announced grant funding of up to $100 million for scientists to test them. The move signals a shift toward collaborative AI‑driven research in molecular biology.",
+   "so_what": "Anthropic’s Claude Conjectures represent one of the first large‑scale attempts to crowdsource validation of AI‑suggested biological discoveries. By providing up to $100 million in grants—$120,000 in cash plus $100,000 in Claude credits per project—the company hopes to accelerate experimental verification and attract external expertise. The catalog, distilled from roughly 2.3 million AI‑derived leads to 270 curated hypotheses, includes novel gene‑editing enzymes, unconventional genetic codes, and a potential new amino acid. Anthropic’s own wet‑lab has already found preliminary support for four of these ideas, suggesting the approach may yield viable leads. Observers will watch whether external labs can replicate these findings, how quickly results are published, and whether the model spurs broader adoption of AI‑assisted hypothesis generation across the life sciences.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Anthropic released an open catalog of several hundred AI‑generated biology discoveries called Claude Conjectures",
+     "source": 1,
+     "quote": "On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic is offering up to $100 million in grants for scientists to test the conjectures",
+     "source": 1,
+     "quote": "the company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Each funded conjecture receives $120,000 in cash and $100,000 in Claude credits",
+     "source": 2,
+     "quote": "Each funded conjecture gets $120,000 in cash plus $100,000 in Claude credits for an outside lab to design and run its own experiments",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic’s own lab has preliminary evidence supporting four of the conjectures",
+     "source": 2,
+     "quote": "Anthropic’s own lab already has preliminary evidence for four of them, including FRIDGE, a new family of RNA‑guided enzymes that cut DNA.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The catalog was distilled from about 2.3 million AI‑generated leads to 270 curated conjectures",
+     "source": 2,
+     "quote": "According to the companion technical paper, that produced about 2.3M leads, which agents and Anthropic scientists whittled down to 270 curated conjectures.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "published": "Fri, 18 Dec 2026 17:00:22 +0000",
+     "published_iso": "2026-12-18T17:00:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+     "published": "Fri, 18 Dec 2026 13:07:43 +0000",
+     "published_iso": "2026-12-18T13:07:43+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nature.com/articles/d41586-026-04156-y",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.nature.com/articles/d41586-026-04156-y"
+    }
+   ],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-18-anthropic-releases-catalog-of-ai-generated-biology-conjectur-176e5",
+    "date": "2026-12-18",
+    "label": "Confirmed",
+    "score": 95
+   }
+  },
+  {
+   "id": "2026-12-19-google-releases-gemini-helium-ai-model-successor-to-gemini-4-dcf13",
+   "date": "2026-12-19",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google releases Gemini Helium AI model, successor to Gemini 4 Hydrogen",
+   "in_brief": "Google launched Gemini Helium, a lightweight AI model that replaces Gemini 4 Hydrogen and promises faster coding performance. The rollout targets developers via the Gemini app, Search, and Workspace, aiming to reduce token usage and cost.",
+   "so_what": "Gemini Helium represents Google’s latest effort to refine its AI portfolio after a year of mixed results. By offering a model that claims higher speed on coding tasks and lower token consumption, Google seeks to attract developers who are cost‑sensitive and looking for more predictable pricing. The model’s reported 55 score on the Artificial Analysis Intelligence Index, a five‑point rise over its predecessor, positions it as the leading lightweight option in its class, according to Google. If the performance gains hold in broader use, Helium could shift developer workloads toward Google’s ecosystem, especially as the company markets it alongside larger models for complex projects. Observers will watch adoption rates, real‑world cost savings, and how competitors respond in the rapidly evolving AI tooling market.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward product announcement",
+   "claims": [
+    {
+     "claim": "Gemini Helium replaces Gemini 4 Hydrogen across Google’s AI ecosystem",
+     "source": 1,
+     "quote": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Helium scores 55 on the Artificial Analysis Intelligence Index, a five‑point jump from Hydrogen",
+     "source": 1,
+     "quote": "According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Coding tasks are completed up to twice as fast compared to Hydrogen",
+     "source": 2,
+     "quote": "Google said Helium completes coding turns up to twice as fast as Gemini Hydrogen, its existing model for everyday use.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "published": "Fri, 18 Dec 2026 16:33:45 +0000",
+     "published_iso": "2026-12-18T16:33:45+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "published": "Fri, 18 Dec 2026 19:20:57 GMT",
+     "published_iso": "2026-12-18T19:20:57+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Condé Nast"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-18-google-launches-gemini-helium-ai-model-as-lightweight-upgrad-030be",
+    "date": "2026-12-18",
+    "label": "Well-sourced",
+    "score": 65
+   }
+  },
+  {
+   "id": "2026-12-19-nasa-releases-year-long-pinhole-solargraph-of-sun-s-path-ove-2fd3b",
+   "date": "2026-12-19",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA releases year‑long pinhole solargraph of Sun’s path over Saint Petersburg",
+   "in_brief": "NASA published a fisheye solargraph that compresses 354 days of the Sun’s arc from 2 Feb 2025 to 22 Jan 2026 at Saint Petersburg, Russia. The image visualizes the annual drift of the Sun’s trajectory, highlighting the solstices.",
+   "so_what": "The solargraph provides a visual record of the Sun’s apparent motion across the sky over a full year, illustrating how the Sun’s path shifts between the summer and winter solstices. By using a simple metal can with pinhole sections and photographic paper, the project demonstrates long‑duration astronomical imaging techniques.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "The solargraph compresses 354 days of the Sun’s journey from 2 Feb 2025 through 22 Jan 2026.",
+     "source": 1,
+     "quote": "it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A metal can divided into four pinhole sections was used for the continuous exposure.",
+     "source": 1,
+     "quote": "A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The exposure ran from 2025 February 2 through 2026 January 22.",
+     "source": 1,
+     "quote": "running from 2025 February 2 through 2026 January 22.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+     "published": "Sat, 19 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-19T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.mtu.edu/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.mtu.edu/"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: So_what section includes speculation not supported by sources: 'which can inform climate-related observations' and 'Future releases may compare multiple years'."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-19-nasa-publishes-first-wind-tunnel-data-for-tilt-wing-test-rig-9a1c5",
+   "date": "2026-12-19",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Publishes First Wind‑Tunnel Data for Tilt‑Wing Test Rig",
+   "in_brief": "NASA released performance data from the Tilt‑Wing Test Rig's initial wind‑tunnel run conducted in 2025. The data aim to validate design tools for advanced air‑mobility aircraft such as tilt‑wing and blown‑wing configurations.",
+   "so_what": "The lack of publicly available test data has hindered the validation of aerodynamic models for emerging vertical-takeoff aircraft. By publishing the Tilt-Wing Test Rig data report (NASA/TM-20260011439), NASA provides researchers and industry engineers with benchmark results for six wing-flap and nacelle configurations, as well as isolated propeller performance.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual release",
+   "claims": [
+    {
+     "claim": "NASA released data from the first wind‑tunnel entry of the Tilt‑Wing Test Rig conducted in 2025.",
+     "source": 1,
+     "quote": "The purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt‑Wing Test Rig, which was conducted at the 14‑ by 22‑Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The data report, NASA/TM‑20260011439, was published in December 2026.",
+     "source": 1,
+     "quote": "Litherland, B. L.; Schaeffler, N. W.; Monnier, B. P.; Pokela, R. C.; and Sells, B. E.; Tilt‑Wing Test Rig First Wind Tunnel Entry Data Report, NASA/TM–20260011439, NASA Langley Research Center, Hampton, VA, December 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Six configurations of the tilt‑wing model were tested, including clean wing, flap‑deployed, and various nacelle and blade arrangements.",
+     "source": 1,
+     "quote": "The six configurations tested were the clean wing with stowed flap; wing with flap stowed and nacelles installed; wing with flap stowed, nacelles, and blades; wing with flap deployed 60°; wing with flap deployed 60° and nacelles installed; and wing with flap deployed 60°, nacelles, and blades.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Isolated propeller performance was also documented in a separate low‑speed wind tunnel in 2026.",
+     "source": 1,
+     "quote": "Additionally, the performance of an isolated prop, from testing of an isolated Motor‑Propeller Assembly (MPA) from the TWTR, is documented in this data report. The isolated prop work was conducted in the Low‑Speed Aeroacoustics Wind Tunnel at NASA Langley Research Center in 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "published": "Sat, 19 Dec 2026 03:21:02 +0000",
+     "published_iso": "2026-12-19T03:21:02+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: In_brief incorrectly states the wind-tunnel run was conducted in 2025 based on the text (the entry was in 2025, but the report was December 2026; wait, source says wind tunnel entry was conducted in 2025, but isolated prop was 2026. Let's check the date of the first wind-tunnel entry: 'conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025.' So 2025 is correct for the run. However, so_what contains speculative/hype language ('This transparency can improve simulation accuracy, reduce design risk, and accelerate certification pathways...', 'Stakeholders will watch for...'), which violates rule 4."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-19-audi-to-be-produced-at-scout-motors-south-carolina-plant-24b49",
+   "date": "2026-12-19",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Audi to be produced at Scout Motors' South Carolina plant",
+   "in_brief": "Volkswagen Group announced that a new Audi model will be built at Scout Motors' upcoming South Carolina assembly plant. The move adds $800 million in investment and 800 jobs, with production slated for around the end of the decade.",
+   "so_what": "The partnership expands Volkswagen Group's U.S. manufacturing footprint, giving Audi its first vehicle assembled domestically and reducing reliance on imports that are subject to tariffs. By leveraging Scout Motors' factory—now expanded to a $2.8 billion investment—the project will create 800 new jobs alongside the plant's existing plans. The timing aligns with Audi's broader U.S. strategy and supports the group's growth targets for North America.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral corporate news",
+   "claims": [
+    {
+     "claim": "Volkswagen Group announced that a new Audi vehicle will be built at Scout Motors' U.S. plant.",
+     "source": 1,
+     "quote": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Audi project adds $800 million in investments and 800 new jobs to the Scout plant.",
+     "source": 1,
+     "quote": "The additional vehicle, which is expected to add $800 million in investments and 800 new jobs to the Scout plant...",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Production of the new Audi vehicle is scheduled to begin around the turn of the decade.",
+     "source": 2,
+     "quote": "production of the new Audi vehicle is scheduled to begin around the turn of the decade.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Business",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+     "published": "Thu, 17 Dec 2026 18:10:00 GMT",
+     "published_iso": "2026-12-17T18:10:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+     "published": "Thu, 17 Dec 2026 21:03:48 +0000",
+     "published_iso": "2026-12-17T21:03:48+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+    "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 54,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: In brief states deliveries are expected in 2028, but sources state Scout vehicle deliveries are in 2028 and Audi production is at the end of the decade."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-19-1password-breach-traced-to-fake-job-interview-that-compromis-b6e82",
+   "date": "2026-12-19",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "1Password breach traced to fake job interview that compromised developer credentials",
+   "in_brief": "A fake LinkedIn job interview led to a developer downloading malicious code, allowing attackers to steal a GitHub token and exfiltrate customer data from 1Password’s US service. The breach highlights risks of social‑engineering attacks on software developers.",
+   "so_what": "The incident shows how attackers can exploit trusted recruitment processes to gain footholds inside critical infrastructure. By compromising a developer’s personal machine, the threat actors accessed internal GitHub credentials, pushed unreviewed code, and used automated pipelines to deploy malicious services that harvested customer records. Although 1Password says no encrypted vaults were accessed and only its US environment was affected, the stolen data—names, email addresses, account IDs, SRP parameters and various tokens—could be used for credential‑stuffing or phishing campaigns. Organizations should review their hiring and onboarding workflows, enforce strict code‑review policies, and ensure developer machines have full security tooling. Watch for further disclosures about the attacker’s identity and any follow‑up attacks targeting similar supply‑chain vectors.",
+   "what_to_do": "1. Verify that your 1Password master password and any associated email accounts have not been compromised; change them if you notice suspicious activity.\n2. Enable two‑factor authentication on your 1Password account and on any linked email or recovery accounts.\n3. Monitor your accounts for unexpected login attempts or password‑reset emails and report any anomalies to 1Password support.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "A fake recruiter on LinkedIn approached a 1Password developer with a bogus job offer, leading the developer to download a malicious repository on November 14.",
+     "source": 1,
+     "quote": "The developer agreed to participate in the application process and a 'live coding challenge.' On November 14, they downloaded a repository onto their personal computer and completed the coding challenge. That download also included the threat actor's malicious code",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attacker stole the developer's GitHub CLI OAuth token and used it to clone private repositories and push malicious code that was deployed to production.",
+     "source": 2,
+     "quote": "The developer agreed to participate in a live coding challenge and, on November 14, downloaded a repository on a personal device to complete the exercise. The download contained malicious code... The attacker used the stolen token to access 1Password’s GitHub organization, verify permissions, and download certain repositories",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "The breach exposed customers' names, email addresses, account IDs, SRP parameters and various tokens, but no encrypted vaults were taken and only the US environment was affected.",
+     "source": 1,
+     "quote": "The stolen data includes customers' names and email addresses, account and user IDs, Secure Remote Password (SRP) protocol parameters, invitation, provisioning, and account recovery tokens, as well as internal account metadata... 1Password said the attackers exfiltrated data only from its US environment (1Password.com), ... no customer encrypted vaults were stolen in the incident",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "published": "Fri, 18 Dec 2026 03:13:51 -0500",
+     "published_iso": "2026-12-18T08:13:51+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+     "published": "Fri, 18 Dec 2026 14:31:09 +0000",
+     "published_iso": "2026-12-18T14:31:09+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "published": "Fri, 18 Dec 2026 11:34:58 +0530",
+     "published_iso": "2026-12-18T06:04:58+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 52,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-18-1password-breach-traced-to-fake-job-interview-on-linkedin-d1c5c",
+    "date": "2026-12-18",
+    "label": "Well-sourced",
+    "score": 57
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 352,
+  "stories_considered": 13,
+  "published": 10,
+  "outlets": 31
+ }
+}

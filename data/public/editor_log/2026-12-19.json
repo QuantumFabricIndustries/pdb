@@ -1,0 +1,139 @@
+[
+ {
+  "section": "threat",
+  "title": "Booking.com warns of third‑party identity verification breach exposing ID data",
+  "verdict": "PUBLISH",
+  "truth": 87,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Barracuda Email Security Gateway flaw exploited; patches released",
+  "verdict": "PUBLISH",
+  "truth": 74,
+  "reasons": [],
+  "edits": [
+   "removed 2 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "SonicWall issues emergency patches for critical SMA 1000 authentication bypass",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Commerce Secretary defends chip export stance as Senate probes Nvidia ties",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Anthropic releases Claude Conjectures catalog and offers up to $100 million for external testing",
+  "verdict": "PUBLISH",
+  "truth": 55,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Google releases Gemini Helium AI model, successor to Gemini 4 Hydrogen",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA releases year‑long pinhole solargraph of Sun’s path over Saint Petersburg",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: So_what section includes speculation not supported by sources: 'which can inform climate-related observations' and 'Future releases may compare multiple years'."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "NASA Publishes First Wind‑Tunnel Data for Tilt‑Wing Test Rig",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: In_brief incorrectly states the wind-tunnel run was conducted in 2025 based on the text (the entry was in 2025, but the report was December 2026; wait, source says wind tunnel entry was conducted in 2025, but isolated prop was 2026. Let's check the date of the first wind-tunnel entry: 'conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025.' So 2025 is correct for the run. However, so_what contains speculative/hype language ('This transparency can improve simulation accuracy, reduce design risk, and accelerate certification pathways...', 'Stakeholders will watch for...'), which violates rule 4."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "Audi to be produced at Scout Motors' South Carolina plant",
+  "verdict": "PUBLISH",
+  "truth": 54,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: In brief states deliveries are expected in 2028, but sources state Scout vehicle deliveries are in 2028 and Audi production is at the end of the decade."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "1Password breach traced to fake job interview that compromised developer credentials",
+  "verdict": "PUBLISH",
+  "truth": 52,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "myth",
+  "title": "Snopes debunks AI‑generated video of Muslims chanting “Death to America” in Michigan mosque",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fox News did not air a chyron claiming \"Stay On Your Planet!\" about Voyager 2",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "NYT article on Christmas movies and white supremacy was fabricated",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
