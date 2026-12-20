@@ -1,0 +1,645 @@
+{
+ "date": "2026-12-20",
+ "built_at": "2026-12-20T17:50:19.003572+00:00",
+ "stories": [
+  {
+   "id": "2026-12-20-acronis-cpanel-backup-plugin-flaws-exploited-patches-release-fdb97",
+   "date": "2026-12-20",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Acronis cPanel Backup Plugin Flaws Exploited, Patches Released",
+   "in_brief": "Two high‑severity vulnerabilities in Acronis' Backup plugin for cPanel & WHM have been confirmed exploited in the wild. The flaws have been patched in recent plugin updates and added to CISA's KEV catalog.",
+   "so_what": "The exploitation of CVE-2026-152070 and CVE-2026-152079 demonstrates that attackers are actively targeting backup software used by many Linux hosting providers, potentially gaining local privileged access to servers. Acronis issued patches in version 1.9.3.1039 (HF5) and a follow‑up in 1.9.3.1040 (HF6), and CISA has listed the flaws in its Known Exploited Vulnerabilities catalog, directing federal agencies to apply the fixes by 1 January 2027. Administrators of affected systems should verify they are not running the vulnerable builds (pre‑1.9.3.1039) and should apply the recommended downgrade or update promptly. Monitoring for unexpected changes in backup plans or API credentials, as advised by Acronis, can help detect possible compromise. Future attention will focus on whether additional Acronis components are targeted and on broader adoption of the patches across the hosting ecosystem.",
+   "what_to_do": "1. Update the Acronis Backup plugin for cPanel & WHM to version 1.9.3.1040 (HF6) or at least to 1.9.3.1039 (HF5). 2. If running version 1.9.4, downgrade to 1.9.3 until a patch is released. 3. After updating, review backup plans and API client credentials for unauthorized changes.",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "Two Acronis Backup plugin vulnerabilities (CVE-2026-152070 and CVE-2026-152079) have been exploited in the wild.",
+     "source": 1,
+     "quote": "Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel & WHM have been exploited in the wild.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Fixes for the flaws were included in Acronis Backup plugin version 1.9.3.1039 (HF5) and later 1.9.3.1040 (HF6).",
+     "source": 1,
+     "quote": "Fixes for these issues were included in Acronis Backup plugin for cPanel & WHM version 1.9.3.1039 (HF5), which arrived earlier this week.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "CISA added the two vulnerabilities to its Known Exploited Vulnerabilities catalog and instructed federal agencies to patch by 1 January 2027.",
+     "source": 1,
+     "quote": "On Friday, the US cybersecurity agency CISA added both flaws to its Known Exploited Vulnerabilities (KEV) catalog, instructing federal civilian agencies to patch them by January 1, 2027.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+     "published": "Sat, 19 Dec 2026 12:58:06 +0000",
+     "published_iso": "2026-12-19T12:58:06+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+     "published": "Sat, 19 Dec 2026 12:19:06 +0530",
+     "published_iso": "2026-12-19T06:49:06+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability"
+    },
+    {
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 83,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-20-polish-energy-firms-orlen-and-tauron-experience-cyberattacks-27d87",
+   "date": "2026-12-20",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Polish energy firms Orlen and Tauron experience cyberattacks disrupting services",
+   "in_brief": "Orlen and Tauron, two of Poland's largest energy companies, were hit by cyberattacks that disrupted fuel station card payments and sales‑subsidiary IT systems. The incidents prompted government crisis management and customer‑security advisories.",
+   "so_what": "The attacks highlight the vulnerability of critical energy infrastructure to cyber threats, especially as reliance on digital payment and customer‑service platforms grows. While Orlen’s refineries kept operating, card‑payment systems at its 3,500 fuel stations were temporarily disabled, affecting retail sales in Poland, the Czech Republic and Lithuania. Tauron’s sales subsidiaries faced unauthorized access, prompting the utility to suspend customer‑service operations and advise users to protect their PESEL numbers and watch for phishing. Authorities have launched state‑backed response efforts, but no definitive attribution has been confirmed. Stakeholders should monitor further disclosures about the attackers’ motives and any potential data breaches, as well as any regulatory actions affecting Poland’s energy sector.",
+   "what_to_do": "- Apply any pending security patches to point‑of‑sale and corporate IT systems.\n- Advise users to lock or change passwords for accounts linked to PESEL numbers.\n- Remain vigilant for phishing emails requesting credentials or banking information.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Orlen’s fuel‑station card‑payment systems were disrupted by a cyberattack",
+     "source": 1,
+     "quote": "while its refineries and energy facilities continued to operate, card payments at Orlen fuel stations suffered disruptions",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Tauron’s sales‑subsidiary IT systems were accessed without authorization, leading to a customer‑service shutdown",
+     "source": 1,
+     "quote": "attackers gained unauthorized access to IT systems used by its sales subsidiaries... The company took its customer service operations offline to contain the threat",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Polish authorities have launched state‑backed crisis‑management responses to both incidents",
+     "source": 1,
+     "quote": "both incidents are serious and have triggered state-backed crisis management responses",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+     "published_iso": "2026-12-18T20:12:09+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Dark Reading",
+     "owner": "Informa TechTarget",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+     "published": "Fri, 18 Dec 2026 21:36:22 GMT",
+     "published_iso": "2026-12-18T21:36:22+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Informa TechTarget, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-20-microsoft-speeds-post-quantum-cryptography-timeline-to-end-o-0ffb5",
+   "date": "2026-12-20",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft speeds post‑quantum cryptography timeline to end of 2027",
+   "in_brief": "Microsoft announced it will aim to have its products and services protected against quantum attacks by the end of 2027, after the NSA urged faster action. The shift follows AI‑driven threats and a joint industry statement supporting the guidance.",
+   "so_what": "The accelerated timeline reflects growing concern that advances in artificial intelligence and quantum computing could soon undermine current encryption methods. By moving the deadline forward, Microsoft joins other major tech firms—Amazon, Anthropic, Apple, Cloudflare, Google, OpenAI and Oracle—in pledging to support NSA guidance on post-quantum cryptography. Organizations will need to inventory existing protocols, apply patches and consider migrating workloads to cloud environments to stay ahead of emerging threats.",
+   "what_to_do": "1. Apply any available security patches to operating systems and applications. 2. Inventory cryptographic protocols and algorithms in use. 3. Consider migrating on‑premises workloads to cloud services that support post‑quantum updates.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based industry announcement",
+   "claims": [
+    {
+     "claim": "Microsoft is accelerating its post‑quantum cryptography readiness goal to the end of 2027.",
+     "source": 1,
+     "quote": "Microsoft is pushing up its goal to secure products and services against encryption attacks to the end of 2027",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The NSA urged vendors to speed up the transition to post‑quantum cryptography.",
+     "source": 1,
+     "quote": "the National Security Agency, which earlier this month urged vendors to speed up the transition to post-quantum cryptography",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Microsoft’s Azure chief recommended companies install patches, inventory protocols and isolate vulnerable systems.",
+     "source": 1,
+     "quote": "recommended that companies migrate workloads from on-premises data centers, quickly install software patches, make an inventory of protocols and algorithms in place and isolate vulnerable systems",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement supporting the NSA guidance.",
+     "source": 1,
+     "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement saying they supported the government guidance",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+     "published": "Fri, 18 Dec 2026 19:58:58 GMT",
+     "published_iso": "2026-12-18T19:58:58+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Dark Reading",
+     "owner": "Informa TechTarget",
+     "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+     "published": "Fri, 18 Dec 2026 20:11:56 GMT",
+     "published_iso": "2026-12-18T20:11:56+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Informa TechTarget"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Draft mentions a roadmap expected in late January 2027, but the source states Russinovich wrote about a roadmap in late January 2027 (wait, let me check the source: 'in late January 2027' might be a typo in the source or draft, actually the source says 'in late January' referring to a blog post or roadmap. Wait, let's look at the source: 'provide additional details on our plan and roadmap in late January.' The draft added '2027' incorrectly or correctly? Wait, current year is not explicitly 2027 in text, but let's check what needs fixing).",
+     "editor: Actually, the draft says 'Watch for Microsoft's detailed roadmap expected in late January 2027' - wait, the source says 'additional details on our plan and roadmap in late January.' If the draft states 2027, but the announcement was made recently (referencing 2025 and June of this year), January 2027 is a hallucination of the year or misinterpretation. Let's fix the so_what field to remove the specific year 2027 for the roadmap if not supported, or just keep it general."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-20-sunset-direction-shifts-seasonally-december-solstice-marks-s-3801f",
+   "date": "2026-12-20",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Sunset direction shifts seasonally, December solstice marks southernmost westward set",
+   "in_brief": "NASA’s Astronomy Picture of the Day notes that the Sun’s setting point moves each month, reaching its furthest south‑of‑west position on the December solstice.",
+   "so_what": "The seasonal swing in sunset direction is a visual result of Earth’s axial tilt. On the December solstice, the Northern Hemisphere experiences its day of least sunlight, while the Southern Hemisphere experiences its day of most sunlight. Solar heating and stored energy in the surface and atmosphere are near their lowest during winter, typically making winter the coldest time of the year. Following the solstice, daylight hours in the north will increase daily until June.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The Sun sets furthest to the south of west on the December solstice",
+     "source": 1,
+     "quote": "it sets furthest to the south of west on the December solstice",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Sun sets furthest to the north of west on the June solstice",
+     "source": 1,
+     "quote": "and furthest north of west on the June solstice",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere",
+     "source": 1,
+     "quote": "Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+     "published": "Sun, 20 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-20T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+   ],
+   "primary": [
+    {
+     "url": "https://solar-center.stanford.edu/AO/sunrise.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://solar-center.stanford.edu/AO/sunrise.html"
+    },
+    {
+     "url": "https://www.mtu.edu/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.mtu.edu/"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: So_what section includes unsupported speculation and hype language about future APOD entries and climate impacts not directly tied to the core sunset shift fact.",
+     "editor: So_what contains minor extrapolations beyond the direct source text regarding energy demand and ecological cycles."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-19-nasa-releases-year-long-pinhole-solargraph-of-sun-s-path-ove-2fd3b",
+    "date": "2026-12-19",
+    "label": "Well-sourced",
+    "score": 59
+   }
+  },
+  {
+   "id": "2026-12-20-nasa-releases-tilt-wing-wind-tunnel-data-to-aid-advanced-air-aa767",
+   "date": "2026-12-20",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA releases tilt‑wing wind‑tunnel data to aid Advanced Air Mobility design",
+   "in_brief": "NASA has published performance data from the first wind‑tunnel test of its Tilt‑Wing Test Rig, conducted in 2025. The release provides publicly available data to validate design tools for tilt‑wing and blown‑wing aircraft.",
+   "so_what": "The Advanced Air Mobility (AAM) sector relies on accurate aerodynamic data to develop safe, efficient vertical‑takeoff and landing vehicles. Existing design tools lack validation for tilt‑wing configurations because of limited public data. By sharing the Tilt‑Wing Test Rig (TWTR) results—including six wing‑flap‑nacelle‑blade configurations and isolated propeller performance—NASA aims to fill this gap, enabling researchers and manufacturers to benchmark simulations and improve aircraft designs. The data report, NASA/TM‑20260011439, was released in December 2026 and is downloadable from the agency’s NTRS repository. Stakeholders will likely use the dataset to refine computational models, assess acoustic impacts, and accelerate certification pathways for future AAM fleets.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual release",
+   "claims": [
+    {
+     "claim": "NASA released performance data from the first wind‑tunnel entry of the Tilt‑Wing Test Rig, conducted in 2025.",
+     "source": 1,
+     "quote": "The purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt‑Wing Test Rig, which was conducted at the 14‑ by 22‑Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The data report (NASA/TM‑20260011439) was published in December 2026 and includes six tested configurations and isolated propeller data.",
+     "source": 1,
+     "quote": "Linked below is a data report, NASA/TM–20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six configurations that the model was tested in... Additionally, the performance of an isolated prop, from testing of an isolated Motor‑Propeller Assembly (MPA) from the TWTR, is documented in this data report.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The release aims to provide publicly available data to validate design tools for tilt‑wing and blown‑wing aircraft used in the Advanced Air Mobility market.",
+     "source": 1,
+     "quote": "One of these challenges is that the existing design tools are not fully validated for multi‑rotor vertical takeoff and landing aircraft, particularly tilt‑wing and blown‑wing configurations, due to a lack of publicly available data to validate against.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "published": "Sat, 19 Dec 2026 03:21:02 +0000",
+     "published_iso": "2026-12-19T03:21:02+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-19-nasa-publishes-first-wind-tunnel-data-for-tilt-wing-test-rig-9a1c5",
+    "date": "2026-12-19",
+    "label": "Well-sourced",
+    "score": 59
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "science"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 252,
+  "stories_considered": 9,
+  "published": 5,
+  "outlets": 28
+ }
+}

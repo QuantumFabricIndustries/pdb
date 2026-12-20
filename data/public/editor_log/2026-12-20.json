@@ -1,0 +1,106 @@
+[
+ {
+  "section": "threat",
+  "title": "Acronis cPanel Backup Plugin Flaws Exploited, Patches Released",
+  "verdict": "PUBLISH",
+  "truth": 83,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "threat",
+  "title": "Polish energy firms Orlen and Tauron experience cyberattacks disrupting services",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "threat",
+  "title": "Microsoft speeds post‑quantum cryptography timeline to end of 2027",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Draft mentions a roadmap expected in late January 2027, but the source states Russinovich wrote about a roadmap in late January 2027 (wait, let me check the source: 'in late January 2027' might be a typo in the source or draft, actually the source says 'in late January' referring to a blog post or roadmap. Wait, let's look at the source: 'provide additional details on our plan and roadmap in late January.' The draft added '2027' incorrectly or correctly? Wait, current year is not explicitly 2027 in text, but let's check what needs fixing).",
+   "editor: Actually, the draft says 'Watch for Microsoft's detailed roadmap expected in late January 2027' - wait, the source says 'additional details on our plan and roadmap in late January.' If the draft states 2027, but the announcement was made recently (referencing 2025 and June of this year), January 2027 is a hallucination of the year or misinterpretation. Let's fix the so_what field to remove the specific year 2027 for the roadmap if not supported, or just keep it general."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Sunset direction shifts seasonally, December solstice marks southernmost westward set",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: So_what section includes unsupported speculation and hype language about future APOD entries and climate impacts not directly tied to the core sunset shift fact.",
+   "editor: So_what contains minor extrapolations beyond the direct source text regarding energy demand and ecological cycles."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "NASA releases tilt‑wing wind‑tunnel data to aid Advanced Air Mobility design",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Samsung Wallet offers $20 cash back for two tap‑to‑pay purchases",
+  "verdict": "HOLD",
+  "truth": 31,
+  "reasons": [
+   "truth score 31 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote what_to_do",
+   "editor: Included unsupported detail 'as little as $0.86 each' from Reddit user claim in what_to_do section."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fox News did not air a chyron saying “Stay On Your Planet!” about Voyager 2",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Snopes debunks AI‑fabricated video of Muslims chanting “Death to America” in Michigan mosque",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "NYT article on Christmas movies and white supremacy was fabricated",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: number 90 does not appear in any source"
+  ],
+  "owners": 1
+ }
+]
