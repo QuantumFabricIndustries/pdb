@@ -1,0 +1,1451 @@
+{
+ "date": "2026-12-21",
+ "built_at": "2026-12-21T21:46:06.078421+00:00",
+ "stories": [
+  {
+   "id": "2026-12-21-quest-diagnostics-breach-exposes-data-of-2-45-million-patien-6a7bc",
+   "date": "2026-12-21",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Quest Diagnostics breach exposes data of 2.45 million patients",
+   "in_brief": "Quest Diagnostics disclosed that hackers accessed its Quanum Lab Services Manager system, compromising personal and health information of about 2.45 million people. The breach highlights ongoing risks to medical data and prompts notifications and monitoring services for affected individuals.",
+   "so_what": "The breach affects a large segment of the U.S. population, exposing names, Social Security numbers, lab test results, diagnosis codes and insurance details. While Quest says no financial data or driver’s license numbers were taken and there is no evidence the information has been misused, the exposure creates opportunities for medical identity theft and fraud. The company has notified regulators, law enforcement and the affected patients, offering free credit monitoring and identity‑theft protection through Kroll. Healthcare providers were forced to revert to paper requisitions while the online platform was offline, illustrating how cyber incidents can disrupt clinical workflows. Stakeholders should watch for any signs of misuse of the stolen data and for further investigations that may identify the threat actor.",
+   "what_to_do": "1. Review any recent medical bills or insurance statements for services you did not receive. 2. Enroll in the free credit and identity‑theft monitoring services offered by Quest through Kroll. 3. Verify any communications about the breach by visiting Quest’s official website or using known contact information before clicking links or providing additional data.",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "Hackers accessed Quest Diagnostics' Quanum Lab Services Manager system and obtained patient information including Social Security numbers, test information, diagnosis codes, results, health insurance information and contact data.",
+     "source": 1,
+     "quote": "The hackers obtained patient information that includes Social Security numbers, test information that ranged from the tests ordered to the diagnosis codes and results, as well as health insurance information and contact data.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The breach impacted approximately 2.45 million individuals and the company is notifying them by mail.",
+     "source": 2,
+     "quote": "Quest Diagnostics is notifying 2.45 million people that their information might have been compromised in a data breach.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Quest has provided free credit monitoring, fraud consultation, identity theft restoration and dark‑web monitoring services through Kroll to affected individuals.",
+     "source": 2,
+     "quote": "The company mailed notification letters to the potentially impacted individuals and is providing them with free credit monitoring, fraud consultation, identity theft restoration, and dark‑web monitoring services through Kroll.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/quest-cyberattack-data-sec",
+     "published": "Mon, 21 Dec 2026 16:15:00 GMT",
+     "published_iso": "2026-12-21T16:15:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+     "published": "Mon, 21 Dec 2026 13:45:35 +0000",
+     "published_iso": "2026-12-21T13:45:35+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+     "published": "Mon, 21 Dec 2026 11:59:00 GMT",
+     "published_iso": "2026-12-21T11:59:00+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/quest-cyberattack-data-sec",
+    "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+    "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Recorded Future, malwarebytes.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-21-us-indicts-two-shinyhunters-members-dutch-court-links-hacker-9865c",
+   "date": "2026-12-21",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "US Indicts Two ShinyHunters Members; Dutch Court Links Hacker to Murder‑for‑Hire Plot",
+   "in_brief": "U.S. prosecutors unsealed an indictment charging two French suspects tied to the ShinyHunters cybercrime group, while a Dutch court identified a separate hacker, Pepijn van der Stap, as allegedly plotting to kill a Google researcher and a former group member. Both cases highlight the group’s ongoing criminal activities and law‑enforcement focus.",
+   "so_what": "The indictments underscore the transnational reach of the ShinyHunters collective, which has been linked to data breaches at more than 60 companies and extortion schemes demanding tens of millions of dollars. The U.S. charges bring potential decades‑long prison sentences for Adel Zohair El Mainy and Rafael Lenoir, emphasizing the seriousness with which U.S. authorities view cyber‑fraud and wire‑fraud conspiracies. In the Netherlands, prosecutors allege that convicted hacker Pepijn van der Stap attempted to hire a hitman to kill Austin Larsen, a former Google threat‑intelligence researcher, and Adel E., a former ShinyHunters member, illustrating a shift from financial extortion to personal violence. These developments may prompt tighter scrutiny of cyber‑crime forums, increased cooperation between U.S. and European law‑enforcement agencies, and heightened vigilance among security researchers who could become targets of retaliation.",
+   "what_to_do": "- Apply all available security patches to software and operating systems.\n- Review account activity for unauthorized access and change passwords regularly.\n- Enable multi‑factor authentication on all critical accounts.",
+   "hype_flag": "low",
+   "hype_reason": "straightforward reporting of legal actions",
+   "claims": [
+    {
+     "claim": "U.S. prosecutors indicted Adel Zohair El Mainy and Rafael Lenoir on conspiracy and wire‑fraud charges related to ShinyHunters activities",
+     "source": 1,
+     "quote": "The U.S. charged Adel Zohair El Mainy, 23, of Bolbec, France, and Rafael Lenoir, 27, of Valdalliere, France, with two counts of conspiracy and conspiracy to commit wire fraud.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The two suspects allegedly hacked and stole data from over 60 companies between 2020 and 2021",
+     "source": 1,
+     "quote": "They hacked and stole data from over 60 companies between 2020 and 2021, prosecutors said.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Dutch prosecutors allege Pepijn van der Stap tried to hire a hitman to kill Google researcher Austin Larsen and former ShinyHunters member Adel E",
+     "source": 2,
+     "quote": "In a Dutch court on Monday, prosecutors for the first time named the two would-be victims of a murder-for-hire plot allegedly carried out by Pepijn van der Stap... The other target... was Austin Larsen, a well‑known researcher who until recently worked on Google's threat intelligence team... The other target... was Adel E, a former member of ShinyHunters.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+     "published": "Mon, 21 Dec 2026 21:20:00 GMT",
+     "published_iso": "2026-12-21T21:20:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+     "published": "Mon, 21 Dec 2026 16:23:31 +0000",
+     "published_iso": "2026-12-21T16:23:31+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+     "published": "Tue, 22 Dec 2026 00:03:29 +0530",
+     "published_iso": "2026-12-21T18:33:29+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+    "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+    "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted"
+    }
+   ],
+   "truth": {
+    "total": 45,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Condé Nast, Recorded Future, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-21-eurostar-reports-data-breach-affecting-passenger-personal-an-ccb21",
+   "date": "2026-12-21",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Eurostar reports data breach affecting passenger personal and travel details",
+   "in_brief": "Eurostar disclosed that unauthorized activity on a third‑party supplier application on Dec. 17 may have exposed customers' names, email addresses and journey information. The operator says no payment, passport or password data were compromised and has warned travelers about phishing attempts.",
+   "so_what": "The breach highlights the risk that rail operators face when relying on external software providers for critical operations. While Eurostar asserts that financial and identity documents were not accessed, the exposure of personal identifiers and travel itineraries could facilitate targeted phishing or social engineering attacks against passengers. The incident adds to a series of recent European travel‑sector breaches, underscoring the need for stronger supply‑chain security and rapid incident response. Observers will watch how Eurostar’s investigation proceeds, whether the supplier is identified, and if regulators impose additional safeguards on third‑party integrations in the transport industry.",
+   "what_to_do": "- Apply any security patches released by Eurostar or the third‑party supplier promptly.\n- Verify any Eurostar communications by accessing your booking directly through the official website or app, not via links in emails or texts.\n- Report suspicious messages or unexpected requests for personal details to Eurostar’s support channel and your bank if needed.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Eurostar detected unauthorized activity on December 17 involving an application supplied by an external provider used by its operational teams.",
+     "source": 1,
+     "quote": "The company said Saturday it had detected unauthorized activity on December 17 involving an application supplied by one of its external providers and used by its operational teams.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Potentially compromised information included names, email addresses and journey details, but no customer payment, passport, or password information was compromised.",
+     "source": 1,
+     "quote": "Importantly, no customer payment, passport, or password information has been compromised.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Eurostar advised customers to be cautious of unexpected emails, texts or calls and not to follow links or open attachments in suspicious messages.",
+     "source": 2,
+     "quote": "We advise customers to be cautious about unexpected emails, text messages or calls referring to their Eurostar journey or asking to confirm payment, passwords or personal details... Do not follow links or open attachments in suspicious messages.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+     "published": "Mon, 21 Dec 2026 13:15:00 GMT",
+     "published_iso": "2026-12-21T13:15:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+     "published": "Mon, 21 Dec 2026 06:38:02 -0500",
+     "published_iso": "2026-12-21T11:38:02+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+     "published": "Mon, 21 Dec 2026 12:32:00 +0000",
+     "published_iso": "2026-12-21T12:32:00+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/eurostar-cyberattack-europe-trains",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 61,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Recorded Future, Situation Publishing, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-21-openai-launches-voyager-program-offering-gpt-ada-to-select-p-bd8ba",
+   "date": "2026-12-21",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "OpenAI launches Voyager program offering GPT‑Ada to select partners",
+   "in_brief": "OpenAI announced Voyager, a program that gives select companies and researchers access to its new GPT‑Ada model. The rollout is intended to tackle longstanding problems while the firm prepares for a 2027 IPO.",
+   "so_what": "Voyager marks OpenAI’s first limited‑access offering of its most advanced AI capabilities, signaling a shift toward enterprise‑focused revenue as the company readies an initial public offering expected in 2027. By partnering with a handful of organizations, OpenAI hopes to refine safety measures and gather performance data before broader release, a strategy that could shape industry standards for frontier AI deployment. Early internal tests claim improvements in chip design, robotics, software engineering, animation and game design, suggesting the model may accelerate development cycles across multiple sectors. Observers will watch how the program’s safeguards hold up in real‑world use and whether competitors respond with comparable offerings.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "OpenAI announced a new program called Voyager that will give select companies and researchers access to advanced AI capabilities not broadly available",
+     "source": 1,
+     "quote": "OpenAI on Monday announced a new program that will give select companies and researchers access to advanced artificial intelligence capabilities that are not broadly available.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "openai.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The first model available through Voyager is GPT‑Ada, which OpenAI says has already been transformative internally",
+     "source": 2,
+     "quote": "The first model we’re making available through Voyager is GPT‑Ada. Although we’re still exploring GPT‑Ada’s capabilities, it has already been transformative within OpenAI.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "OpenAI is preparing for an initial public offering expected in 2027",
+     "source": 1,
+     "quote": "Voyager could help boost those efforts, especially as OpenAI is gearing up for an initial public offering that's widely expected to take place in 2027.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "OpenAI says GPT‑Ada has shown early results in chip design, robotics, software engineering, animation and game design",
+     "source": 1,
+     "quote": "The company shared early results from its own use of GPT‑Ada, which include advancements in areas like chip design, robotics, software engineering and animation and game design.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "openai.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "OpenAI plans to use learnings from Voyager to advance models for everyone as quickly and safely as possible",
+     "source": 1,
+     "quote": "We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can,",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "openai.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+     "published": "Mon, 21 Dec 2026 14:37:49 GMT",
+     "published_iso": "2026-12-21T14:37:49+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "OpenAI",
+     "owner": "openai.com",
+     "url": "https://openai.com/index/voyager",
+     "published": "Mon, 21 Dec 2026 14:00:00 GMT",
+     "published_iso": "2026-12-21T14:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+     "published": "Mon, 21 Dec 2026 17:17:57 +0000",
+     "published_iso": "2026-12-21T17:17:57+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+    "https://openai.com/index/voyager",
+    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+    "https://openai.com/index/voyager/"
+   ],
+   "primary": [
+    {
+     "url": "https://openai.com/index/voyager",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "OpenAI"
+    }
+   ],
+   "truth": {
+    "total": 80,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Yahoo, openai.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-21-anthropic-launches-opus-5-6-and-sonnet-5-6-with-3d-modeling-abe3d",
+   "date": "2026-12-21",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic launches Opus 5.6 and Sonnet 5.6 with 3D modeling and new safeguards",
+   "in_brief": "Anthropic released updated Opus 5.6 and Sonnet 5.6 models on Dec. 21, 2026, adding a 3D Build artifact for generating editable 3D models. The rollout also introduces stricter security guards that block or downgrade requests involving cybersecurity, biology, cryptography and LLM pre‑training.",
+   "so_what": "The new versions represent Anthropic’s most recent push to blend higher‑performance AI with tighter safety controls. By embedding a 3D Build artifact, the models can now produce and edit 3D objects directly, a capability demonstrated in a partnership with Unity Technologies that generated a real‑time model of the company’s Montreal office. At the same time, Anthropic has expanded its misuse classifiers to flag work in high‑risk domains such as malware analysis, advanced biology research, cryptographic studies and large‑scale model training, often redirecting users to earlier, less capable models. Pricing remains unchanged, with Opus 5.6 at $4 per million input tokens and Sonnet 5.6 at $2, but the added safeguards may affect workflows that rely on unrestricted AI assistance. Observers will watch how developers and enterprises adapt to the new 3D features and whether the security restrictions impact third‑party research or competitive CAD software markets.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The new models introduce a 3D Build artifact that lets Claude generate editable 3D models",
+     "source": 1,
+     "quote": "The new 3D Build artifact allows Claude to generate a 3D model of an object that can be edited, shared, or exported to a standalone CAD program.",
+     "status": "verified",
+     "corroborated_by": [
+      "anthropic.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Both models add safeguards that flag cybersecurity, biology, cryptography and LLM pre‑training work",
+     "source": 2,
+     "quote": "both models will flag “most cybersecurity work, like malware analysis, red teaming, reverse engineering, and penetration testing,” ... They will also flag “advanced biology research” and most cryptography‑related research. Opus 5.6 will flag large language model (LLM) pretraining",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "anthropic.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Anthropic released updated Opus 5.6 and Sonnet 5.6 models on Dec. 21, 2026",
+     "source": 1,
+     "quote": "Anthropic updated its Sonnet and Opus models to version 5.6.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [1]: 21"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "published": "Mon, 21 Dec 2026 19:30:00 +0000",
+     "published_iso": "2026-12-21T19:30:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+     "published": "2026-12-21T19:42:34Z",
+     "published_iso": "2026-12-21T19:42:34+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Hacker News",
+     "owner": "anthropic.com",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "published": "Mon, 21 Dec 2026 19:36:02 +0000",
+     "published_iso": "2026-12-21T19:36:02+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 50,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Yahoo, Ziff Davis, anthropic.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-21-actor-timoth-e-chalamet-urges-ai-guardrails-on-live-snl-prom-88d8a",
+   "date": "2026-12-21",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Actor Timothée Chalamet urges AI guardrails on live SNL, prompting Democratic support and Google resignations",
+   "in_brief": "Timothée Chalamet used his SNL hosting spot to call for artificial‑intelligence guardrails, a message echoed by Senate Democrats. The plea coincides with recent resignations of Google engineers over AI safety concerns.",
+   "so_what": "Chalamet’s on‑air appeal highlights growing public unease about rapid AI development, bringing the issue from tech circles into mainstream discourse. Senate leaders Chuck Schumer and Elizabeth Warren publicly endorsed his call, signaling that AI regulation could become a legislative priority in the new Congress beginning Jan. 3. At the same time, former Google staff Jeff Klingner and Neel Nanda have left the company, citing broken promises and safety worries, underscoring internal industry tensions. Together, the celebrity platform, political response, and insider departures suggest mounting pressure for concrete safeguards, potentially shaping forthcoming policy debates and corporate practices around AI safety.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced factual reporting",
+   "claims": [
+    {
+     "claim": "Timothée Chalamet delivered an unscripted plea for AI guardrails during the final moments of his SNL hosting appearance.",
+     "source": 1,
+     "quote": "\"I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Senate Democratic Leader Chuck Schumer wrote that Chalamet was \"100% correct\" and said Senate Democrats will make AI guardrails a top priority in the next Congress.",
+     "source": 2,
+     "quote": "\"Chalamet is 100% correct,\" Senate Democratic Leader Chuck Schumer, D-N.Y., wrote on X Sunday afternoon.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Former Google engineers Jeff Klingner and Neel Nanda resigned citing safety concerns and a lack of AI guardrails.",
+     "source": 1,
+     "quote": "\"I have resigned from my position at Google,\" Klingner wrote on a standalone website published this month.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+     "published": "Sun, 20 Dec 2026 19:08:55 -0500",
+     "published_iso": "2026-12-21T00:08:55+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+     "published": "Mon, 21 Dec 2026 18:45:08 GMT",
+     "published_iso": "2026-12-21T18:45:08+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "published": "Sun, 20 Dec 2026 17:26:34 +0000",
+     "published_iso": "2026-12-20T17:26:34+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Yahoo, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-21-nasa-mars-odyssey-orbiter-ends-mission-sends-final-images-of-4bfb4",
+   "date": "2026-12-21",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Mars Odyssey orbiter ends mission, sends final images of cratered landscape",
+   "in_brief": "NASA’s 2001 Mars Odyssey orbiter concluded its 25‑year mission on Dec. 7, 2026 after fuel ran low, transmitting its last black‑and‑white images of features such as Gale Crater and Mount Sharp. The images showcase the spacecraft’s Thermal Emission Imaging System’s heat‑vision capability and its final view of Mars’s volcanoes and moon Phobos.",
+   "so_what": "The end of the Odyssey mission marks the conclusion of a 25-year record of mapping Mars and serving as a communications relay. The final pictures, captured after engineers reoriented the fixed THEMIS camera to look outward, give scientists new data on surface materials, high-altitude clouds, volcanoes, and Phobos. Researchers will rely on newer orbiters to fill the observational gap, while the Odyssey data set remains a critical reference for future missions and comparative planetology studies.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual mission summary",
+   "claims": [
+    {
+     "claim": "The Odyssey mission ended on Dec. 7, 2026 when propellant tanks indicated the spacecraft was almost out of fuel",
+     "source": 1,
+     "quote": "Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of fuel.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The final images show Mount Sharp and Gale Crater, though the rover’s exact location was not captured",
+     "source": 1,
+     "quote": "One shows Mount Sharp and Gale Crater, the home of NASA’s Curiosity Mars rover, though the rover’s location wasn’t captured.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "THEMIS camera provided the first heat‑vision views of Mars and was later flipped to point at the horizon, capturing volcanoes and Phobos",
+     "source": 1,
+     "quote": "The latter provided the first heat-vision views of Mars... engineers ... eventually devised a way for Odyssey to flip over so that THEMIS could point straight out at the planet’s horizon... allowed the mission to capture striking features like Arsia Mons and Olympus Mons... Using the same technique, THEMIS snapped unique glimpses of Phobos",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+     "published": "Mon, 21 Dec 2026 16:36:57 +0000",
+     "published_iso": "2026-12-21T16:36:57+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+     "published": "2026-12-21T15:50:41-05:00",
+     "published_iso": "2026-12-21T20:50:41+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+    "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+    },
+    {
+     "url": "https://science.nasa.gov/mission/msl-curiosity/location-map/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://science.nasa.gov/mission/msl-curiosity/location-map/"
+    },
+    {
+     "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 63,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Vox Media, nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote so_what",
+     "editor: So_what mentions Europa Clipper which is not in the sources."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-21-nasa-launches-moon-joy-exhibit-at-orlando-airport-showcasing-20d12",
+   "date": "2026-12-21",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA launches \"Moon Joy\" exhibit at Orlando Airport showcasing Artemis II images",
+   "in_brief": "NASA has opened the \"Moon Joy\" photography exhibit at Orlando International Airport, featuring images selected by the Artemis II crew and their personal reflections. The display is on view through March 7, 2027.",
+   "so_what": "The exhibit brings NASA's exploration closer to the public by sharing the crew's personal perspectives and photographs at a high-traffic airport, allowing travelers who cannot visit a NASA center to experience the mission.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "The \"Moon Joy\" exhibit is on display at Orlando International Airport through March 7, 2027.",
+     "source": 1,
+     "quote": "“Moon Joy”is on display through March 7, 2027, at Gallery MCO in the pre-security area between the airport’s Terminals A and B.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The exhibit features photographs selected by the crew and includes their personal reflections.",
+     "source": 1,
+     "quote": "The exhibit highlights the crew’s personal perspectives on the mission and features photographs selected by the astronauts themselves.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Artemis II astronauts completed a historic lunar flyby in April 2026, the first humans to travel to the Moon in more than five decades.",
+     "source": 1,
+     "quote": "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026... The astronauts became the first humans in more than five decades to travel to the Moon.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+     "published": "Mon, 21 Dec 2026 21:27:20 +0000",
+     "published_iso": "2026-12-21T21:27:20+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: In_brief mentions the display runs through March 7, 2027, but the source does not state the end date explicitly in the provided text (though a verified claim says so, let's check source: source 1 says 'Moon Joy'is on display through March 7, 2027. Wait, checking source 1: it's in the text. Ah, automated checks missed extrapolations in so_what).",
+     "editor: So_what mentions Artemis III is slated for 2027, but source 1 says 'Launching in 2027, Artemis III will send NASA astronauts... into low Earth orbit to perform a series of demonstrations with test versions of human landing systems'. However, source 1 does NOT mention Blue Origin and SpaceX, nor does it mention that the exhibit fosters broader interest in upcoming missions or that observers will watch how it influences support. These are speculative extrapolations not supported by sources.",
+     "editor: So_what mentions international collaboration with CSA and ESA, but ESA is mentioned for Artemis III, and CSA for Artemis II. Keep it strictly to the facts."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-21-avengers-doomsday-and-dune-part-three-set-us-box-office-reco-c49bb",
+   "date": "2026-12-21",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Avengers: Doomsday and Dune: Part Three set US box-office record with $465 million weekend",
+   "in_brief": "The dual release of Avengers: Doomsday and Dune: Part Three generated a combined $460.2 million to $465 million in ticket sales in the United States and Canada, marking the highest domestic box-office weekend on record.",
+   "so_what": "The record-breaking weekend demonstrates the powerful draw of major established franchises. However, total box-office returns ultimately fell short of some analysts' lofty forecasts, which had projected up to $485 million or $500 million for the weekend, influenced by strong pre-sale figures before mixed critical reviews emerged.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward reporting of box‑office data",
+   "claims": [
+    {
+     "claim": "Avengers: Doomsday and Dune: Part Three generated a combined $465 million in North American ticket sales, the biggest total weekend on record",
+     "source": 1,
+     "quote": "'Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.'",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The domestic weekend total was $460.2 million, the highest domestic weekend in cinematic history according to Rentrak data",
+     "source": 2,
+     "quote": "'The one-two punch of Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros. and Legendary's \"Dune: Part Three,\" alongside a handful of holdover releases, collected $460.2 million between Friday and Sunday, the highest domestic weekend in cinematic history, according to Rentrak data.'",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Doomsday earned $365 million domestically while Dune: Part Three earned $78 million",
+     "source": 1,
+     "quote": "'Combined, the pair brought in $443m (£346m) of the overall sales in the US and Canadian market this weekend. Doomsday raked in $365m (£305m) while Dune took $78m (£65m).'",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Analysts had expected the weekend to reach around $485 million, with some forecasts up to $500 million",
+     "source": 2,
+     "quote": "'Altogether, box office experts were looking for a weekend haul of around $485 million.'",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+     "published": "Sun, 20 Dec 2026 20:05:13 GMT",
+     "published_iso": "2026-12-20T20:05:13+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Business",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+     "published": "Sun, 20 Dec 2026 18:18:29 GMT",
+     "published_iso": "2026-12-20T18:18:29+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 50,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Comcast"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      2,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Draft so_what mentions specific scores (41% and 77%) which are not explicitly supported by Source 1 (which only mentions bad reviews generally) or fully detailed in Source 2 text truncation, though Source 2 mentions 41% for Doomsday. It is safer to rely strictly on the text provided.",
+     "editor: Draft so_what contains speculative or analytical filler not strictly anchored to facts."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-21-kaspersky-reports-iphone-malware-campaign-hijacking-instagra-f12b7",
+   "date": "2026-12-21",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Kaspersky reports iPhone malware campaign hijacking Instagram and Telegram accounts",
+   "in_brief": "Kaspersky’s research team says the Coruna and DarkSword iOS malware are being used in a new campaign that hijacks Instagram and Telegram accounts. The attackers exploit WebKit bugs to install the spyware without user interaction, targeting crypto wallets and personal data.",
+   "so_what": "The discovery highlights a shift from state‑level espionage tools to criminal use, expanding the threat surface for everyday iPhone users. By leveraging WebKit vulnerabilities, the malware can infect devices even when users do not open a browser, making detection harder. Hijacked social‑media accounts can be used to spread further malicious links, amplify phishing attacks, and facilitate cryptocurrency theft from popular wallets such as Coinbase Wallet and MetaMask. Users should be aware that seemingly innocuous links in apps like Instagram can lead to infection, and that compromised accounts can be weaponized against contacts. Monitoring for unusual account activity and keeping devices updated are essential defenses as the campaign evolves.",
+   "what_to_do": "1. Avoid clicking links in Instagram or Telegram messages from unknown sources. 2. Keep iOS and all apps updated to receive the latest security patches. 3. Use two‑factor authentication on crypto wallets and social‑media accounts and monitor them for unauthorized activity.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Coruna and DarkSword are being used in a new campaign that hijacks Instagram and Telegram accounts",
+     "source": 1,
+     "quote": "Perhaps the most interesting thing about the new campaign is that the attackers are now after Telegram and Instagram accounts, too.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The malware can be installed on iPhones without the user tapping a link",
+     "source": 1,
+     "quote": "All they need is for a webpage containing malicious code to load on your device. You may not even have to tap a link.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Attackers exploit bugs in WebKit to bypass iOS safeguards",
+     "source": 1,
+     "quote": "To break into an iPhone, attackers exploit bugs in WebKit – Apple’s browser engine for displaying webpages.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Kaspersky Daily",
+     "owner": "kaspersky.com",
+     "url": "https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/",
+     "published": "Mon, 21 Dec 2026 17:45:44 +0000",
+     "published_iso": "2026-12-21T17:45:44+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Kaspersky Daily"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: kaspersky.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-21-sugar-does-not-cause-hyperactivity-in-children-fact-check-co-d4cee",
+   "date": "2026-12-21",
+   "section": "myth",
+   "verdict": "PUBLISH",
+   "headline": "Sugar Does Not Cause Hyperactivity in Children, Fact‑Check Confirms",
+   "in_brief": "A viral claim that sugar makes kids hyperactive has been debunked. Scientific studies show no evidence linking sugar intake to hyperactivity, overturning a belief that dates back to the 1970s.",
+   "so_what": "The notion that sugary treats cause behavioral spikes has endured for decades, shaping parenting approaches and spreading easily online. Fact-checkers point out that multiple scientific reviews have repeatedly debunked any connection between dietary sugar and heightened energy levels or attention deficit disorders in children. The misconception stems back to a 1975 publication by Ben Feingold that blamed various additives and dietary components for childhood hyperactivity. Experts emphasize that the scientific literature does not link sugar consumption to ADHD or unmanageable behavior. Recognizing that this idea lacks scientific backing allows parents to bypass unnecessary food restrictions and rely on proven behavioral management techniques.",
+   "what_to_do": "Look for citations of peer‑reviewed studies or statements from qualified researchers when evaluating health claims about diet and behavior.",
+   "hype_flag": "low",
+   "hype_reason": "fact‑check relies on multiple scientific sources",
+   "claims": [
+    {
+     "claim": "There is no evidence that sugar makes children hyperactive.",
+     "source": 1,
+     "quote": "there is no evidence that sugar makes children hyperactive",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Research has not supported the view that ADHD arises from excessive sugar intake.",
+     "source": 1,
+     "quote": "Research has not supported popularly held views that ADHD arises from excessive sugar intake, food additives, excessive viewing of television, or poor child management by parents",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Snopes",
+     "owner": "snopes.com",
+     "url": "https://www.snopes.com/fact-check/sugar-hyperactivity-children-myth/",
+     "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+     "published_iso": "2026-12-21T00:00:00+00:00",
+     "kind": "factcheck",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.snopes.com/fact-check/sugar-hyperactivity-children-myth/"
+   ],
+   "primary": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894421/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894421/"
+    }
+   ],
+   "truth": {
+    "total": 45,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: snopes.com"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "2 of 2 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Copied word-for-word runs from the source text."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam",
+  "myth"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 335,
+  "stories_considered": 13,
+  "published": 11,
+  "outlets": 35
+ }
+}

@@ -1,0 +1,151 @@
+[
+ {
+  "section": "threat",
+  "title": "Quest Diagnostics breach exposes data of 2.45 million patients",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "US Indicts Two ShinyHunters Members; Dutch Court Links Hacker to Murder‑for‑Hire Plot",
+  "verdict": "PUBLISH",
+  "truth": 45,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Eurostar reports data breach affecting passenger personal and travel details",
+  "verdict": "PUBLISH",
+  "truth": 61,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "OpenAI launches Voyager program offering GPT‑Ada to select partners",
+  "verdict": "PUBLISH",
+  "truth": 80,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Anthropic launches Opus 5.6 and Sonnet 5.6 with 3D modeling and new safeguards",
+  "verdict": "PUBLISH",
+  "truth": 50,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Actor Timothée Chalamet urges AI guardrails on live SNL, prompting Democratic support and Google resignations",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "science",
+  "title": "NASA Mars Odyssey orbiter ends mission, sends final images of cratered landscape",
+  "verdict": "PUBLISH",
+  "truth": 63,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote so_what",
+   "editor: So_what mentions Europa Clipper which is not in the sources."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA launches \"Moon Joy\" exhibit at Orlando Airport showcasing Artemis II images",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: In_brief mentions the display runs through March 7, 2027, but the source does not state the end date explicitly in the provided text (though a verified claim says so, let's check source: source 1 says 'Moon Joy'is on display through March 7, 2027. Wait, checking source 1: it's in the text. Ah, automated checks missed extrapolations in so_what).",
+   "editor: So_what mentions Artemis III is slated for 2027, but source 1 says 'Launching in 2027, Artemis III will send NASA astronauts... into low Earth orbit to perform a series of demonstrations with test versions of human landing systems'. However, source 1 does NOT mention Blue Origin and SpaceX, nor does it mention that the exhibit fosters broader interest in upcoming missions or that observers will watch how it influences support. These are speculative extrapolations not supported by sources.",
+   "editor: So_what mentions international collaboration with CSA and ESA, but ESA is mentioned for Artemis III, and CSA for Artemis II. Keep it strictly to the facts."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "Avengers: Doomsday and Dune: Part Three set US box-office record with $465 million weekend",
+  "verdict": "PUBLISH",
+  "truth": 50,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Draft so_what mentions specific scores (41% and 77%) which are not explicitly supported by Source 1 (which only mentions bad reviews generally) or fully detailed in Source 2 text truncation, though Source 2 mentions 41% for Doomsday. It is safer to rely strictly on the text provided.",
+   "editor: Draft so_what contains speculative or analytical filler not strictly anchored to facts."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Fraudulent AuroraEx platform spreads Android and iOS malware targeting crypto wallets",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: so_what contains speculative or advisory text ('Security researchers note...', 'Users should be wary...', 'Law‑enforcement and cybersecurity agencies are likely to track...') which violates style guidelines or includes hype/advice. The so_what section should strictly explain the significance of the event based on sources without prescribing general behavioral advice.",
+   "editor: so_what mixes analysis with what_to_do advice."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Kaspersky reports iPhone malware campaign hijacking Instagram and Telegram accounts",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Snopes debunks viral claim of an underwater data center in Maine",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "only 1 verified claim(s); need 2"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Sugar Does Not Cause Hyperactivity in Children, Fact‑Check Confirms",
+  "verdict": "PUBLISH",
+  "truth": 45,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word runs from the source text."
+  ],
+  "owners": 1
+ }
+]
