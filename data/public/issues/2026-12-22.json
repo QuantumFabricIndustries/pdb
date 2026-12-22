@@ -1,0 +1,1391 @@
+{
+ "date": "2026-12-22",
+ "built_at": "2026-12-22T19:59:52.948995+00:00",
+ "stories": [
+  {
+   "id": "2026-12-22-two-french-nationals-charged-in-shinyhunters-data-theft-and-83a4b",
+   "date": "2026-12-22",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Two French Nationals Charged in ShinyHunters Data Theft and Extortion Scheme",
+   "in_brief": "The U.S. Department of Justice unsealed an indictment accusing Adel Zohair El Mainy and Rafael Lenoir of hacking over 60 companies and running the BreachForums cybercrime forum. The charges highlight a multi‑year extortion operation that targeted victims from 2020 through 2025.",
+   "so_what": "The indictment reveals that the two French suspects were central to ShinyHunters, a group that stole data from more than 60 organizations between 2020 and 2021 and then demanded ransom payments, allegedly extracting over $30 million and receiving about $6.9 million. By operating BreachForums, they facilitated the sale of stolen credentials and databases to other criminals, amplifying the impact of the breaches. Law‑enforcement cooperation between the United States and France led to their arrests in 2025, underscoring the growing international effort to disrupt cybercrime infrastructure. Organizations should review any exposure of data that may have been compromised during that period and monitor dark‑web marketplaces for leaked information. Future monitoring will focus on whether additional ShinyHunters affiliates are identified and how the shutdown of BreachForums affects the broader cybercrime ecosystem.",
+   "what_to_do": "1. Verify that all software and systems are patched to the latest versions. 2. Conduct a credential‑reuse audit and enforce multi‑factor authentication. 3. Monitor dark‑web forums for any leaked data belonging to your organization.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "El Mainy and Lenoir participated in hacking over 60 companies between 2020 and 2021.",
+     "source": 2,
+     "quote": "Allegedly, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir participated in a scheme between 2020 and 2021 “to hack and steal data from over 60 companies, including many American companies.”",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "krebsonsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "They operated the BreachForums cybercrime forum from 2023 to 2025, which had more than 292,000 members.",
+     "source": 3,
+     "quote": "The defendants also helped establish BreachForums v2 in June 2023, which reached more than 292,000 members by March 2025, allowing them to buy and sell stolen databases and credentials, offer hacking services, and trade malware and hacking tools.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "El Mainy extorted at least 30 victims between 2023 and 2025, demanding over $30 million and receiving about $6.9 million.",
+     "source": 4,
+     "quote": "El Mainy has also been charged with two counts of aggravated identity theft and five counts of wire fraud. El Mainy is said to have extorted at least 30 hacking victims between 2023 and 2025, demanding more than $30 million. He was allegedly paid over $6.9 million.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Krebs on Security",
+     "owner": "krebsonsecurity.com",
+     "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+     "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+     "published_iso": "2026-12-21T23:05:56+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+     "published": "Tue, 22 Dec 2026 19:55:05 +0000",
+     "published_iso": "2026-12-22T19:55:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+     "published": "Tue, 22 Dec 2026 04:01:11 -0500",
+     "published_iso": "2026-12-22T09:01:11+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+     "published": "Tue, 22 Dec 2026 13:03:08 +0530",
+     "published_iso": "2026-12-22T07:33:08+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+    "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/sites/default/files/2026-12/shinyhunters_indictment_0.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/sites/default/files/2026-12/shinyhunters_indictment_0.pdf"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Condé Nast, bleepingcomputer.com, krebsonsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-21-us-indicts-two-shinyhunters-members-dutch-court-links-hacker-9865c",
+    "date": "2026-12-21",
+    "label": "Developing",
+    "score": 45
+   }
+  },
+  {
+   "id": "2026-12-22-apple-releases-ios-ipados-27-3-1-update-to-patch-mobilebacku-3d553",
+   "date": "2026-12-22",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Apple releases iOS/iPadOS 27.3.1 update to patch MobileBackup zero‑day (CVE‑2026‑145459)",
+   "in_brief": "Apple issued iOS 27.3.1, iPadOS 27.3.1 and related updates that fix a high‑severity zero‑day flaw in the MobileBackup component. The vulnerability, a SQL‑injection issue, was reported as having been exploited in targeted attacks against specific individuals.",
+   "so_what": "The MobileBackup flaw (CVE‑2026‑145459) allowed a maliciously crafted SQLite database to trigger arbitrary code execution during backup processing, potentially letting attackers read, modify, or execute code on iPhone and iPad devices. Apple disclosed that the issue may have been used in \"extremely sophisticated\" attacks on targeted users of iOS versions prior to 27.3, underscoring the risk to high‑profile individuals and the broader user base. The patch, included in iOS 27.3.1 and iPadOS 27.3.1, restricts the folders where SQLite databases are processed, mitigating the exploit. The update also addresses related bugs in WebKit and BoringSSL, but the primary concern remains the MobileBackup zero‑day. Users and administrators should apply the update promptly to close the attack surface and monitor for any anomalous backup activity that could indicate exploitation attempts.",
+   "what_to_do": "1. Install iOS 27.3.1 or iPadOS 27.3.1 (or later) via Settings → General → Software Update. 2. Verify the device is running iOS 27.3.1 or later after installation. 3. Review recent backups for unexpected files and consider re‑creating a clean backup after updating.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Apple released iOS 27.3.1 and iPadOS 27.3.1 to patch a zero‑day vulnerability in MobileBackup (CVE‑2026‑145459).",
+     "source": 1,
+     "quote": "Apple addressed this security issue in iOS 27.3.1 and iPadOS 27.3.1 to prevent exploitation.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis",
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The vulnerability can lead to arbitrary code execution when a malicious SQLite database is processed.",
+     "source": 2,
+     "quote": "Its exploitation can lead to arbitrary code execution when a malicious SQLite database is processed.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Apple said it was aware the flaw may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS versions before 27.3.",
+     "source": 4,
+     "quote": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis",
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+     "published": "Tue, 22 Dec 2026 05:05:05 -0500",
+     "published_iso": "2026-12-22T10:05:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+     "published": "Tue, 22 Dec 2026 07:06:58 +0000",
+     "published_iso": "2026-12-22T07:06:58+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+     "published": "Tue, 22 Dec 2026 13:18:08 +0100",
+     "published_iso": "2026-12-22T12:18:08+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+     "published_iso": "2026-12-22T02:39:40+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 5,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+     "published": "2026-12-22T14:59:22Z",
+     "published_iso": "2026-12-22T14:59:22+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+     "url": "https://cwe.mitre.org/data/definitions/89.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://cwe.mitre.org/data/definitions/89.html"
+    }
+   ],
+   "truth": {
+    "total": 97,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Situation Publishing, Ziff Davis, bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-22-ivanti-suspends-all-itsm-cloud-services-after-ai-assisted-cr-26d0d",
+   "date": "2026-12-22",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Ivanti suspends all ITSM cloud services after AI‑assisted credential theft",
+   "in_brief": "Ivanti took its IT Service Management cloud offline on Dec 21 after an AI‑driven attack that stole integration credentials and accessed Microsoft Entra ID tenants. The move aims to contain the breach and protect customer data.",
+   "so_what": "The shutdown highlights how AI tools can amplify credential‑theft attacks, allowing threat actors to bypass user authentication and move laterally into cloud services. Ivanti reports only a handful of customers may have been impacted, but the breach underscores the risk of compromised service‑principal secrets in SaaS integrations. Organizations using Ivanti ITSM should review and rotate integration secrets, monitor Entra ID and Microsoft Graph logs for anomalous activity, and follow Ivanti's guidance to disable Anonymous User functionality. Continued monitoring of IoCs and updates from Ivanti and security partners will be critical as the investigation proceeds.",
+   "what_to_do": "1. Rotate all integration secrets and service‑principal credentials used with Ivany ITSM. 2. Review Entra ID and Microsoft Graph logs for suspicious sign‑ins or data queries. 3. Disable Anonymous User functionality in the ITSM environment until restoration.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Ivanti suspended all ITSM cloud environments on December 21 to contain the AI‑driven attack.",
+     "source": 1,
+     "quote": "prompting the company to take all ITSM cloud landscapes offline on December 21.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Attackers used stolen client secrets to authenticate to Microsoft Entra ID tenants and search victim mailboxes.",
+     "source": 1,
+     "quote": "Ivanti customers have also reported that threat actors used stolen client secrets to authenticate to Microsoft Entra ID tenants, search victims' mailboxes, and establish persistence.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The campaign began on December 17 and was initially limited to the Washington (WAZ) data‑center region.",
+     "source": 2,
+     "quote": "The attack started on December 17 and was initially limited to the WAZ environment.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "published": "Tue, 22 Dec 2026 06:11:31 -0500",
+     "published_iso": "2026-12-22T11:11:31+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+     "published": "Tue, 22 Dec 2026 09:44:41 +0000",
+     "published_iso": "2026-12-22T09:44:41+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+     "published": "Tue, 22 Dec 2026 12:26:00 +0100",
+     "published_iso": "2026-12-22T11:26:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "published": "Tue, 22 Dec 2026 00:23:31 +0530",
+     "published_iso": "2026-12-21T18:53:31+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+    "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Situation Publishing, bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-22-nintendo-releases-first-trailer-for-live-action-legend-of-ze-aaba3",
+   "date": "2026-12-22",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Nintendo releases first trailer for live-action Legend of Zelda film",
+   "in_brief": "Nintendo unveiled the initial trailer for its live-action Legend of Zelda movie. The film, directed by Wes Ball and starring Benjamin Evan Ainsworth as Link, is slated for theatrical release on April 30, 2027.",
+   "so_what": "The trailer marks the first visual confirmation of Nintendo’s long‑awaited adaptation of its flagship franchise, confirming key creative personnel and casting choices that have been speculated for years. Director Wes Ball, known for The Maze Runner series, will helm the project, while Shigeru Miyamoto, the series creator, serves as producer and has indicated the film is in its final editing stages. The cast includes Bo Bragason as Princess Zelda, Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Sam Neill as King Rhoam, and Simon Helberg as merchant Beedle. The release aligns with the franchise’s 40th anniversary and follows Nintendo’s broader push into multimedia, including theme parks and animated films, suggesting a strategic expansion beyond gaming. Watch for further promotional material and potential release‑date adjustments as post‑production progresses.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual announcement",
+   "claims": [
+    {
+     "claim": "The film is scheduled to open in theaters on April 30, 2027.",
+     "source": 1,
+     "quote": "Legend of Zelda hits theaters on April 30, 2027.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Wes Ball is directing the movie and Shigeru Miyamoto is producing, with the film in final editing stages.",
+     "source": 2,
+     "quote": "Wes Ball — best‑known for the most recent Planet of the Apes film — will be the director...Miyamoto said the film is in the “final editing stages.”",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The main cast includes Benjamin Evan Ainsworth as Link, Bo Bragason as Zelda, and Uli Latukefu as Ganondorf.",
+     "source": 1,
+     "quote": "Link (Benjamin Evan Ainsworth), Zelda (Bo Bragason), and Ganondorf (Uli Latukefu).",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Nintendo released the first trailer for the live-action Legend of Zelda film on Dec. 22, 2026.",
+     "source": 1,
+     "quote": "Live-action Legend of Zelda gets first trailer...the official trailer dropped this morning.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [1]: 22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+     "published": "Tue, 22 Dec 2026 19:30:18 +0000",
+     "published_iso": "2026-12-22T19:30:18+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+     "published": "2026-12-22T09:09:36-05:00",
+     "published_iso": "2026-12-22T14:09:36+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+     "published": "Tue, 22 Dec 2026 14:28:16 +0000",
+     "published_iso": "2026-12-22T14:28:16+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+    "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+    "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 52,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Condé Nast, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      19,
+      25,
+      "3 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      5,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote in_brief",
+     "editor: Included specific date 'Dec. 22, 2026' which is not supported by sources."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-22-spacex-catches-super-heavy-booster-on-test-flight-after-movi-f014c",
+   "date": "2026-12-22",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "SpaceX catches Super Heavy booster on test flight after moving it to launch pad",
+   "in_brief": "SpaceX moved its Super Heavy booster to Kennedy Space Center’s launch pad on Dec. 17 and on Dec. 21 successfully caught the booster during the Flight 16 test. The recovery is a step toward reusing both booster and Starship for future missions.",
+   "so_what": "Recovering the Super Heavy booster is central to SpaceX’s plan to make its Starship launch system fully reusable, which could lower the cost of access to space. The booster’s arrival at Launch Complex 39A was part of preparations for the first Starship launch from Kennedy, a vehicle that will support NASA’s Artemis program, including low‑Earth‑orbit demonstrations and future lunar landings. Successful double‑catch attempts would demonstrate the ability to retrieve both stages, a capability that could accelerate the rollout of Starlink V3 satellites and other payloads. Observers will watch upcoming test flights for further booster recoveries and any adjustments to boost‑back propellant reserves that SpaceX announced after Flight 15’s splash‑down failure.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "SpaceX moved its Super Heavy booster to Launch Complex 39A for pre‑launch testing on Dec. 17, 2026.",
+     "source": 1,
+     "quote": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "SpaceX successfully caught the Super Heavy booster during the Flight 16 test on Dec. 21, 2026.",
+     "source": 3,
+     "quote": "SpaceX has successfully caught the Super Heavy booster it used to launch the Starship vehicle for its 16th test flight.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Starship vehicle deployed 24 Starlink V3 satellites adding 1 Terabit of capacity during the same flight.",
+     "source": 3,
+     "quote": "For this flight, SpaceX was able to recover the booster while Starship flew higher to deploy 24 Starlink V3 satellites that add 1 Terabit of capacity to the internet constellation.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+     "published": "Mon, 21 Dec 2026 19:56:24 +0000",
+     "published_iso": "2026-12-21T19:56:24+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+     "published": "Tue, 22 Dec 2026 12:02:00 +0000",
+     "published_iso": "2026-12-22T12:02:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+     "published": "Tue, 22 Dec 2026 02:11:05 +0000",
+     "published_iso": "2026-12-22T02:11:05+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+    "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+    "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 83,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, Yahoo, nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-22-anthropic-s-rattle-language-largely-derived-from-existing-op-360e2",
+   "date": "2026-12-22",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic's Rattle language largely derived from existing open‑source code, audit shows",
+   "in_brief": "Anthropic released its Rattle programming language on Dec 17, 2026, and an independent audit found most of its code reuses open‑source projects. The analysis indicates only a small fraction is genuinely new code.",
+   "so_what": "The audit of Rattle, Anthropic’s newly released systems language, reveals that roughly 70% of its 13.28 million lines are translations, ports, or re‑implementations of over 200 open‑source projects, while about 5.8% (≈773 k lines) constitute original code and proofs. This challenges claims that the language is a wholly novel creation and highlights the extent to which frontier AI development builds on existing software ecosystems. Stakeholders in AI research, open‑source communities, and intellectual‑property policy will be watching how such reuse is disclosed and licensed, especially given the Apache‑2.0 license applied to the repository. Future scrutiny may focus on transparency of AI‑generated code contributions and the legal treatment of reproduced constants and specifications.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual audit reporting",
+   "claims": [
+    {
+     "claim": "Anthropic released 13.28 million lines of a new programming language called Rattle on Dec 17, 2026",
+     "source": 2,
+     "quote": "On December 17, 2026, Anthropic released 13.28M lines of a new programming language called Rattle.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "An audit found that 70.3% of Rattle’s code translates, ports, or re‑implements open‑source projects",
+     "source": 2,
+     "quote": "70.3% (9.33M lines) translates, ports, or re‑implements 204+ open‑source projects and Coq/Lean specs",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Only about 5.8% of the Rattle codebase is genuinely net‑new code and proofs",
+     "source": 2,
+     "quote": "only 5.8% (~773k lines) of genuinely net‑new code and proofs",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+     "published": "Mon, 21 Dec 2026 22:07:38 +0000",
+     "published_iso": "2026-12-21T22:07:38+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "garygitton.com",
+     "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+     "published": "Tue, 22 Dec 2026 17:56:45 +0000",
+     "published_iso": "2026-12-22T17:56:45+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+    "https://www.garygitton.com/notes/rattle-lineage-audit"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Situation Publishing, garygitton.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-22-nasa-releases-first-roman-space-telescope-image-of-large-mag-22d78",
+   "date": "2026-12-22",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA releases first Roman Space Telescope image of Large Magellanic Cloud",
+   "in_brief": "NASA’s Nancy Grace Roman Space Telescope captured a new ultra‑high‑definition image of the Large Magellanic Cloud, released in December 2026. The image showcases the galaxy’s extent, which spans twice the height and ten times the width of the full moon.",
+   "so_what": "The release showcases the capabilities of NASA’s Nancy Grace Roman Space Telescope. The accompanying \"Space Out\" series on NASA+ provides the public with a way to view ultra high-definition space imagery combined with calm music.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual release",
+   "claims": [
+    {
+     "claim": "The image was captured by NASA’s Nancy Grace Roman Space Telescope and released in December 2026.",
+     "source": 1,
+     "quote": "Space Out in the Large Magellanic Cloud. NASA, STScI, Caltech/IPAC; Image Processing: ... The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Large Magellanic Cloud spans a sky area twice as tall and ten times wider than the full moon.",
+     "source": 1,
+     "quote": "The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The image is part of NASA’s “Space Out” series, available free on NASA+ with music.",
+     "source": 1,
+     "quote": "Take a relaxing trip through Roman’s first images in NASA’s Space Out – free on NASA+. Space Out combines ultra high-definition images of space and Earth with calm music.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+     "published": "Tue, 22 Dec 2026 15:57:10 +0000",
+     "published_iso": "2026-12-22T15:57:10+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: so_what field contains extrapolation and unverified claims (dark energy, exoplanets, satellite galaxy formation models, future releases) not present in the provided source text."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-17-nasa-roman-space-telescope-to-release-first-images-and-demon-948fa",
+    "date": "2026-12-17",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-22-nasa-apod-shows-gaia-tracked-motion-of-thousands-of-stars-8879e",
+   "date": "2026-12-22",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA APOD Shows Gaia‑Tracked Motion of Thousands of Stars",
+   "in_brief": "NASA’s Astronomy Picture of the Day released a video of 8,000 stars moving between 2014 and 2020, based on data from ESA’s Gaia mission. The clip illustrates proper motion and parallax, the two effects that cause stars to appear to dance across the sky.",
+   "so_what": "The visualisation highlights how stars shift due to their true paths through the Milky Way and orbital geometry. By amplifying the tiny motions 100,000 times, the video makes these stellar shifts perceptible, demonstrating the application of long-term astrometric survey data.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual presentation",
+   "claims": [
+    {
+     "claim": "Gaia’s mission tracked the sky positions of billions of objects over an 11‑year mission",
+     "source": 1,
+     "quote": "ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The video shows motion of 8,000 randomly selected stars from 2014 to 2020",
+     "source": 1,
+     "quote": "Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Proper motion and parallax are the two factors that determine a star’s apparent dance across the sky",
+     "source": 1,
+     "quote": "Two things determine their dance across the sky: 1) proper motion ... and 2) parallax ...",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The actual motion is tiny and has been amplified 100,000 times for the video",
+     "source": 1,
+     "quote": "The actual motion of these stars is tiny ... and has been amplified over 100,000 times for this video.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+     "published": "Tue, 22 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-22T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.esa.int/missions/about-us/directorates/science/gaia",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.esa.int/missions/about-us/directorates/science/gaia"
+    },
+    {
+     "url": "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-sees-and-hears-stars-dancing-across-the-sky",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-sees-and-hears-stars-dancing-across-the-sky"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: so_what field includes speculation and forward-looking commentary not supported by the source text"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-22-spacex-shares-deposited-into-millions-of-trump-accounts-for-a9462",
+   "date": "2026-12-22",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "SpaceX shares deposited into millions of Trump Accounts for children",
+   "in_brief": "SpaceX donated one share of its stock to each active Trump Account and CEO Elon Musk matched the gift, depositing shares into more than 9 million accounts. The Treasury’s temporary rules permit such stock donations to be held for up to five years or until the child turns 17, expanding philanthropic giving to youth investors.",
+   "so_what": "The mass donation of SpaceX stock marks the first large‑scale contribution of individual company shares to the newly created Trump Accounts, a tax‑advantaged vehicle for children under 18. By seeding accounts with a high‑growth, volatile asset, donors can avoid capital‑gains tax on appreciated shares while potentially tying children’s future wealth to a single company’s performance. Treasury officials say the program has already attracted over $13 billion in contributions, but critics note that the original legislation intended accounts to hold diversified index funds, not individual stocks. Observers will watch how regulators enforce the five‑year holding rule and whether additional donors follow SpaceX’s example, which could shape the balance between philanthropic intent and investment risk for young Americans.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "SpaceX donated one share per Trump Account and Elon Musk matched the gift",
+     "source": 2,
+     "quote": "All Trump Account holders will receive a SpaceX share directly from the company and a share personally matched by CEO Elon Musk.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "More than 9 million Trump Accounts have received the shares, with total deposits since July reaching $13 billion",
+     "source": 1,
+     "quote": "Two shares of SpaceX, together worth about $300 (£225), have been deposited into more than 9 million Trump Accounts for children... SpaceX donated one share per account, while its CEO Elon Musk matched the gift, bringing total deposits since July to $13bn, according to the Trump administration.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Treasury regulations allow donated stock to be held until the earlier of five years or Dec. 31 of the year the child turns 17",
+     "source": 2,
+     "quote": "Shares of donated stock must be held until the earlier of five years or Dec. 31 of the year the child turns 17.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 03:30:59 GMT",
+     "published_iso": "2026-12-22T03:30:59+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+     "published": "Tue, 22 Dec 2026 14:56:38 GMT",
+     "published_iso": "2026-12-22T14:56:38+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+   ],
+   "primary": [
+    {
+     "url": "https://public-inspection.federalregister.gov/2026-20026.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://public-inspection.federalregister.gov/2026-20026.pdf"
+    },
+    {
+     "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts"
+    }
+   ],
+   "truth": {
+    "total": 67,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Comcast"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-22-coinbase-customers-kyc-data-exposed-in-au10tix-breach-b6b13",
+   "date": "2026-12-22",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Coinbase customers’ KYC data exposed in AU10TIX breach",
+   "in_brief": "Attackers accessed identity‑verification records of Coinbase users through a vulnerability in third‑party provider AU10TIX. The breach exposed names, ID numbers and birth dates but not passwords or financial details, prompting fraud warnings.",
+   "so_what": "The breach highlights the risk of relying on external vendors for KYC processes, especially in the cryptocurrency sector where identity theft can facilitate phishing and account impersonation. While Coinbase reports no evidence that the stolen data includes Social Security numbers, credit‑card or bank details, the exposed personal information can still be leveraged to create convincing fraudulent communications or open accounts in victims’ names. Regulators and consumers are likely to scrutinize vendor security practices more closely, and affected users should monitor their credit and financial statements for signs of misuse. Future incidents may drive tighter oversight of third‑party verification services and encourage stronger authentication measures across crypto platforms.",
+   "what_to_do": "1. Treat any unexpected messages claiming to be from Coinbase with suspicion; verify by opening the official app or website directly.\n2. Do not share seed phrases, 2FA codes, or passwords; Coinbase will never request these.\n3. Monitor bank statements, credit reports, and any new accounts for unauthorized activity, and consider placing a credit freeze or fraud alert where available.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Attackers who hacked identity verification service provider AU10TIX stole some of Coinbase customers' KYC verification information.",
+     "source": 1,
+     "quote": "Coinbase ... says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The breach did not include Social Security numbers, credit card, bank account numbers, usernames, or passwords.",
+     "source": 1,
+     "quote": "Coinbase added that it found no evidence that the accessed information included Social Security numbers, credit card information, bank account numbers, usernames, passwords, or other data that \"would directly allow someone to access your Coinbase accounts.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "17,382 Texans had their data accessed in the incident.",
+     "source": 1,
+     "quote": "the company said in a filing with the Office of the Texas Attorney General that 17,382 Texans had their data accessed in the incident.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "published": "Mon, 21 Dec 2026 10:26:55 -0500",
+     "published_iso": "2026-12-21T15:26:55+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+     "published": "Tue, 22 Dec 2026 13:57:23 GMT",
+     "published_iso": "2026-12-22T13:57:23+00:00",
+     "kind": "vendor",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, malwarebytes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-13-github-breach-exposes-4-300-internal-repositories-limited-cu-71433",
+    "date": "2026-12-13",
+    "label": "Well-sourced",
+    "score": 68
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 439,
+  "stories_considered": 14,
+  "published": 10,
+  "outlets": 37
+ }
+}

@@ -1,0 +1,148 @@
+[
+ {
+  "section": "threat",
+  "title": "Yazio data breach exposes personal data of 26.5 million users",
+  "verdict": "ERROR",
+  "truth": null,
+  "reasons": [
+   "'str' object has no attribute 'get'"
+  ],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Two French Nationals Charged in ShinyHunters Data Theft and Extortion Scheme",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Apple releases iOS/iPadOS 27.3.1 update to patch MobileBackup zero‑day (CVE‑2026‑145459)",
+  "verdict": "PUBLISH",
+  "truth": 97,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "threat",
+  "title": "Ivanti suspends all ITSM cloud services after AI‑assisted credential theft",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Nintendo releases first trailer for live-action Legend of Zelda film",
+  "verdict": "PUBLISH",
+  "truth": 52,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote in_brief",
+   "editor: Included specific date 'Dec. 22, 2026' which is not supported by sources."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "SpaceX catches Super Heavy booster on test flight after moving it to launch pad",
+  "verdict": "PUBLISH",
+  "truth": 83,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Anthropic's Rattle language largely derived from existing open‑source code, audit shows",
+  "verdict": "PUBLISH",
+  "truth": 47,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA releases first Roman Space Telescope image of Large Magellanic Cloud",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: so_what field contains extrapolation and unverified claims (dark energy, exoplanets, satellite galaxy formation models, future releases) not present in the provided source text."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "NASA APOD Shows Gaia‑Tracked Motion of Thousands of Stars",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: so_what field includes speculation and forward-looking commentary not supported by the source text"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "SpaceX shares deposited into millions of Trump Accounts for children",
+  "verdict": "PUBLISH",
+  "truth": 67,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Coinbase customers’ KYC data exposed in AU10TIX breach",
+  "verdict": "PUBLISH",
+  "truth": 55,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated video of London Christmas drone show debunked",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Snopes debunks viral claim of an underwater data center in Maine",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated selfie of Lavrov and Musk debunked",
+  "verdict": "HOLD",
+  "truth": 20,
+  "reasons": [
+   "truth score 20 below publish bar 35"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 1
+ }
+]
