@@ -1,0 +1,1464 @@
+{
+ "date": "2026-12-23",
+ "built_at": "2026-12-23T19:41:03.799657+00:00",
+ "stories": [
+  {
+   "id": "2026-12-23-apple-releases-ios-27-3-1-update-to-fix-mobilebackup-zero-da-d9aab",
+   "date": "2026-12-23",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Apple releases iOS 27.3.1 update to fix MobileBackup zero‑day exploited in targeted attacks",
+   "in_brief": "Apple issued iOS 27.3.1 and iPadOS 27.3.1 updates that patch CVE‑2026‑145459, a high‑severity MobileBackup flaw reportedly used in sophisticated attacks. The fix restricts folders processed during backup to stop malicious SQLite databases from executing code.",
+   "so_what": "The MobileBackup vulnerability allowed attackers to achieve arbitrary code execution by injecting malicious SQLite databases into device backups, a technique that could be used to read, modify, or delete data and bypass security controls. Apple’s advisory notes that the flaw may have been exploited against specific high‑profile individuals before iOS 27.3, underscoring the risk to journalists, activists, and other at‑risk users. By releasing the patch across iPhone, iPad, Mac, and other Apple platforms, the company aims to close the attack vector before further exploitation. Users should apply the update promptly, especially those on supported devices such as iPhone 11 and later or iPad Pro models, and consider enabling Lockdown Mode for added protection. Future monitoring should watch for any disclosed details of the alleged attacks and for additional patches addressing related vulnerabilities.",
+   "what_to_do": "1. Install iOS 27.3.1 or iPadOS 27.3.1 via Settings > General > Software Update. 2. Enable Automatic Updates to receive future patches promptly. 3. High‑risk users (journalists, activists) should enable Lockdown Mode in Settings.",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of factual updates",
+   "claims": [
+    {
+     "claim": "Apple released iOS 27.3.1 and iPadOS 27.3.1 updates that fix CVE‑2026‑145459 in MobileBackup.",
+     "source": 1,
+     "quote": "Apple addressed this security issue in iOS 27.3.1 and iPadOS 27.3.1 to prevent exploitation.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis",
+      "malwarebytes.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The vulnerability could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
+     "source": 3,
+     "quote": "The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Apple said it was aware of a report that the flaw may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS versions before 27.3.",
+     "source": 3,
+     "quote": "\"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,\" the company said.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis",
+      "bleepingcomputer.com",
+      "malwarebytes.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The fix works by restricting folders where SQLite databases are processed during backup.",
+     "source": 1,
+     "quote": "The issue was addressed by restricting folders where SQLite databases are processed during backup.",
+     "status": "verified",
+     "corroborated_by": [
+      "malwarebytes.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The flaw affects a wide range of devices, including iPhone 11 and later models and various iPad generations.",
+     "source": 1,
+     "quote": "The list of devices impacted by this zero-day is quite extensive, as it impacts both newer and older models, including: - iPhone 11 and later, - iPad Pro 12.9-inch 4th generation and later, ...",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+     "published": "Tue, 22 Dec 2026 05:05:05 -0500",
+     "published_iso": "2026-12-22T10:05:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+     "published": "Tue, 22 Dec 2026 13:18:08 +0100",
+     "published_iso": "2026-12-22T12:18:08+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+     "published_iso": "2026-12-22T02:39:40+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 4,
+     "outlet": "Malwarebytes Labs",
+     "owner": "malwarebytes.com",
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+     "published": "Wed, 23 Dec 2026 12:05:48 GMT",
+     "published_iso": "2026-12-23T12:05:48+00:00",
+     "kind": "vendor",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+     "published": "2026-12-22T14:59:22Z",
+     "published_iso": "2026-12-22T14:59:22+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+    "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+     "url": "https://cwe.mitre.org/data/definitions/89.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://cwe.mitre.org/data/definitions/89.html"
+    }
+   ],
+   "truth": {
+    "total": 95,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Situation Publishing, Ziff Davis, bleepingcomputer.com, malwarebytes.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "4 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5,
+   "previously": {
+    "id": "2026-12-22-apple-releases-ios-ipados-27-3-1-update-to-patch-mobilebacku-3d553",
+    "date": "2026-12-22",
+    "label": "Confirmed",
+    "score": 97
+   }
+  },
+  {
+   "id": "2026-12-23-ivanti-suspends-all-itsm-cloud-services-after-ai-driven-cybe-539c2",
+   "date": "2026-12-23",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Ivanti suspends all ITSM cloud services after AI‑driven cyberattack",
+   "in_brief": "Ivanti shut down its entire IT Service Management (ITSM) cloud platform in response to an AI‑powered attack that began in mid‑December. The breach exposed customer credentials and prompted the company to advise disabling certain features and monitoring for compromise.",
+   "so_what": "The shutdown affects organizations that rely on Ivanti's cloud‑based help‑desk and ticketing tools, potentially disrupting support operations until services are restored. The attackers leveraged AI tools, including the ARTEX penetration‑testing framework, to exploit legitimate ITSM functions and harvest client secrets used for Microsoft Entra ID authentication, allowing them to search mailboxes and obtain other sensitive data. While Ivanti says no zero‑day vulnerability was involved and its other product codebases remain isolated, the incident highlights the risk of AI‑assisted attacks on cloud services and the importance of securing service‑principal credentials. Customers should watch for further updates from Ivanti on restoration timelines and any additional data‑impact notifications, and monitor Microsoft advisories related to the Storm‑3429 threat group.",
+   "what_to_do": "1. Disable the Anonymous User feature in Ivanti ITSM environments. 2. Rotate all client secrets and service‑principal credentials used with Microsoft Entra ID. 3. Apply the latest security patches to the ITSM platform and monitor for IoCs shared by Ivanti.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Ivanti suspended all ITSM cloud environments on December 21 after detecting the attack.",
+     "source": 1,
+     "quote": "As a result, Ivanti has suspended all service to ITSM cloud environments as our security investigation continues",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attackers used AI tools such as the ARTEX penetration testing framework to abuse legitimate ITSM functionality.",
+     "source": 1,
+     "quote": "The company says the attackers used AI tools like the ARTEX penetration testing framework to abuse legitimate ITSM functionality",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Threat actors used stolen client secrets to authenticate to Microsoft Entra ID tenants and search victims' mailboxes.",
+     "source": 1,
+     "quote": "Ivanti customers have also reported that threat actors used stolen client secrets to authenticate to Microsoft Entra ID tenants, search victims' mailboxes, and establish persistence",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "published": "Tue, 22 Dec 2026 06:11:31 -0500",
+     "published_iso": "2026-12-22T11:11:31+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+     "published": "Tue, 22 Dec 2026 12:26:00 +0100",
+     "published_iso": "2026-12-22T11:26:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+     "published": "Wed, 23 Dec 2026 09:18:19 +0000",
+     "published_iso": "2026-12-23T09:18:19+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+    "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+    }
+   ],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, bleepingcomputer.com, helpnetsecurity.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-22-ivanti-suspends-all-itsm-cloud-services-after-ai-assisted-cr-26d0d",
+    "date": "2026-12-22",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-23-two-french-nationals-indicted-for-shinyhunters-hacks-and-bre-d73ef",
+   "date": "2026-12-23",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Two French Nationals Indicted for ShinyHunters Hacks and BreachForums Operations",
+   "in_brief": "The U.S. Department of Justice unsealed an indictment naming Adel Zohair El Mainy and Rafael Lenoir as key members of the ShinyHunters hacking group. Prosecutors allege they stole data from more than 60 companies and ran the BreachForums cybercrime marketplace.",
+   "so_what": "The indictment highlights the ongoing threat posed by organized cybercrime groups that combine large‑scale data theft with extortion services. By targeting over 60 companies between 2020 and 2021, ShinyHunters demonstrated the ability to compromise a wide range of sectors, including technology firms. Their operation of BreachForums from 2023 to 2025 provided a platform for hundreds of thousands of criminals to buy and sell stolen data, amplifying the impact of each breach. Law‑enforcement cooperation between the United States and France shows a growing capacity to disrupt transnational cybercrime networks, but the case also underscores the need for organizations to strengthen data protection, monitor for extortion attempts, and respond swiftly to breaches. Future monitoring will focus on whether other members of the ShinyHunters ecosystem are identified and how the shutdown of BreachForums affects the underground market.",
+   "what_to_do": "1. Review and patch any exposed databases or cloud services. 2. Verify that all sensitive data backups are encrypted and access‑controlled. 3. Implement an incident‑response plan that includes monitoring for ransom demands and contacting law enforcement.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based indictment reporting",
+   "claims": [
+    {
+     "claim": "The DOJ unsealed an indictment against Adel Zohair El Mainy and Rafael Lenoir, accusing them of hacking over 60 companies.",
+     "source": 1,
+     "quote": "Prosecutors allege both men participated in intrusions between 2020 and 2021 that stole data from more than 60 companies.",
+     "status": "verified",
+     "corroborated_by": [
+      "Condé Nast",
+      "helpnetsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "El Mainy and Lenoir founded and operated the BreachForums cybercrime forum from 2023 to 2025.",
+     "source": 2,
+     "quote": "they’re also accused of founding and operating BreachForums, a criminal market where the DOJ said that 292,000 members “could purchase and sell hacked information for use in further fraud.”",
+     "status": "verified",
+     "corroborated_by": [
+      "helpnetsecurity.com",
+      "krebsonsecurity.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "El Mainy extorted at least 30 victims for more than $30 million, collecting over $6.9 million in ransom payments.",
+     "source": 4,
+     "quote": "At least 30 victims received ransom demands from El Mainy, worth more than $30 million in total, between July 2023 and June 2025, prosecutors allege.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Krebs on Security",
+     "owner": "krebsonsecurity.com",
+     "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+     "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+     "published_iso": "2026-12-21T23:05:56+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+     "published": "Tue, 22 Dec 2026 19:55:05 +0000",
+     "published_iso": "2026-12-22T19:55:05+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+     "published": "Tue, 22 Dec 2026 13:03:08 +0530",
+     "published_iso": "2026-12-22T07:33:08+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Help Net Security",
+     "owner": "helpnetsecurity.com",
+     "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+     "published": "Wed, 23 Dec 2026 09:58:27 +0000",
+     "published_iso": "2026-12-23T09:58:27+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Dark Reading",
+     "owner": "Informa TechTarget",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+     "published": "Tue, 22 Dec 2026 22:27:55 GMT",
+     "published_iso": "2026-12-22T22:27:55+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+    "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/sites/default/files/2026-12/shinyhunters_indictment_0.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.justice.gov/sites/default/files/2026-12/shinyhunters_indictment_0.pdf"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: Condé Nast, Informa TechTarget, helpnetsecurity.com, krebsonsecurity.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5,
+   "previously": {
+    "id": "2026-12-22-two-french-nationals-charged-in-shinyhunters-data-theft-and-83a4b",
+    "date": "2026-12-22",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-23-doordash-s-17-billion-acquisition-of-instacart-raises-data-p-2e963",
+   "date": "2026-12-23",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "DoorDash's $17 Billion Acquisition of Instacart Raises Data-Privacy Questions",
+   "in_brief": "DoorDash has announced a $17 billion agreement to acquire Instacart, raising questions regarding how user data will be managed following the merger. Both companies' privacy policies permit customer information to be transferred during a sale.",
+   "so_what": "The transaction combines two major U.S. delivery platforms, enabling the potential future integration of user accounts, payment details, and order histories to build richer consumer profiles. Both platforms operate independently pending antitrust review and deal closure, but their privacy policies treat user data as a transferable business asset. U.S. regulators, including the FTC, require acquiring firms to uphold prior privacy commitments and obtain explicit user consent before materially changing how data is used. Consumers should monitor upcoming privacy notices and use available data-access tools.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "DoorDash agreed to buy Instacart for $17 billion.",
+     "source": 1,
+     "quote": "DoorDash’s $17 billion deal to buy Instacart raises big questions about your saved payment info, order history and privacy.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Both companies state that customer information may be disclosed or transferred during a sale or merger, and DoorDash notes data could become a “transferred asset.”",
+     "source": 1,
+     "quote": "Both DoorDash and Instacart state in their privacy policies that customer information may be disclosed or transferred during a sale or merger, with DoorDash noting that your data could become a \"transferred asset\" in a business sale.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The FTC requires acquiring firms to uphold prior privacy commitments and obtain explicit user permission before materially changing data use.",
+     "source": 1,
+     "quote": "The Federal Trade Commission has made clear that an acquiring company must uphold the privacy commitments made when data was collected and secure users' explicit permission before materially changing how existing records are used.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "SkyMall transferred 2,048 IP addresses to Oak Point Partners on May 11 2021, which were then transferred to SpaceX Services on June 28 2021.",
+     "source": 2,
+     "quote": "1. 2021-05-11: 204.48.8.0/21, 2,048 addresses From: SKYMALL, LLC (US) To: Oak Point Partners (US) ... 2. 2021-06-28: 204.48.8.0/21, 2,048 addresses From: Oak Point Partners (US) To: SpaceX Services, Inc. (US)",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+     "published": "Tue, 22 Dec 2026 21:00:00 +0000",
+     "published_iso": "2026-12-22T21:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "quin.fyi",
+     "url": "https://quin.fyi/posts/skymall.html",
+     "published": "Wed, 23 Dec 2026 17:58:39 +0000",
+     "published_iso": "2026-12-23T17:58:39+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+    "https://quin.fyi/posts/skymall.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, quin.fyi"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Combined two completely unrelated topics (DoorDash-Instacart merger and SkyMall IP transfers) into a single disjointed story."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-23-ftc-and-states-sue-roblox-over-alleged-child-safety-failures-259fd",
+   "date": "2026-12-23",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "FTC and states sue Roblox over alleged child‑safety failures",
+   "in_brief": "The U.S. Federal Trade Commission, together with Pennsylvania and Utah, filed a lawsuit accusing Roblox and its CEO of inadequate protection for minors. The complaint alleges that the platform’s chat features enable predator contact and that its safety claims are misleading.",
+   "so_what": "The lawsuit adds to a mounting legal pressure on Roblox, which already faces more than 200 lawsuits alleging it exposes children to grooming and sexual exploitation. If the FTC’s allegations are upheld, Roblox could be required to overhaul its age‑verification and chat‑filtering systems, potentially incurring significant compliance costs and altering user experience. Regulators also allege violations of the Children’s Online Privacy Protection Act, which could result in fines and stricter oversight. The case highlights broader concerns about how large online platforms safeguard young users and may prompt further scrutiny of similar services. Observers will watch how Roblox responds in court and whether additional regulatory actions follow.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The FTC, Pennsylvania and Utah sued Roblox and its CEO for alleged failures to protect children from predators.",
+     "source": 1,
+     "quote": "FTC sues Roblox, alleging it failed to protect children from predators.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The FTC alleges Roblox made \"deliberate\" design choices that prioritized revenue over child safety.",
+     "source": 2,
+     "quote": "The US Federal Trade Commission (FTC) is suing Roblox and its boss David Baszucki for allegedly making \"deliberate\" design choices that \"prioritised revenue and user interaction over child safety\".",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The complaint says text chat is not filtered in numerous places on Roblox.",
+     "source": 3,
+     "quote": "The FTC says that text chat, for example, is not filtered in numerous places on Roblox.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Recorded Future"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Roblox does not require parental involvement to set up an account and makes it difficult for parents to delete accounts.",
+     "source": 1,
+     "quote": "Roblox does not require parental involvement to set up an account and allegedly makes it difficult for parents to delete accounts or otherwise enact controls.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+     "published": "Tue, 22 Dec 2026 18:14:00 GMT",
+     "published_iso": "2026-12-22T18:14:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 11:56:42 GMT",
+     "published_iso": "2026-12-22T11:56:42+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+     "published": "Tue, 22 Dec 2026 16:36:21 +0000",
+     "published_iso": "2026-12-22T16:36:21+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+    "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+    "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.buckscounty.gov/m/newsflash/Home/Detail/1551",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.buckscounty.gov/m/newsflash/Home/Detail/1551"
+    }
+   ],
+   "truth": {
+    "total": 66,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Recorded Future, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-23-spacex-recovers-starship-booster-and-spacecraft-in-same-test-38f68",
+   "date": "2026-12-23",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "SpaceX recovers Starship booster and spacecraft in same test flight",
+   "in_brief": "SpaceX successfully landed both the Starship upper stage and its Super Heavy booster during test flight 16, marking the first full recovery of the vehicle in a single launch. The achievement advances the company’s goal of a fully reusable launch system.",
+   "so_what": "Recovering both stages of Starship in one flight is a key step toward the rapid, low-cost access to orbit that SpaceX needs for its broader business, including deploying Starlink satellites. Reusability could reduce launch expenses and increase launch cadence, potentially reshaping the commercial launch market and affecting customers that rely on SpaceX’s services. Next, observers will watch whether SpaceX can refurbish and relaunch the recovered hardware and how quickly it can transition to regular flights.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "SpaceX recovered both the Starship upper stage and its Super Heavy booster in the same test flight, the first time this has been done.",
+     "source": 2,
+     "quote": "SpaceX caught the upper stage of its Starship rocket on Tuesday, marking the first time Elon Musk's company has successfully recovered the ship and booster of the spacecraft in the same test flight.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The recovery occurred during test flight 16, with the booster landing on the launch tower about six minutes after liftoff.",
+     "source": 2,
+     "quote": "One engine of the rocket's Super Heavy booster failed to relight, but SpaceX was able to land it back in its Starbase launch tower about six minutes after take-off.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SpaceX said both the ship and booster are in good condition and will be reflown.",
+     "source": 2,
+     "quote": "\"Both ship and booster are in good shape and will be reflown,\" Musk wrote.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+     "published": "Wed, 23 Dec 2026 14:12:53 +0000",
+     "published_iso": "2026-12-23T14:12:53+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+     "published": "Wed, 23 Dec 2026 13:27:10 GMT",
+     "published_iso": "2026-12-23T13:27:10+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+     "published": "Tue, 22 Dec 2026 20:30:12 +0000",
+     "published_iso": "2026-12-22T20:30:12+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+    "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+    "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+    "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+    "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 67,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Comcast, Situation Publishing, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Removed inaccurate reference to an IPO and speculative market valuation hype in the so_what section."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-22-spacex-catches-super-heavy-booster-on-test-flight-after-movi-f014c",
+    "date": "2026-12-22",
+    "label": "Confirmed",
+    "score": 83
+   }
+  },
+  {
+   "id": "2026-12-23-nasa-schedules-spacewalks-to-repair-iss-cooling-loop-17c29",
+   "date": "2026-12-23",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA schedules spacewalks to repair ISS cooling loop",
+   "in_brief": "NASA announced a series of spacewalks beginning Dec. 24 to replace a failed pump on the International Space Station’s Loop B cooling system. Restoring the loop is needed to maintain temperature control and redundancy for the station’s operations.",
+   "so_what": "The International Space Station relies on two external ammonia cooling loops to regulate temperatures for critical systems. Loop B stopped working on Dec. 21, leaving only Loop A operational, which NASA says keeps the station stable but reduces redundancy. Without both loops, equipment such as electrical distribution could overheat, risking power failures. NASA’s planned spacewalks—starting with U.S. spacewalk 102 on Dec. 24 and followed by spacewalk 103 on Dec. 26, with a possible third on Dec. 29—will replace the faulty pump with a spare already aboard the station. Successful repairs will restore full thermal management and safeguard crew safety and scientific work. Watch for NASA’s live coverage and updates on the agency’s website as the operations progress.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Loop B of the ISS cooling system stopped working on Dec. 21, leaving the station operating on Loop A alone.",
+     "source": 1,
+     "quote": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, ... after one of the loops shutdown unexpectedly on Dec. 21.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "U.S. spacewalk 102 is scheduled for Dec. 24 with astronauts Anil Menon and Joshua Kutryk performing the pump replacement work.",
+     "source": 1,
+     "quote": "During the Dec. 24 spacewalk, known as U.S. spacewalk 102, NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A third spacewalk (U.S. spacewalk 104) may occur on Dec. 29 to complete storage of the failed pump and final tasks.",
+     "source": 1,
+     "quote": "A third potential spacewalk is possible on Tuesday, Dec. 29, which would be U.S. spacewalk 104, to complete storage of the failed pump module and any final clean-up tasks required.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "published": "Tue, 22 Dec 2026 21:57:06 +0000",
+     "published_iso": "2026-12-22T21:57:06+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+     "published": "Tue, 22 Dec 2026 23:14:44 +0000",
+     "published_iso": "2026-12-22T23:14:44+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+    },
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 74,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor: Headline includes the word 'emergency' which is not in the NASA source title/text (Ars Technica uses it, but PDB style should avoid hype or unverified framing where NASA's official release does not style it as an emergency)."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-23-curiosity-rover-sets-record-as-longest-operating-mars-surfac-44619",
+   "date": "2026-12-23",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Curiosity rover sets record as longest‑operating Mars surface mission",
+   "in_brief": "NASA’s Curiosity rover logged its 5,112th Martian day, surpassing Opportunity as the longest‑operating surface mission, and marked the milestone with a composite selfie. The rover’s arm movements were limited to brake wear comparable to a typical science day.",
+   "so_what": "The achievement underscores the durability of Curiosity’s hardware and the effectiveness of engineering controls that preserve critical components, such as the robotic arm’s brakes. Extending the mission provides additional scientific returns, including recent drilling that revealed crystallized sediment flakes. The selfie, assembled from 57 images captured on Dec. 11 and additional shots on Dec. 17, demonstrates continued operational capability and public engagement. Monitoring the rover’s health and brake usage will inform future long‑duration missions, including Perseverance and planned sample‑return efforts. Continued observations of Curiosity’s ascent of Mount Sharp, now at 3,281 feet, will add to geological understanding of Gale Crater.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Curiosity has operated for 5,112 Martian days, one more than Opportunity",
+     "source": 1,
+     "quote": "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The rover captured a composite selfie on Dec. 11 and Dec. 17 using 57 arm‑movement images",
+     "source": 1,
+     "quote": "The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Arm movements were limited to brake wear equivalent to a normal science day",
+     "source": 2,
+     "quote": "...using robotic arm movements designed to limit brake wear to that of a typical science day.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Curiosity’s ascent reached 3,281 feet on Aug. 26, 2026",
+     "source": 1,
+     "quote": "On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "published": "Wed, 23 Dec 2026 16:02:41 +0000",
+     "published_iso": "2026-12-23T16:02:41+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+     "published": "Wed, 23 Dec 2026 13:30:01 EST",
+     "published_iso": "2026-12-23T18:30:01+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
+   ],
+   "primary": [
+    {
+     "url": "http://www.nasa.gov/home/index.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "http://www.nasa.gov/home/index.html"
+    },
+    {
+     "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/"
+    },
+    {
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 81,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nasa.gov, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-23-two-spacex-shares-deposited-into-more-than-nine-million-trum-9beea",
+   "date": "2026-12-23",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Two SpaceX shares deposited into more than nine million Trump Accounts",
+   "in_brief": "SpaceX and CEO Elon Musk each donated one share per account, depositing two shares total into more than nine million claimed Trump Accounts. Temporary Treasury regulations permit the donated stock to be held in the tax-advantaged accounts.",
+   "so_what": "The distribution marks a major early contribution of individual company shares to the newly created Trump Accounts, which are designed to help children under 18 build wealth. Treasury Secretary Scott Bessent noted that while over 70 million accounts have been created, only about nine million have been claimed so far. Temporary Treasury rules allow the stock donations to be held without immediate liquidation, though experts note that Congress originally envisioned the accounts holding index funds.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "SpaceX donated one share per Trump Account and Elon Musk matched the donation, reaching about nine million accounts",
+     "source": 1,
+     "quote": "Two shares of SpaceX, together worth about $300 (£225), have been deposited into more than 9 million Trump Accounts for children.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Treasury began automatically creating Trump Accounts in October and about nine million of the roughly 70 million created have been claimed",
+     "source": 1,
+     "quote": "Starting in October, the US Treasury Department began automatically creating Trump Accounts for those under 18 who were eligible.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Temporary Treasury regulations allow stock donations to be held in Trump Accounts until the earlier of five years or Dec 31 of the year the child turns 17",
+     "source": 2,
+     "quote": "Shares of donated stock must be held until the earlier of five years or Dec. 31 of the year the child turns 17.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+     "published": "Tue, 22 Dec 2026 03:30:59 GMT",
+     "published_iso": "2026-12-22T03:30:59+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+     "published": "Tue, 22 Dec 2026 14:56:38 GMT",
+     "published_iso": "2026-12-22T14:56:38+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+   ],
+   "primary": [
+    {
+     "url": "https://public-inspection.federalregister.gov/2026-20026.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://public-inspection.federalregister.gov/2026-20026.pdf"
+    },
+    {
+     "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts"
+    }
+   ],
+   "truth": {
+    "total": 63,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, Comcast"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: In brief states SpaceX donated to 'all active' or nine million accounts, but sources clarify shares went to more than 9 million accounts that were claimed/active.",
+     "editor: So what contains investment/speculative analysis about index funds versus specific company performance that goes beyond the direct factual reporting of the sources.",
+     "editor: Headline could be more precise about the two shares total (one from SpaceX, one matched by Musk)."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-22-spacex-shares-deposited-into-millions-of-trump-accounts-for-a9462",
+    "date": "2026-12-22",
+    "label": "Well-sourced",
+    "score": 67
+   }
+  },
+  {
+   "id": "2026-12-23-suspected-myanmar-scam-compound-leader-extradited-to-u-s-81071",
+   "date": "2026-12-23",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Suspected Myanmar Scam Compound Leader Extradited to U.S.",
+   "in_brief": "Chinese national Su Yuanmiao was extradited from Japan to face U.S. charges over cryptocurrency scams run from a Myanmar compound. The case highlights ongoing law‑enforcement efforts against transnational fraud and human‑trafficking networks.",
+   "so_what": "The extradition of Su Yuanmiao marks the first time a suspected leader of Southeast Asia's large‑scale scamming industry has been brought to the United States, underscoring the growing international cooperation against organized fraud. Federal investigators say the Shunda Park compound in Myanmar lured workers with false job offers, forced them into romance and cryptocurrency scams, and subjected dissenters to torture. The FBI’s Operation Blackout, which the agency says has seized $17 billion and freed more than 2,000 trafficked workers, is using evidence from seized devices and witness interviews to build its case. The development may encourage further arrests of co‑defendants and signal heightened scrutiny of similar operations across the region. Watch for upcoming court proceedings and potential additional extraditions as authorities continue to dismantle the network.",
+   "what_to_do": "1. Verify any job offer that requires travel or work in remote locations, especially if it promises high earnings with little background check.\n2. Avoid sending money or personal data to individuals you meet online until you can confirm their identity through official channels.\n3. Report suspicious contacts or requests to local law‑enforcement or consumer‑protection agencies promptly.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Su Yuanmiao was extradited from Japan to the United States to face charges related to cryptocurrency investment scams.",
+     "source": 1,
+     "quote": "The U.S. extradited an alleged scam compound boss from Japan on Monday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The FBI interviewed 18 former workers and examined nearly 2,000 mobile devices and 68 computers from the Shunda Park compound.",
+     "source": 1,
+     "quote": "The FBI interviewed 18 workers who fled the compound and were detained in Thailand and reviewed nearly 2,000 mobile devices and 68 computers from the site, according to court documents.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Operation Blackout has resulted in the seizure of $17 billion, 300 arrests and the liberation of more than 2,000 trafficked workers.",
+     "source": 1,
+     "quote": "the department’s effort to dismantle the organized scamming industry in Asia, which the agency says has resulted in the seizure of $17 billion, 300 arrests and more than 2,000 trafficked workers freed.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+     "published": "Wed, 23 Dec 2026 15:20:00 GMT",
+     "published_iso": "2026-12-23T15:20:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
+   ],
+   "primary": [
+    {
+     "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam"
+    }
+   ],
+   "truth": {
+    "total": 45,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: Recorded Future"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 445,
+  "stories_considered": 14,
+  "published": 10,
+  "outlets": 35
+ }
+}

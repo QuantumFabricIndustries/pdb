@@ -1,0 +1,154 @@
+[
+ {
+  "section": "threat",
+  "title": "Apple releases iOS 27.3.1 update to fix MobileBackup zero‑day exploited in targeted attacks",
+  "verdict": "PUBLISH",
+  "truth": 95,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "threat",
+  "title": "Ivanti suspends all ITSM cloud services after AI‑driven cyberattack",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Two French Nationals Indicted for ShinyHunters Hacks and BreachForums Operations",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "DoorDash's $17 Billion Acquisition of Instacart Raises Data-Privacy Questions",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Combined two completely unrelated topics (DoorDash-Instacart merger and SkyMall IP transfers) into a single disjointed story."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "FTC and states sue Roblox over alleged child‑safety failures",
+  "verdict": "PUBLISH",
+  "truth": 66,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "SpaceX recovers Starship booster and spacecraft in same test flight",
+  "verdict": "PUBLISH",
+  "truth": 67,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Removed inaccurate reference to an IPO and speculative market valuation hype in the so_what section."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "science",
+  "title": "NASA schedules spacewalks to repair ISS cooling loop",
+  "verdict": "PUBLISH",
+  "truth": 74,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor: Headline includes the word 'emergency' which is not in the NASA source title/text (Ars Technica uses it, but PDB style should avoid hype or unverified framing where NASA's official release does not style it as an emergency)."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Curiosity rover sets record as longest‑operating Mars surface mission",
+  "verdict": "PUBLISH",
+  "truth": 81,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "money",
+  "title": "Two SpaceX shares deposited into more than nine million Trump Accounts",
+  "verdict": "PUBLISH",
+  "truth": 63,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: In brief states SpaceX donated to 'all active' or nine million accounts, but sources clarify shares went to more than 9 million accounts that were claimed/active.",
+   "editor: So what contains investment/speculative analysis about index funds versus specific company performance that goes beyond the direct factual reporting of the sources.",
+   "editor: Headline could be more precise about the two shares total (one from SpaceX, one matched by Musk)."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Attack surface management gains focus as 2026 sees shift in attacker entry methods",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Suspected Myanmar Scam Compound Leader Extradited to U.S.",
+  "verdict": "PUBLISH",
+  "truth": 45,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: Phone Tower Radiation Not Linked to Winter Illnesses",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: AI‑Generated Video Misrepresented as London Christmas Drone Show",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑Generated Image of Sir Alex Ferguson Confronting Jim Ratcliffe Debunked",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
