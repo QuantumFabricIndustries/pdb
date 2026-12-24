@@ -1,0 +1,1302 @@
+{
+ "date": "2026-12-24",
+ "built_at": "2026-12-24T19:36:10.417883+00:00",
+ "stories": [
+  {
+   "id": "2026-12-24-microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-2026-126983-15684",
+   "date": "2026-12-24",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft warns of unpatched SMB 3.1.1 flaw (CVE‑2026‑126983) affecting Windows and Linux",
+   "in_brief": "Microsoft disclosed a high‑severity SMB 3.1.1 vulnerability that lets unauthenticated attackers forge SMB signatures and access shared files. The flaw is present in Windows 11/Server and Linux Samba implementations until patches are applied.",
+   "so_what": "The vulnerability, tracked as CVE‑2026‑126983, exploits a nonce‑reuse weakness in the AES‑GMAC signing algorithm. Attackers who can intercept SMB traffic are able to forge validly signed requests to interact with shared files without requiring a server account. Microsoft’s advisory lists Windows 11 releases 23H2 through 26H2 and Windows Server 2022 and 2025 as affected, noting no current exploitation and rating the risk at 7.4. Samba issued patches for Linux versions 4.25.3, 4.24.10 and 4.23.14 in December, while Windows updates remain in development. Administrators should apply temporary mitigations and restrict TCP port 445 traffic to trusted segments until official patches arrive.",
+   "what_to_do": "1. Identify systems that negotiate AES‑GMAC signing and those using SMB over RDMA; apply the appropriate mitigation (e.g., require SMB encryption for RDMA hosts). 2. Restrict TCP 445 traffic to trusted network segments to limit interception opportunities. 3. Install the Microsoft security update for the SMB flaw as soon as it becomes available.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The unpatched SMB 3.1.1 vulnerability (CVE‑2026‑126983) can let attackers read, modify, or delete shared files without valid credentials.",
+     "source": 1,
+     "quote": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Microsoft is developing security updates for Windows client (23H2 or later) and server (Windows Server 2022 and 2025) platforms, and recommends temporary mitigations such as requiring SMB encryption.",
+     "source": 1,
+     "quote": "Microsoft is now working on security updates to address this vulnerability on client (Windows 23H2 or later) and server (Windows Server 2022 and Windows Server 2025) platforms.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The Samba project released patched versions 4.25.3, 4.24.10 and 4.23.14 for Linux systems in early December.",
+     "source": 1,
+     "quote": "The Samba security team... released versions 4.25.3, 4.24.10 and 4.23.14 with security patches for Linux systems in early December.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+     "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+     "published_iso": "2026-12-24T10:50:25+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+     "published": "Thu, 24 Dec 2026 17:48:25 +0100",
+     "published_iso": "2026-12-24T16:48:25+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+     "published": "Thu, 24 Dec 2026 12:02:03 +0530",
+     "published_iso": "2026-12-24T06:32:03+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+    "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-126983",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-126983"
+    },
+    {
+     "url": "https://cwe.mitre.org/data/definitions/323.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://cwe.mitre.org/data/definitions/323.html"
+    }
+   ],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Situation Publishing, bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Copied word-for-word run from source: 'read modify or delete any files the signed in user can access'"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-24-eclypsium-s-infratrust-report-warns-of-ai-driven-attacks-on-e33e3",
+   "date": "2026-12-24",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Eclypsium’s InfraTrust report warns of AI-driven attacks on network appliances",
+   "in_brief": "Eclypsium’s December InfraTrust report warns that threat actors are increasingly using AI agents to exploit newly disclosed vulnerabilities in network appliances from Fortinet, F5, Cisco, and Palo Alto Networks.",
+   "so_what": "The growing use of AI agents to discover and exploit vulnerabilities raises the risk profile for enterprise infrastructure. The report tracks 141 new advisories, with 49 rated critical and 92 allowing remote unauthenticated attacks. Notably, 15 of the 22 vulnerabilities added to CISA’s Known Exploited Vulnerabilities catalog on Dec. 16 were previously flagged by Italy’s CSIRT as targeted by AI agents. Organizations must prioritize patching recommended vulnerabilities and monitoring for automated exploitation.",
+   "what_to_do": "1. Prioritize patching vulnerabilities highlighted in the InfraTrust report, including Fortinet FortiManager/FortiAnalyzer, F5 BIG-IP APM, Cisco Secure Email Gateway, and Fortinet FortiWeb. 2. Monitor for unusual admin-account creation or code-injection activity on network appliances. 3. Ensure remote-access services are properly authenticated and not unnecessarily exposed.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "InfraTrust’s December report identifies 49 critical advisories and 92 remote‑unauthenticated vulnerabilities across infrastructure vendors.",
+     "source": 1,
+     "quote": "Of these advisories, 49 were rated critical, and 92 addressed vulnerabilities that attackers could exploit remotely without authentication.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "AI agents are being used to discover and exploit vulnerabilities with little or no human intervention.",
+     "source": 1,
+     "quote": "This month's report also highlights the growing use of AI agents to discover and exploit vulnerabilities with little or no human intervention.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Fortinet FortiWeb CVE‑2026‑142383 is a critical path‑traversal flaw that hackers began exploiting within a week of disclosure to create rogue admin accounts.",
+     "source": 1,
+     "quote": "Fortinet FortiWeb: CVE-2026-142383 is a critical path traversal vulnerability ... A week after the vulnerability was disclosed, hackers were exploiting the flaw to create rogue admin accounts on exposed devices.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Twenty‑two vulnerabilities were added to CISA’s Known Exploited Vulnerabilities catalog on Dec. 16, fifteen of which were previously identified by Italy’s CSIRT as AI‑targeted.",
+     "source": 1,
+     "quote": "Of the 22 vulnerabilities added to CISA's Known Exploited Vulnerabilities (KEV) catalog on December 16, 15 were previously identified by Italy's national computer security incident response team (CSIRT Italia) as being targeted in attack campaigns using AI agents.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Palo Alto Networks announced plans to acquire Israeli startup Terra Security to strengthen AI‑driven offensive security capabilities.",
+     "source": 2,
+     "quote": "Palo Alto Networks on Wednesday announced plans to acquire Israeli cybersecurity startup Terra Security to bolster its AI-powered offensive security capabilities.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+     "published": "Wed, 23 Dec 2026 10:00:10 -0500",
+     "published_iso": "2026-12-23T15:00:10+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+     "published": "Thu, 24 Dec 2026 08:59:53 +0000",
+     "published_iso": "2026-12-24T08:59:53+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "published": "Wed, 23 Dec 2026 18:12:10 +0000",
+     "published_iso": "2026-12-23T18:12:10+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-142383 — Fortinet FortiWeb Path Traversal Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+    },
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-141110",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-141110"
+    }
+   ],
+   "truth": {
+    "total": 85,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Yahoo, bleepingcomputer.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (CISA KEV: actively exploited)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      2,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: The draft attributes CVE-2026-147577 and CVE-2026-145717 as specific CVEs from the report, but Source 1 lists them as recommendations alongside other CVEs, though the text mentions them being exploited. However, the draft includes unsupported details like Citrix NetScaler and Cisco ASA/FTD in the what_to_do section which do not appear in the provided text for this specific report."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-24-kfc-japan-and-scylladb-disclose-separate-data-breaches-expos-512bf",
+   "date": "2026-12-24",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "KFC Japan and ScyllaDB disclose separate data breaches exposing customer and internal data",
+   "in_brief": "KFC Japan reported unauthorized access to a third‑party cloud analytics service that exposed personal data potentially affecting up to 17.45 million customers and employees, while ScyllaDB confirmed a breach of its cloud platform involving a zero-day vulnerability and stolen credentials that allowed a threat actor to read data from eleven customer clusters.",
+   "so_what": "The KFC Japan incident highlights supply‑chain risks for consumer brands, exposing membership and contact details that could enable phishing, though no financial data or passwords were at risk. ScyllaDB's breach demonstrates how an initial zero-day exploit and compromised credentials can lead to lateral movement, source code access, and database exposure across cloud environments.",
+   "what_to_do": "- Monitor communications for suspicious messages related to KFC and report unauthorized account activity.\n- Review access controls and security configurations for cloud environments and third-party integrations.\n- Apply vendor-supplied patches and follow instructions from affected service providers regarding credential updates.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "KFC Japan disclosed that up to 17.45 million customers and employees may have had personal information compromised",
+     "source": 1,
+     "quote": "potentially compromised details of up to 17.45 million customers and employees include the following data types",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The breach occurred through a third‑party cloud‑based data analytics service used by KFC Japan",
+     "source": 1,
+     "quote": "hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "ScyllaDB’s cloud platform breach affected eleven customers, with data exfiltration observed on a small set of clusters",
+     "source": 2,
+     "quote": "Eleven customers were affected, and data exfiltration was observed on a small set of clusters, ScyllaDB noted in an incident update",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+     "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+     "published_iso": "2026-12-24T14:00:43+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "published": "Thu, 24 Dec 2026 12:19:04 +0000",
+     "published_iso": "2026-12-24T12:19:04+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: Headline mentions 'dozens of users' for ScyllaDB, but sources state eleven customers were affected.",
+     "editor: What to do includes generic password reset advice not specifically supported by the texts (KFC uses email-based auth with no passwords exposed, ScyllaDB passwords were for clusters/control plane)."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-24-dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-61093",
+   "date": "2026-12-24",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Dutch court orders Meta to halt sales of smart glasses over privacy concerns",
+   "in_brief": "A Dutch court ruled that Meta must stop selling its smart glasses in the Netherlands and barred the use of recordings of Dutch residents for AI training. The decision triggers daily fines of €100,000 for non‑compliance, underscoring EU privacy enforcement.",
+   "so_what": "The ruling marks one of the most stringent actions taken against wearable technology in the EU, reflecting growing public and regulatory scrutiny of devices that can record people without consent. By prohibiting sales and the use of captured footage for AI models, the court emphasizes the importance of effective privacy safeguards under the GDPR. Companies developing similar products will need to demonstrate reliable recording indicators and robust data‑handling practices to avoid comparable bans. Watch for Meta's appeal and potential ripple effects in other European markets, where consumer groups and privacy watchdogs are increasingly active. Future litigation or regulatory measures could further shape the market for smart wearables.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+     "source": 1,
+     "quote": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.",
+     "source": 1,
+     "quote": "The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "From 18 January, Meta could face fines of €100,000 per day for non‑compliance, up to a cap of €10 million.",
+     "source": 1,
+     "quote": "Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non‑compliance, up to a cap of €10m.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 16:40:54 GMT",
+     "published_iso": "2026-12-24T16:40:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+     "published": "2026-12-24T07:34:55-05:00",
+     "published_iso": "2026-12-24T12:34:55+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+     "published": "Thu, 24 Dec 2026 12:44:45 +0000",
+     "published_iso": "2026-12-24T12:44:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Hacker News",
+     "owner": "reuters.com",
+     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+     "published": "Thu, 24 Dec 2026 11:23:22 +0000",
+     "published_iso": "2026-12-24T11:23:22+00:00",
+     "kind": "community",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+    "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 72,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Vox Media, Yahoo, reuters.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-24-spacex-confirms-october-speed-limit-on-starlink-used-in-ukra-91ded",
+   "date": "2026-12-24",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "SpaceX confirms October speed limit on Starlink used in Ukraine",
+   "in_brief": "SpaceX said it set a speed cap on its Starlink service in Ukraine in October after learning the network was being used for drone warfare, then lifted the limit in areas under Ukrainian control while keeping it over Russian‑occupied territory. The company cites contractual obligations with the U.S. Air Force and unauthorized drone use as the reason for the restriction.",
+   "so_what": "The restriction affected Ukraine's ability to operate military drones that rely on Starlink connectivity, prompting cancellations of combat missions in mid‑October and sparking a dispute among Kyiv, the White House, SpaceX and U.S. lawmakers. SpaceX says the speed cap—set at 80 mph (about 161 km/h)—was imposed because the service was being used in ways prohibited by its contract with the U.S. Air Force, which provides roughly 3,500 \"Starshield Roaming\" lines for Ukraine. While the limit has been removed in Ukrainian‑controlled regions, it remains over Russian‑occupied areas, raising concerns about the reliability of satellite communications for Ukraine’s defense. Congressional inquiries are underway, and Democrats preparing to take control of Congress in January may seek testimony or legislation to address private control of critical communications infrastructure in conflict zones.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "SpaceX confirmed it imposed a speed limit on Starlink in Ukraine in October",
+     "source": 1,
+     "quote": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast‑moving Ukrainian military drones in October",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Comcast",
+      "Condé Nast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The speed limit was set to 80 mph and has been lifted in Ukrainian‑controlled areas but retained over Russian‑occupied territory",
+     "source": 4,
+     "quote": "SpaceX said it limited the speed of all Starlink communications in Ukraine to 80 mph, the highest road speed limit in the country, ... the speed limit remains in place in Russian‑controlled parts of Ukraine",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Recorded Future",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SpaceX said the restriction was due to extensive unauthorized drone use and cited a contract for about 3,500 Starshield Roaming lines with the U.S. Air Force",
+     "source": 1,
+     "quote": "SpaceX said the U.S. government is having a separate military satellite system built but until that new system is ready, SpaceX says, the Air Force is paying for about 3,500 subscriptions that let Ukraine use the Starlink network, an arrangement the company calls “Starshield Roaming.”",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+     "published": "Thu, 24 Dec 2026 09:30:00 GMT",
+     "published_iso": "2026-12-24T09:30:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "published": "Wed, 23 Dec 2026 21:00:50 +0000",
+     "published_iso": "2026-12-23T21:00:50+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 12:52:12 GMT",
+     "published_iso": "2026-12-24T12:52:12+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "published": "Wed, 23 Dec 2026 21:55:01 GMT",
+     "published_iso": "2026-12-23T21:55:01+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+     "published": "Thu, 24 Dec 2026 07:53:55 +0000",
+     "published_iso": "2026-12-24T07:53:55+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+    "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+    "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Comcast, Condé Nast, Recorded Future, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5
+  },
+  {
+   "id": "2026-12-24-us-and-china-extend-trade-truce-by-six-months-amid-export-co-f243b",
+   "date": "2026-12-24",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "US and China Extend Trade Truce by Six Months Amid Export Control Debate",
+   "in_brief": "The United States and China agreed on Wednesday to extend their trade truce by six months through July 10, pushing back against potential immediate economic disruptions. The extension comes as President Donald Trump considers a bipartisan bill that would tighten export controls on advanced AI chips.",
+   "so_what": "The truce extension avoids immediate disruptions while negotiations continue on critical industries. Analysts note that stricter U.S. export controls could prompt retaliatory rare-earth restrictions from China, which accounts for 91 percent of global refined output, potentially impacting semiconductor supply chains worldwide.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of multiple sources",
+   "claims": [
+    {
+     "claim": "President Donald Trump is weighing whether to sign a bipartisan bill that would tighten U.S. export controls on advanced AI chips.",
+     "source": 3,
+     "quote": "Trump ... weighs whether to sign sweeping bipartisan legislation tightening U.S. export controls on advanced artificial intelligence chips.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Condé Nast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "China accounts for 91 percent of global refined output of rare earths used in magnets in 2024.",
+     "source": 1,
+     "quote": "China dominates the rare earths market, accounting for 91 percent of global refined output of rare earths used in magnets in 2024, Reuters reported.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "The United States and China extended their trade truce by six months, now set to expire on July 10, 2027.",
+     "source": 2,
+     "quote": "The extension ... would ... stay in place until at least 10 July next year.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [2]: 2027"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+     "published": "Wed, 23 Dec 2026 17:22:03 +0000",
+     "published_iso": "2026-12-23T17:22:03+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 14:25:11 GMT",
+     "published_iso": "2026-12-24T14:25:11+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "published": "Wed, 23 Dec 2026 22:12:49 GMT",
+     "published_iso": "2026-12-23T22:12:49+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+    "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+   ],
+   "primary": [
+    {
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+    }
+   ],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Comcast, Condé Nast"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Headline mentions 'Pending AI Chip Export Bill' but the text in source 3 states Trump hasn't committed and warned it could cause a trade war, though it passed Congress. Also, the expiration date in draft says July 10, 2027, but sources say July 10 (Source 2 says 'until at least 10 July next year' where current date context in text implies 2026/2027; wait, Source 2 says truce set to expire on 10 January, extended by 6 months to July 10). Let's fix the so_what and investment language (e.g. 'making the next weeks... a key watch point for investors')."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-24-chinese-researchers-develop-15-second-pulse-group-annealing-23f5f",
+   "date": "2026-12-24",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Chinese researchers develop 15‑second pulse‑group annealing to scale perovskite solar modules",
+   "in_brief": "A new pulse‑group light annealing method processes perovskite films in 15 seconds, reducing peak temperature and residual stress while improving uniformity. The technique limits efficiency loss to 6.3% when scaling from small cells to 10‑cm² modules, a notable improvement over typical losses.",
+   "so_what": "Perovskite solar technology promises high power conversion efficiency and lower manufacturing costs, but scaling up has historically caused significant efficiency drops. The Chinese team’s pulse‑group annealing splits a 2,500‑µs pulse into five subpulses, allowing intermittent thermal relaxation that aligns heat accumulation with the rapid crystallization of perovskite films. By lowering peak annealing temperature and residual stress, the method achieves a champion cell efficiency of 22.96% and limits module loss to 6.3%, compared with the usual 10–20% loss. If adopted industrially, this could accelerate the transition from laboratory‑scale cells to commercially viable large‑area perovskite modules, potentially expanding renewable‑energy options and reducing solar‑panel costs. Future monitoring should track pilot‑scale production runs and any further efficiency gains reported in peer‑reviewed journals.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Pulse‑group light annealing processes perovskite films in 15 seconds, lowering peak temperature and residual stress while improving film uniformity.",
+     "source": 1,
+     "quote": "Pulse-group light annealing processed perovskite films in 15 seconds, lowering peak temperature and residual stress while improving film uniformity.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Efficiency declined from 22.96% in a 0.06 cm² cell to 21.51% in a 10.2 cm² monolithic module, a 6.3% relative loss versus the typical 10–20% loss.",
+     "source": 1,
+     "quote": "Power conversion efficiency declined from 22.96% in a 0.06 cm² cell to 21.51% in a 10.2 cm² monolithic module, a 6.3% relative loss versus the typical 10–20%.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The research was led by Professor Ge Ziyi and Professor Yang Mengjin at the Ningbo Institute of Materials Technology and Engineering, Chinese Academy of Sciences, with collaborators from the University of Science and Technology of China.",
+     "source": 1,
+     "quote": "Published in Matter & Light on Dec. 23, the research was led by Professor Ge Ziyi and Professor Yang Mengjin from the Ningbo Institute of Materials Technology and Engineering (NIMTE) of the Chinese Academy of Sciences (CAS) in collaboration with researchers from the University of Science and Technology of China.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html",
+     "published": "Thu, 24 Dec 2026 07:20:02 EST",
+     "published_iso": "2026-12-24T12:20:02+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Nature",
+     "owner": "nature.com",
+     "url": "https://www.nature.com/articles/s41586-026-11573-6",
+     "published": "2026-12-23",
+     "published_iso": null,
+     "kind": "research",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nature.com/articles/s41586-026-11573-6",
+    "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html"
+   ],
+   "primary": [
+    {
+     "url": "https://doi.org/10.1016/j.matlit.2026.100202",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://doi.org/10.1016/j.matlit.2026.100202"
+    },
+    {
+     "url": "https://dx.doi.org/10.1016/j.matlit.2026.100202",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://dx.doi.org/10.1016/j.matlit.2026.100202"
+    },
+    {
+     "url": "https://www.nature.com/articles/s41586-026-11573-6",
+     "type": "official record",
+     "verified": true,
+     "label": "Nature"
+    }
+   ],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nature.com, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-24-nasa-schedules-iss-spacewalks-to-replace-failed-cooling-pump-13d50",
+   "date": "2026-12-24",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA schedules ISS spacewalks to replace failed cooling pump module",
+   "in_brief": "NASA announced a series of spacewalks beginning Dec. 24 to replace a failed pump after one of the station’s external cooling loops shut down unexpectedly. Restoring both loops is needed to maintain temperature regulation and redundancy for the crew.",
+   "so_what": "The International Space Station relies on two external cooling loops to dissipate heat from onboard systems. When one loop stopped working unexpectedly, the station was left relying on Loop A, reducing thermal redundancy. NASA is planning up to three spacewalks to replace the faulty pump with an on-station spare, restoring full cooling capability and ensuring continued safe operations for the crew, echoing similar pump replacement missions in 2010 and 2013.",
+   "what_to_do": "Watch NASA's live streams and updates on NASA.gov for further schedule and coverage details regarding the subsequent spacewalks.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "One of the ISS’s two external cooling loops shut down unexpectedly on Dec. 21.",
+     "source": 1,
+     "quote": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Spacewalk 102 on Dec. 24 will be performed by astronauts Anil Menon and Joshua Kutryk.",
+     "source": 1,
+     "quote": "During the Dec. 24 spacewalk, known as U.S. spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Up to three spacewalks are planned, with follow‑on EVAs on Dec. 26 and Dec. 29 if needed.",
+     "source": 3,
+     "quote": "A follow-up spacewalk is scheduled for Saturday, and a third spacewalk, if necessary, will take place on Tuesday.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [3]: 26, 29"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "published": "Tue, 22 Dec 2026 21:57:06 +0000",
+     "published_iso": "2026-12-22T21:57:06+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+     "published": "Tue, 22 Dec 2026 23:14:44 +0000",
+     "published_iso": "2026-12-22T23:14:44+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+     "published": "Thu, 24 Dec 2026 12:12:28 EST",
+     "published_iso": "2026-12-24T17:12:28+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+    "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+    },
+    {
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 70,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Condé Nast, nasa.gov, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: Headline used the word 'emergency' which is not explicitly in the NASA source for the spacewalks (though Ars Technica used it, NASA just called them US spacewalks to fix thermal issue). Let's tone down the headline to match NASA's phrasing.",
+     "editor: So_what mentioned historical incidents in 2010 and 2013 mirroring past incidents, which is fine, but included some fluff about 'de-orbit around 2030' and 'Observers should watch NASA's live streams' which belongs in what_to_do or in_brief. Let's clean up the so_what and what_to_do fields."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-23-nasa-schedules-spacewalks-to-repair-iss-cooling-loop-17c29",
+    "date": "2026-12-23",
+    "label": "Well-sourced",
+    "score": 74
+   }
+  },
+  {
+   "id": "2026-12-24-kaspersky-notes-arm-laptops-face-antivirus-compatibility-cha-9d213",
+   "date": "2026-12-24",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Kaspersky notes ARM laptops face antivirus compatibility challenges",
+   "in_brief": "School and college laptops increasingly use ARM processors, but many antivirus products do not support them. Kaspersky says its solutions now protect Windows 11 ARM64 devices, offering a remedy for students.",
+   "so_what": "The shift toward energy‑efficient ARM‑based laptops in education creates a security gap because traditional antivirus software was built for x86/x64 CPUs. Without native ARM support, protective drivers cannot run, leaving devices more vulnerable to malware. Kaspersky’s announcement that its products now cover Windows 11 on ARM64 aims to close that gap, giving schools and families a viable option to safeguard student devices. Stakeholders should watch for broader industry adoption of ARM‑compatible security tools and monitor whether other vendors follow suit, as the trend toward ARM laptops is expected to continue.",
+   "what_to_do": "1. Verify that your laptop runs Windows 11 on an ARM64 processor (e.g., Qualcomm Snapdragon). 2. Install an antivirus product that explicitly states ARM64 support, such as Kaspersky’s latest offering. 3. Keep the operating system and security software updated to receive the latest protection patches.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Many school and college laptops use ARM processors, which are highly energy‑efficient.",
+     "source": 1,
+     "quote": "Many such devices use ARM processors, which are highly energy-efficient.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Many antivirus solutions do not support ARM architecture, making protection difficult.",
+     "source": 1,
+     "quote": "However, many antivirus solutions don’t support this architecture, so finding reliable protection can be tricky.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Kaspersky’s security solutions now protect Windows 11 devices with ARM64 processors.",
+     "source": 1,
+     "quote": "Fortunately, our security solutions can now protect Windows 11 devices with ARM64 processors, including Qualcomm Snapdragon-powered laptops.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Kaspersky Daily",
+     "owner": "kaspersky.com",
+     "url": "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/",
+     "published": "Thu, 24 Dec 2026 10:53:37 +0000",
+     "published_iso": "2026-12-24T10:53:37+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Kaspersky Daily"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: kaspersky.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 400,
+  "stories_considered": 12,
+  "published": 9,
+  "outlets": 34
+ }
+}

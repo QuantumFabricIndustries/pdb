@@ -11714,5 +11714,126 @@
   "also_covered_urls": [
    "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
   ]
+ },
+ {
+  "id": "2026-12-24-microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-2026-126983-15684",
+  "date": "2026-12-24",
+  "section": "threat",
+  "headline": "Microsoft warns of unpatched SMB 3.1.1 flaw (CVE‑2026‑126983) affecting Windows and Linux",
+  "label": "Well-sourced",
+  "score": 68,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+   "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+   "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+  ]
+ },
+ {
+  "id": "2026-12-24-eclypsium-s-infratrust-report-warns-of-ai-driven-attacks-on-e33e3",
+  "date": "2026-12-24",
+  "section": "threat",
+  "headline": "Eclypsium’s InfraTrust report warns of AI-driven attacks on network appliances",
+  "label": "Confirmed",
+  "score": 85,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  ]
+ },
+ {
+  "id": "2026-12-24-kfc-japan-and-scylladb-disclose-separate-data-breaches-expos-512bf",
+  "date": "2026-12-24",
+  "section": "threat",
+  "headline": "KFC Japan and ScyllaDB disclose separate data breaches exposing customer and internal data",
+  "label": "Developing",
+  "score": 48,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+  ]
+ },
+ {
+  "id": "2026-12-24-dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-61093",
+  "date": "2026-12-24",
+  "section": "ai",
+  "headline": "Dutch court orders Meta to halt sales of smart glasses over privacy concerns",
+  "label": "Well-sourced",
+  "score": 72,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+  ]
+ },
+ {
+  "id": "2026-12-24-spacex-confirms-october-speed-limit-on-starlink-used-in-ukra-91ded",
+  "date": "2026-12-24",
+  "section": "ai",
+  "headline": "SpaceX confirms October speed limit on Starlink used in Ukraine",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
+  ]
+ },
+ {
+  "id": "2026-12-24-us-and-china-extend-trade-truce-by-six-months-amid-export-co-f243b",
+  "date": "2026-12-24",
+  "section": "ai",
+  "headline": "US and China Extend Trade Truce by Six Months Amid Export Control Debate",
+  "label": "Developing",
+  "score": 48,
+  "also_covered_urls": [
+   "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  ]
+ },
+ {
+  "id": "2026-12-24-chinese-researchers-develop-15-second-pulse-group-annealing-23f5f",
+  "date": "2026-12-24",
+  "section": "science",
+  "headline": "Chinese researchers develop 15‑second pulse‑group annealing to scale perovskite solar modules",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://www.nature.com/articles/s41586-026-11573-6",
+   "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html"
+  ]
+ },
+ {
+  "id": "2026-12-24-nasa-schedules-iss-spacewalks-to-replace-failed-cooling-pump-13d50",
+  "date": "2026-12-24",
+  "section": "science",
+  "headline": "NASA schedules ISS spacewalks to replace failed cooling pump module",
+  "label": "Well-sourced",
+  "score": 70,
+  "also_covered_urls": [
+   "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html"
+  ]
+ },
+ {
+  "id": "2026-12-24-kaspersky-notes-arm-laptops-face-antivirus-compatibility-cha-9d213",
+  "date": "2026-12-24",
+  "section": "scam",
+  "headline": "Kaspersky notes ARM laptops face antivirus compatibility challenges",
+  "label": "Developing",
+  "score": 46,
+  "also_covered_urls": [
+   "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/"
+  ]
  }
 ]

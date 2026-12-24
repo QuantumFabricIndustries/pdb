@@ -1,0 +1,148 @@
+[
+ {
+  "section": "threat",
+  "title": "Microsoft warns of unpatched SMB 3.1.1 flaw (CVE‑2026‑126983) affecting Windows and Linux",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word run from source: 'read modify or delete any files the signed in user can access'"
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Eclypsium’s InfraTrust report warns of AI-driven attacks on network appliances",
+  "verdict": "PUBLISH",
+  "truth": 85,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: The draft attributes CVE-2026-147577 and CVE-2026-145717 as specific CVEs from the report, but Source 1 lists them as recommendations alongside other CVEs, though the text mentions them being exploited. However, the draft includes unsupported details like Citrix NetScaler and Cisco ASA/FTD in the what_to_do section which do not appear in the provided text for this specific report."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "KFC Japan and ScyllaDB disclose separate data breaches exposing customer and internal data",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Headline mentions 'dozens of users' for ScyllaDB, but sources state eleven customers were affected.",
+   "editor: What to do includes generic password reset advice not specifically supported by the texts (KFC uses email-based auth with no passwords exposed, ScyllaDB passwords were for clusters/control plane)."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Dutch court orders Meta to halt sales of smart glasses over privacy concerns",
+  "verdict": "PUBLISH",
+  "truth": 72,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "SpaceX confirms October speed limit on Starlink used in Ukraine",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "US and China Extend Trade Truce by Six Months Amid Export Control Debate",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Headline mentions 'Pending AI Chip Export Bill' but the text in source 3 states Trump hasn't committed and warned it could cause a trade war, though it passed Congress. Also, the expiration date in draft says July 10, 2027, but sources say July 10 (Source 2 says 'until at least 10 July next year' where current date context in text implies 2026/2027; wait, Source 2 says truce set to expire on 10 January, extended by 6 months to July 10). Let's fix the so_what and investment language (e.g. 'making the next weeks... a key watch point for investors')."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "science",
+  "title": "Chinese researchers develop 15‑second pulse‑group annealing to scale perovskite solar modules",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA schedules ISS spacewalks to replace failed cooling pump module",
+  "verdict": "PUBLISH",
+  "truth": 70,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Headline used the word 'emergency' which is not explicitly in the NASA source for the spacewalks (though Ars Technica used it, NASA just called them US spacewalks to fix thermal issue). Let's tone down the headline to match NASA's phrasing.",
+   "editor: So_what mentioned historical incidents in 2010 and 2013 mirroring past incidents, which is fine, but included some fluff about 'de-orbit around 2030' and 'Observers should watch NASA's live streams' which belongs in what_to_do or in_brief. Let's clean up the so_what and what_to_do fields."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "scam",
+  "title": "Kaspersky notes ARM laptops face antivirus compatibility challenges",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: Phone Tower Radiation Not Linked to Winter Illnesses",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "FactCheck debunks Lutnick's claim that pandemic halted climate change",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote what_to_do",
+   "editor: what_to_do contains general advice rather than a specific, actionable step based on the story"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "TikTok’s AI‑training policy clarified after viral claim",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
