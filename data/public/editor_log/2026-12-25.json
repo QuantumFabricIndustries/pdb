@@ -1,0 +1,155 @@
+[
+ {
+  "section": "threat",
+  "title": "Microsoft alerts to unpatched SMB 3.1.1 flaw (CVE‑2026‑126983) affecting Windows 11 and Server",
+  "verdict": "PUBLISH",
+  "truth": 66,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Google discovers backdoor in Anacron packages affecting Debian, Ubuntu and Kali Linux",
+  "verdict": "PUBLISH",
+  "truth": 58,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "threat",
+  "title": "PaperCut warns of AI‑assisted zero‑day attacks on NG and MF servers",
+  "verdict": "PUBLISH",
+  "truth": 58,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Dutch court orders halt to Meta smart glasses sales and AI training",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "SpaceX confirms October speed limit on Starlink in Ukraine over unauthorized drone use",
+  "verdict": "PUBLISH",
+  "truth": 73,
+  "reasons": [],
+  "edits": [],
+  "owners": 5
+ },
+ {
+  "section": "ai",
+  "title": "FCC retroactively bans DJI‑linked cameras and drones from nine firms",
+  "verdict": "HOLD",
+  "truth": 54,
+  "reasons": [
+   "copied 1 long word-for-word run(s) from a source, e.g. \"anzu cogito fikaxo lyno dynamics skyhigh tech spatial hover sz knowact wavego\""
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word run from source in so_what field."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Dutch court bans sale of Meta smart glasses over privacy concerns",
+  "verdict": "PUBLISH",
+  "truth": 47,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Hubble Detects Magnetic Siphoning of Atmosphere from Exoplanet DS Tucanae A b",
+  "verdict": "PUBLISH",
+  "truth": 83,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA highlights X‑ray view of young stars in NGC 2264",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote so_what",
+   "editor: number 10,000 does not appear in sources (appears as '10 thousand')"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "US and China Extend Trade Truce by Six Months",
+  "verdict": "HOLD",
+  "truth": 58,
+  "reasons": [
+   "number '2027' does not appear in any source"
+  ],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor: Incorrect year (2027) used for the truce expiry date instead of 'next year' (July 10) as supported by sources."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Kaspersky notes ARM‑based student laptops need compatible antivirus",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Claim that Rep. Brandon Gill altered his wife's skin tone lacks evidence",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "TikTok’s AI‑training policy: U.S. terms in effect, non‑U.S. data excluded",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Draft claims non-U.S. data won't be used to train generative AI based on source text saying TikTok stated this, but needs proper attribution or wording adjustment to match the source.",
+   "editor: So_what section contains speculative language ('limiting the scope of data exploitation', 'Future scrutiny will likely focus') which violates hype/opinion rules."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact-check: Pope John Paul II photo with Epstein and Maxwell is authentic, not a recent hoax",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

@@ -11835,5 +11835,120 @@
   "also_covered_urls": [
    "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/"
   ]
+ },
+ {
+  "id": "2026-12-25-microsoft-alerts-to-unpatched-smb-3-1-1-flaw-cve-2026-126983-69afd",
+  "date": "2026-12-25",
+  "section": "threat",
+  "headline": "Microsoft alerts to unpatched SMB 3.1.1 flaw (CVE‑2026‑126983) affecting Windows 11 and Server",
+  "label": "Well-sourced",
+  "score": 66,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+   "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+   "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+  ]
+ },
+ {
+  "id": "2026-12-25-google-discovers-backdoor-in-anacron-packages-affecting-debi-29a1d",
+  "date": "2026-12-25",
+  "section": "threat",
+  "headline": "Google discovers backdoor in Anacron packages affecting Debian, Ubuntu and Kali Linux",
+  "label": "Well-sourced",
+  "score": 58,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+  ]
+ },
+ {
+  "id": "2026-12-25-papercut-warns-of-ai-assisted-zero-day-attacks-on-ng-and-mf-a3771",
+  "date": "2026-12-25",
+  "section": "threat",
+  "headline": "PaperCut warns of AI‑assisted zero‑day attacks on NG and MF servers",
+  "label": "Well-sourced",
+  "score": 58,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  ]
+ },
+ {
+  "id": "2026-12-25-dutch-court-orders-halt-to-meta-smart-glasses-sales-and-ai-t-b2855",
+  "date": "2026-12-25",
+  "section": "ai",
+  "headline": "Dutch court orders halt to Meta smart glasses sales and AI training",
+  "label": "Well-sourced",
+  "score": 68,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+  ]
+ },
+ {
+  "id": "2026-12-25-spacex-confirms-october-speed-limit-on-starlink-in-ukraine-o-87511",
+  "date": "2026-12-25",
+  "section": "ai",
+  "headline": "SpaceX confirms October speed limit on Starlink in Ukraine over unauthorized drone use",
+  "label": "Well-sourced",
+  "score": 73,
+  "also_covered_urls": [
+   "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
+  ]
+ },
+ {
+  "id": "2026-12-25-dutch-court-bans-sale-of-meta-smart-glasses-over-privacy-con-6d7a0",
+  "date": "2026-12-25",
+  "section": "ai",
+  "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
+  "label": "Developing",
+  "score": 47,
+  "also_covered_urls": [
+   "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+   "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+  ]
+ },
+ {
+  "id": "2026-12-25-hubble-detects-magnetic-siphoning-of-atmosphere-from-exoplan-6aeba",
+  "date": "2026-12-25",
+  "section": "science",
+  "headline": "Hubble Detects Magnetic Siphoning of Atmosphere from Exoplanet DS Tucanae A b",
+  "label": "Confirmed",
+  "score": 83,
+  "also_covered_urls": [
+   "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html"
+  ]
+ },
+ {
+  "id": "2026-12-25-nasa-highlights-x-ray-view-of-young-stars-in-ngc-2264-c09ad",
+  "date": "2026-12-25",
+  "section": "science",
+  "headline": "NASA highlights X‑ray view of young stars in NGC 2264",
+  "label": "Developing",
+  "score": 46,
+  "also_covered_urls": [
+   "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  ]
+ },
+ {
+  "id": "2026-12-25-kaspersky-notes-arm-based-student-laptops-need-compatible-an-c290b",
+  "date": "2026-12-25",
+  "section": "scam",
+  "headline": "Kaspersky notes ARM‑based student laptops need compatible antivirus",
+  "label": "Developing",
+  "score": 46,
+  "also_covered_urls": [
+   "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/"
+  ]
  }
 ]

@@ -1,0 +1,1223 @@
+{
+ "date": "2026-12-25",
+ "built_at": "2026-12-25T19:24:17.872842+00:00",
+ "stories": [
+  {
+   "id": "2026-12-25-microsoft-alerts-to-unpatched-smb-3-1-1-flaw-cve-2026-126983-69afd",
+   "date": "2026-12-25",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Microsoft alerts to unpatched SMB 3.1.1 flaw (CVE‑2026‑126983) affecting Windows 11 and Server",
+   "in_brief": "Microsoft disclosed a high‑severity SMB 3.1.1 vulnerability that lets unauthenticated attackers read, modify or delete shared files. The flaw, tracked as CVE‑2026‑126983, impacts recent Windows 11 and Windows Server releases and has no known public exploits yet.",
+   "so_what": "The SMB protocol is a core component of file sharing in Windows environments; a weakness that bypasses signing undermines a primary defense against tampering. By reusing the nonce in AES‑GMAC signatures, attackers can forge valid traffic and access any files the logged‑in user can reach, without needing a server account. Although no attacks have been reported, the vulnerability’s rating (7.4 CVSS) and its presence in all SMB 3.1.1 implementations make rapid mitigation essential. Microsoft’s advisory recommends temporary controls such as enforcing SMB encryption, limiting port 445 to trusted segments, and applying specific signing options, while a full security update is in development. Administrators should prioritize these mitigations and monitor Microsoft channels for the forthcoming patch to restore full protection.",
+   "what_to_do": "1. Enable SMB encryption or enforce AES‑CMAC signing as described in Microsoft’s advisory. 2. Restrict inbound TCP port 445 to trusted network zones to reduce interception risk. 3. Deploy the Microsoft security update for the flaw as soon as it becomes available.",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file‑sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+     "source": 1,
+     "quote": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Tracked as CVE‑2026‑126983, this high‑severity SMB 3.1.1 vulnerability stems from a nonce‑reuse weakness that unauthenticated threat actors can exploit to forge valid SMB signatures and access shared files.",
+     "source": 1,
+     "quote": "Tracked as CVE-2026-126983, this high-severity SMB 3.1.1 vulnerability stems from a nonce-reuse weakness that unauthenticated threat actors can exploit to forge valid SMB signatures and access shared files in high-complexity man-in-the-middle attacks.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The advisory lists Windows 11 versions 23H2‑26H2 and Windows Server 2022 and 2025 as affected, and notes the flaw has been publicly disclosed but not yet exploited.",
+     "source": 4,
+     "quote": "The security advisory lists five Windows 11 releases, versions 23H2 through 26H2, and Windows Server 2022 and 2025, including Server Core installations, as affected.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+     "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+     "published_iso": "2026-12-24T10:50:25+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+     "published": "Fri, 25 Dec 2026 12:33:46 +0000",
+     "published_iso": "2026-12-25T12:33:46+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Register — Security",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+     "published": "Thu, 24 Dec 2026 17:48:25 +0100",
+     "published_iso": "2026-12-24T16:48:25+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+     "published": "Thu, 24 Dec 2026 12:02:03 +0530",
+     "published_iso": "2026-12-24T06:32:03+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+    "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-126983",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-126983"
+    },
+    {
+     "url": "https://cwe.mitre.org/data/definitions/323.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://cwe.mitre.org/data/definitions/323.html"
+    }
+   ],
+   "truth": {
+    "total": 66,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Situation Publishing, bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-24-microsoft-warns-of-unpatched-smb-3-1-1-flaw-cve-2026-126983-15684",
+    "date": "2026-12-24",
+    "label": "Well-sourced",
+    "score": 68
+   }
+  },
+  {
+   "id": "2026-12-25-google-discovers-backdoor-in-anacron-packages-affecting-debi-29a1d",
+   "date": "2026-12-25",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Google discovers backdoor in Anacron packages affecting Debian, Ubuntu and Kali Linux",
+   "in_brief": "Google security researchers identified a privilege‑escalation backdoor in Anacron versions 2.3‑46 through 2.3‑53 that was shipped in Debian‑based distributions. The flaw lets an attacker with low‑level access execute a 4 KB payload as root via a specially crafted file in /tmp.",
+   "so_what": "The vulnerability (CVE‑2026‑159651) impacts the core scheduling utility used on many Linux servers and workstations, meaning any system running the affected Anacron packages could be compromised if an attacker can place a 4 KB file in /tmp that matches a hard‑coded SHA‑256 hash. Because the backdoor was introduced in December 2025 and distributed through Debian’s unstable, testing and experimental branches, it also reached Ubuntu 26.10 and Kali Linux before being reverted. The exploit requires only local file creation, a low bar for attackers who have already gained limited access, and can lead to full root control. Administrators should verify their Anacron version, apply the patched release, and monitor for unexpected /tmp files or anomalous email‑notification activity. Future audits of package commits are essential to prevent similar supply‑chain insertions.",
+   "what_to_do": "1. Check the installed Anacron version; if it is 2.3‑46 through 2.3‑53, upgrade to the patched version (2.3‑53.1 or later). 2. Remove any unexpected files in /tmp matching the pattern /tmp/anacron-*. 3. Review system logs for anomalous Anacron email‑notification entries and apply any available security updates from your distribution.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The backdoor affects Anacron versions 2.3‑46 through 2.3‑53",
+     "source": 1,
+     "quote": "The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The backdoored Anacron package also shipped with Ubuntu 26.10 and Kali Linux",
+     "source": 1,
+     "quote": "The backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The backdoor activates when a 4 KB file in /tmp matches a specific SHA‑256 hash",
+     "source": 2,
+     "quote": "This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+     "published": "Fri, 25 Dec 2026 10:21:32 -0500",
+     "published_iso": "2026-12-25T15:21:32+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "published": "Fri, 25 Dec 2026 11:16:28 +0530",
+     "published_iso": "2026-12-25T05:46:28+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-159651"
+    }
+   ],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-25-papercut-warns-of-ai-assisted-zero-day-attacks-on-ng-and-mf-a3771",
+   "date": "2026-12-25",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "PaperCut warns of AI‑assisted zero‑day attacks on NG and MF servers",
+   "in_brief": "PaperCut reports that threat actors are exploiting multiple unpatched flaws in internet‑facing NG and MF print‑management servers using AI‑generated attack chains. The vendor will release patches on Dec 28 2026 and advises immediate mitigation steps.",
+   "so_what": "The disclosed attacks illustrate how adversaries are leveraging artificial‑intelligence tools to discover and weaponize vulnerabilities faster than traditional patch cycles. PaperCut’s customers, many of whom run critical printing infrastructure, face heightened risk of unauthorized access, data leakage, and service disruption, especially during the holiday period when staffing is reduced. The vendor’s inability to backport fixes to version 24 or earlier forces organizations to upgrade to newer branches or risk continued exposure. Monitoring for the listed indicators of compromise can help detect ongoing breaches, while the upcoming patches aim to break the multi‑step exploit chains. Stakeholders should watch for the release of versions 26.0.8 and 25.0.15 on Dec 28 and any further guidance from PaperCut or security researchers.",
+   "what_to_do": "1. Block all public internet access to PaperCut NG/MF servers until patches are applied. 2. Check for the listed indicators of compromise, such as unknown admin accounts or unexpected service restarts. 3. Apply the forthcoming updates (versions 26.0.8 and 25.0.15) as soon as they are released.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting with vendor guidance only",
+   "claims": [
+    {
+     "claim": "PaperCut says threat actors are actively exploiting multiple zero‑day vulnerabilities in internet‑facing NG/MF servers using AI‑generated multi‑step attacks.",
+     "source": 2,
+     "quote": "PaperCut has warned that threat actors are actively exploiting multiple zero‑day vulnerabilities in internet‑facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "PaperCut will release patches in versions 26.0.8 and 25.0.15 on December 28, 2026.",
+     "source": 1,
+     "quote": "PaperCut is alerting customers that it will release versions 26.0.8 and 25.0.15 of PaperCut NG and MF on December 28 at 23:00 UTC to address vulnerabilities already being exploited.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The fixes cannot be backported to version 24 or earlier, so users must upgrade to a newer branch.",
+     "source": 1,
+     "quote": "The software vendor noted that the fixes cannot be backported to version 24 or earlier, so users who are still on earlier releases are advised to upgrade to a more recent branch as soon as possible.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+     "published_iso": "2026-12-24T13:02:50+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "published": "Thu, 24 Dec 2026 21:32:30 +0530",
+     "published_iso": "2026-12-24T16:02:30+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-25-dutch-court-orders-halt-to-meta-smart-glasses-sales-and-ai-t-b2855",
+   "date": "2026-12-25",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Dutch court orders halt to Meta smart glasses sales and AI training",
+   "in_brief": "A Amsterdam District Court ruled that Meta must stop selling its smart glasses in the Netherlands and may not use recordings of Dutch residents to train AI models. The decision also threatens daily fines of €100,000 for non‑compliance, up to a €10 million cap.",
+   "so_what": "The ruling marks the most stringent European action against wearable cameras, reflecting growing public and regulatory concern over covert filming and data privacy. By prohibiting sales and the use of locally captured footage for AI training, the court emphasizes the need for effective safeguards, such as reliable recording LEDs, to protect bystanders. The decision could influence other EU jurisdictions as they assess similar technologies, and may prompt Meta to redesign its products or seek broader regulatory clarification. Watch for Meta's appeal, potential adjustments to privacy features, and any follow‑up actions by consumer groups or EU regulators regarding wearable surveillance devices.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual court ruling",
+   "claims": [
+    {
+     "claim": "Meta must immediately stop selling its smart glasses in the Netherlands",
+     "source": 1,
+     "quote": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The court also bans Meta from using videos of people who live in the Netherlands to train AI",
+     "source": 1,
+     "quote": "The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Meta could face fines of €100,000 per day for non‑compliance, up to a cap of €10 million",
+     "source": 1,
+     "quote": "Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 16:40:54 GMT",
+     "published_iso": "2026-12-24T16:40:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+     "published": "2026-12-24T07:34:55-05:00",
+     "published_iso": "2026-12-24T12:34:55+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+     "published": "Thu, 24 Dec 2026 12:44:45 +0000",
+     "published_iso": "2026-12-24T12:44:45+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-24-dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-61093",
+    "date": "2026-12-24",
+    "label": "Well-sourced",
+    "score": 72
+   }
+  },
+  {
+   "id": "2026-12-25-spacex-confirms-october-speed-limit-on-starlink-in-ukraine-o-87511",
+   "date": "2026-12-25",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "SpaceX confirms October speed limit on Starlink in Ukraine over unauthorized drone use",
+   "in_brief": "SpaceX said it imposed an 80‑mph speed cap on its Starlink service in Ukraine in October after detecting extensive unauthorized drone use, then lifted the limit in Ukrainian‑controlled areas while keeping it over Russian‑occupied territory. The move has sparked congressional inquiries and diplomatic tension.",
+   "so_what": "The speed restriction affected Ukraine’s military communications and drone operations, forcing the cancellation of combat missions in mid‑October and complicating efforts to intercept Russian attacks. SpaceX justified the cap by citing contractual prohibitions against using its satellite service for offensive drone warfare, noting that much of the misuse involved commercial Starlink “mini” terminals purchased at retail rather than authorized military equipment. While the limit has been removed in areas under Kyiv’s control, it remains in regions occupied by Russia, prompting U.S. lawmakers to investigate the decision and consider legislation to pause federal funding to SpaceX until the matter is resolved. Observers will watch for further congressional action, potential policy changes regarding private satellite services in conflict zones, and any additional statements from the U.S. Department of Defense or Ukrainian officials.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "SpaceX imposed a speed limit on Starlink in Ukraine in October",
+     "source": 1,
+     "quote": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast‑moving Ukrainian military drones in October",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Comcast",
+      "Condé Nast",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The speed limit was set to 80 mph and has been lifted in Ukrainian‑controlled areas but retained over Russian‑occupied territory",
+     "source": 4,
+     "quote": "In its statement Wednesday, SpaceX said it limited the speed of all Starlink communications in Ukraine to 80 mph... the speed limit remains in place in Russian‑controlled parts of Ukraine \"to prevent offensive drone operations,\" though it lifted the 80 mph cap in other areas",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Recorded Future",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SpaceX said the restriction was due to extensive unauthorized drone use, much of it through commercial Starlink minis",
+     "source": 4,
+     "quote": "Following these changes, SpaceX discovered that unauthorized drone use on the lines had been extensive. Much of that use ran through commercial Starlink 'minis' bought at retail stores and not through CSCO‑authorized military terminals",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+     "published": "Thu, 24 Dec 2026 09:30:00 GMT",
+     "published_iso": "2026-12-24T09:30:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Ars Technica",
+     "owner": "Condé Nast",
+     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "published": "Wed, 23 Dec 2026 21:00:50 +0000",
+     "published_iso": "2026-12-23T21:00:50+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 24 Dec 2026 12:52:12 GMT",
+     "published_iso": "2026-12-24T12:52:12+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "published": "Wed, 23 Dec 2026 21:55:01 GMT",
+     "published_iso": "2026-12-23T21:55:01+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 5,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+     "published": "Thu, 24 Dec 2026 07:53:55 +0000",
+     "published_iso": "2026-12-24T07:53:55+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+    "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+    "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 73,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "5 independent owners: BBC, Comcast, Condé Nast, Recorded Future, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 5,
+   "previously": {
+    "id": "2026-12-24-spacex-confirms-october-speed-limit-on-starlink-used-in-ukra-91ded",
+    "date": "2026-12-24",
+    "label": "Well-sourced",
+    "score": 73
+   }
+  },
+  {
+   "id": "2026-12-25-dutch-court-bans-sale-of-meta-smart-glasses-over-privacy-con-6d7a0",
+   "date": "2026-12-25",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
+   "in_brief": "A Dutch court prohibited the sale of Meta’s smart glasses in the Netherlands, citing risks to public privacy. The ruling also bars Meta from using recordings of Dutch residents to train AI models and imposes daily fines for violations.",
+   "so_what": "The decision marks one of the first high‑profile legal actions against consumer‑grade surveillance wearables in Europe, highlighting growing regulatory scrutiny of devices that can record people without their knowledge. By linking the glasses to documented incidents where women were filmed and images circulated on Telegram, the court underscored potential large‑scale privacy infringements. The ban could influence other jurisdictions, prompting U.S. state attorneys general to examine similar products for compliance with consent and recording laws. Meta’s appeal and its claim that the assessment is incorrect suggest a likely legal contest, while the daily fine of up to €100,000 creates a financial deterrent. Observers will watch how the ruling affects Meta’s product strategy and whether other tech firms adjust design or disclosure practices for wearable cameras.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "A Dutch court has banned the sale of Meta’s smart glasses across the Netherlands, citing public privacy concerns.",
+     "source": 2,
+     "quote": "A Dutch court has banned the sale of Meta’s smart glasses across the Netherlands, citing public privacy concerns.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The court found it “sufficiently plausible” that the glasses could be used to record people unnoticed, leading to large‑scale unlawful privacy infringement.",
+     "source": 2,
+     "quote": "The court in Amsterdam said in its ruling on Thursday that it finds it “sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy.”",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Meta can face daily fines of up to 100,000 euros for violations of the ruling.",
+     "source": 2,
+     "quote": "Meta can face daily fines of up to 100,000 euros a day for violations.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Meta says the ruling is based on an “incorrect assessment” and plans to appeal.",
+     "source": 2,
+     "quote": "A spokesperson for Meta told TechCrunch the ruling is based on an “incorrect assessment” and that the company will appeal the decision.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Register",
+     "owner": "Situation Publishing",
+     "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+     "published": "Thu, 24 Dec 2026 19:46:48 +0000",
+     "published_iso": "2026-12-24T19:46:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+     "published": "Thu, 24 Dec 2026 13:45:26 +0000",
+     "published_iso": "2026-12-24T13:45:26+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Situation Publishing, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-24-dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-61093",
+    "date": "2026-12-24",
+    "label": "Well-sourced",
+    "score": 72
+   }
+  },
+  {
+   "id": "2026-12-25-hubble-detects-magnetic-siphoning-of-atmosphere-from-exoplan-6aeba",
+   "date": "2026-12-25",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Hubble Detects Magnetic Siphoning of Atmosphere from Exoplanet DS Tucanae A b",
+   "in_brief": "NASA’s Hubble Space Telescope observed hydrogen gas from the warm Neptune-sized planet DS Tucanae A b moving toward its host star. The finding, published in Nature Astronomy, provides the first direct evidence of a star’s magnetic field channeling a planet’s escaping atmosphere.",
+   "so_what": "The observation reveals a previously unseen mechanism—magnetic siphoning—by which a young, active star can capture and draw in atmospheric material from a close‑orbiting exoplanet. This process adds to known atmospheric loss driven by stellar winds and radiation, suggesting that magnetic fields can play a significant role in shaping the early evolution of planetary systems. Understanding such interactions helps refine models of planet formation and survival, especially for close‑in Neptune‑sized worlds. Future observations will aim to identify similar star‑planet magnetic interactions and assess their impact on planetary atmospheres over time.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely observational science",
+   "claims": [
+    {
+     "claim": "Hydrogen gas was observed streaming toward the star at speeds of 100 to 400 km/s.",
+     "source": 1,
+     "quote": "The puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second).",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The planet DS Tucanae A b is a warm, Neptune-sized world that orbits its star every eight days at less than 8 million miles (13 million km).",
+     "source": 1,
+     "quote": "The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers).",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The study describing this magnetic siphoning was published in Nature Astronomy.",
+     "source": 1,
+     "quote": "The finding, published Thursday in Nature Astronomy, illustrates the extreme environments that planets can be exposed to in their early lives.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+     "published_iso": "2026-12-24T10:00:00+00:00",
+     "kind": "primary",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+     "published": "Thu, 24 Dec 2026 10:47:12 EST",
+     "published_iso": "2026-12-24T15:47:12+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html"
+   ],
+   "primary": [
+    {
+     "url": "http://www.nasa.gov/home/index.html",
+     "type": "linked official page",
+     "verified": false,
+     "label": "http://www.nasa.gov/home/index.html"
+    },
+    {
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 83,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: nasa.gov, phys.org"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-25-nasa-highlights-x-ray-view-of-young-stars-in-ngc-2264-c09ad",
+   "date": "2026-12-25",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA highlights X‑ray view of young stars in NGC 2264",
+   "in_brief": "NASA’s Astronomy Picture of the Day featured the Christmas Tree Star Cluster in X‑rays, showing young stars in the NGC 2264 region of Monoceros. The image illustrates stellar formation processes and the extreme temperatures of B‑type stars.",
+   "so_what": "The depiction of NGC 2264 provides a visual snapshot of a star-forming region where stars are only one to five million years old, offering scientists a laboratory to study early stellar evolution. Observations with the Chandra X-ray Observatory reveal that these young stars emit X-rays, indicating high-energy processes. Among them are B-type stars hotter than 10 thousand kelvins, whose periodic brightness changes can inform models of internal composition and binary interactions. By comparing these youthful objects to our 4.5-billion-year-old Sun, researchers can better understand stellar evolution.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "The featured image shows the Christmas Tree Star Cluster in X‑rays within the NGC 2264 region of Monoceros.",
+     "source": 1,
+     "quote": "The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The young stars displayed are between one and five million years old and were observed with NASA's Chandra X‑ray Observatory.",
+     "source": 1,
+     "quote": "The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA's Chandra X-ray Observatory.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Some B‑type stars in NGC 2264 have temperatures hotter than 10,000 kelvins and exhibit periodic brightness variations.",
+     "source": 1,
+     "quote": "Among the young stars in NGC 2264, there are B-type stars hotter than 10 thousand kelvins. Some of them change their brightness periodically over a few days...",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [1]: 10000"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+     "published": "Thu, 24 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-24T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+   ],
+   "primary": [
+    {
+     "url": "https://sao.si.edu/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://sao.si.edu/"
+    },
+    {
+     "url": "https://www.esa.int/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.esa.int/"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote so_what",
+     "editor: number 10,000 does not appear in sources (appears as '10 thousand')"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-25-kaspersky-notes-arm-based-student-laptops-need-compatible-an-c290b",
+   "date": "2026-12-25",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Kaspersky notes ARM‑based student laptops need compatible antivirus",
+   "in_brief": "Kaspersky reports that many school and college laptops now use ARM processors, which many antivirus products do not support. The firm says its security solutions have been updated to protect Windows 11 devices with ARM64 chips.",
+   "so_what": "The shift to ARM processors in education devices offers longer battery life and lighter hardware, but it also creates a security gap because traditional antivirus software often lacks ARM support. Kaspersky’s announcement that its products can now protect Windows 11 ARM64 laptops aims to fill that gap, helping schools and families safeguard student data and prevent malware infections. Stakeholders should monitor whether other security vendors follow suit and whether ARM‑based devices become the dominant platform in classrooms, which could reshape enterprise and consumer security strategies.",
+   "what_to_do": "1. Verify that any antivirus you install explicitly lists support for Windows 11 ARM64 devices. 2. Keep the security software updated to receive the latest ARM‑compatible definitions and drivers. 3. Regularly back up important schoolwork to a secure cloud service or external drive in case of infection.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Many student laptops now use ARM processors.",
+     "source": 1,
+     "quote": "These chips are now turning up in more and more laptops – including models designed for students.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Antivirus products often lack support for ARM architecture.",
+     "source": 1,
+     "quote": "ARM support is far from universal among antivirus products, so finding reliable protection can be tricky.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Kaspersky’s security solutions can protect Windows 11 devices with ARM64 processors.",
+     "source": 1,
+     "quote": "Our security solutions can now protect Windows 11 devices with ARM64 processors, including laptops powered by Qualcomm Snapdragon chips.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Kaspersky Daily",
+     "owner": "kaspersky.com",
+     "url": "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/",
+     "published": "Thu, 24 Dec 2026 10:53:37 +0000",
+     "published_iso": "2026-12-24T10:53:37+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.kaspersky.com/blog/kaspersky-windows-arm-device-protection/58944/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Kaspersky Daily"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: kaspersky.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-24-kaspersky-notes-arm-laptops-face-antivirus-compatibility-cha-9d213",
+    "date": "2026-12-24",
+    "label": "Developing",
+    "score": 46
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 251,
+  "stories_considered": 14,
+  "published": 9,
+  "outlets": 29
+ }
+}
