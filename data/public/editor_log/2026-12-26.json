@@ -1,0 +1,91 @@
+[
+ {
+  "section": "threat",
+  "title": "Coinbase confirms deposit‑processing bug exploited to steal corporate crypto funds",
+  "verdict": "PUBLISH",
+  "truth": 55,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "threat",
+  "title": "Google discovers backdoor in Anacron packages affecting Debian, Ubuntu and Kali Linux",
+  "verdict": "PUBLISH",
+  "truth": 58,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA’s APOD Highlights Millet’s 1850 Starry Night Painting",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote so_what",
+   "editor: number '27' does not appear in any source"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "AI‑generated proof of generalized Riemann hypothesis announced by mathematician Levent Alpöge",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Gene‑level gut bacteria test identifies 90% of colorectal cancers from stool samples",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Arctic sea ice shelters diverse zooplankton community year‑round",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "INTERPOL operation seizes $142 million and identifies 5,760 cyber‑fraud suspects",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "No evidence Rep. Brandon Gill altered wife's skin tone in Christmas photo",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: So_what section includes advice/hype language ('Readers should be cautious...', 'Future monitoring...') which violates rule 4."
+  ],
+  "owners": 1
+ }
+]

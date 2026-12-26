@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-26",
+ "built_at": "2026-12-26T18:10:18.553867+00:00",
+ "stories": [
+  {
+   "id": "2026-12-26-coinbase-confirms-deposit-processing-bug-exploited-to-steal-235ad",
+   "date": "2026-12-26",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Coinbase confirms deposit‑processing bug exploited to steal corporate crypto funds",
+   "in_brief": "Coinbase said a bug in its deposit processing was exploited on Christmas Day, resulting in the theft of corporate cryptocurrency worth roughly $86 million. The company has patched the vulnerability and says customer funds were not affected.",
+   "so_what": "The incident highlights that even large, regulated exchanges can suffer internal financial losses from software flaws, underscoring the importance of rigorous code review and rapid incident response. While the stolen amount represents a small fraction of Coinbase’s $8.6 billion cash reserves, the breach could erode confidence among investors and partners if similar issues recur. Regulators may scrutinize the exchange’s internal controls and segregation of corporate versus customer assets. Observers will watch for any recovery of the stolen funds, further details on the bug’s mechanics, and whether other platforms review their deposit‑processing code to prevent comparable exploits.",
+   "what_to_do": "- Apply any security patches released by your exchange or wallet provider promptly.\n- Review and monitor deposit processing logs for anomalous activity.\n- Ensure corporate or organizational crypto holdings are stored separately from user funds and have multi‑factor controls.",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "Coinbase confirmed that a bug in its platform was exploited to steal corporate funds on Christmas Day.",
+     "source": 1,
+     "quote": "Coinbase later confirmed that threat actors had exploited a bug in its platform to steal corporate funds.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The vulnerability has been patched.",
+     "source": 2,
+     "quote": "the bug has been patched",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Approximately $86 million was withdrawn across 40 wallets linked to the incident.",
+     "source": 1,
+     "quote": "Lookonchain later reported that 40 cryptocurrency wallets, potentially controlled by the same actor, had withdrawn over $86 million from Coinbase",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+     "published": "Sat, 26 Dec 2026 10:32:34 -0500",
+     "published_iso": "2026-12-26T15:32:34+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+     "published_iso": "2026-12-25T17:19:21+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-26-google-discovers-backdoor-in-anacron-packages-affecting-debi-29a1d",
+   "date": "2026-12-26",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Google discovers backdoor in Anacron packages affecting Debian, Ubuntu and Kali Linux",
+   "in_brief": "Google security researchers found a privilege‑escalation backdoor in Anacron versions 2.3‑46 through 2.3‑53 that was shipped with Debian‑based distributions. The flaw lets an attacker with low‑level access run a 4 KB payload from /tmp as root.",
+   "so_what": "The discovery shows that supply‑chain attacks can persist for months in widely used Linux utilities, potentially exposing servers, workstations and embedded devices that rely on Anacron for scheduled tasks. Because the affected versions were distributed through Debian's unstable, testing and experimental branches and appeared in Ubuntu 26.10 and Kali Linux, many systems may already be vulnerable. The backdoor checks for a specific 4 KB file in /tmp, compares its SHA‑256 hash to a hidden value, and then executes the file’s contents with root privileges, giving attackers full control. Debian has reverted the malicious code in version 2.3‑53.1, but administrators must verify that their systems run a patched version. Watch for further advisories from distribution maintainers and for any indicators of compromise related to the /tmp/anacron‑* files.",
+   "what_to_do": "1. Update Anacron to version 2.3‑53.1 or later on all Debian, Ubuntu and Kali systems. 2. Verify the installed package version with the package manager (e.g., apt list --installed anacron). 3. Scan /tmp for files named anacron‑* and remove any suspicious 4 KB files.",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The backdoor affects Anacron versions 2.3‑46 through 2.3‑53.",
+     "source": 1,
+     "quote": "The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The backdoored Anacron package shipped with Ubuntu 26.10 and Kali Linux.",
+     "source": 1,
+     "quote": "The backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The backdoor can execute a 4 KB /tmp file matching a specific SHA‑256 hash as root.",
+     "source": 2,
+     "quote": "This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+     "published": "Fri, 25 Dec 2026 10:21:32 -0500",
+     "published_iso": "2026-12-25T15:21:32+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "published": "Fri, 25 Dec 2026 11:16:28 +0530",
+     "published_iso": "2026-12-25T05:46:28+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-159651"
+    }
+   ],
+   "truth": {
+    "total": 58,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-25-google-discovers-backdoor-in-anacron-packages-affecting-debi-29a1d",
+    "date": "2026-12-25",
+    "label": "Well-sourced",
+    "score": 58
+   }
+  },
+  {
+   "id": "2026-12-26-nasa-s-apod-highlights-millet-s-1850-starry-night-painting-92310",
+   "date": "2026-12-26",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA’s APOD Highlights Millet’s 1850 Starry Night Painting",
+   "in_brief": "NASA’s Astronomy Picture of the Day for 26 December 2026 features Jean‑François Millet’s 1850 oil painting “Starry Night.” The post notes the artwork’s depiction of meteors, Sirius and Orion, and previews a meteor‑rain image for the next day.",
+   "so_what": "The Astronomy Picture of the Day (APOD) is a widely-followed outreach tool that introduces the public to astronomical phenomena and cultural heritage. By showcasing Millet's 19th-century rural nightscape, NASA connects contemporary viewers with historical perspectives on dark-sky observation, emphasizing how light pollution has altered night visibility since the artist's time near Barbizon. The inclusion of recognizable celestial objects—Sirius in Canis Major and Orion's belt and sword—offers a concrete reference for amateur astronomers planning observations. The preview of a meteor-rain image for the following day signals an upcoming natural event that may interest sky-watchers and educators preparing lesson plans on meteoroid activity. Monitoring APOD updates will reveal the next day's image and any accompanying explanatory text, supporting ongoing public engagement with astronomy.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual report",
+   "claims": [
+    {
+     "claim": "The painting depicts a dark night sky with shooting stars, Sirius in Canis Major, and Orion’s belt and sword.",
+     "source": 1,
+     "quote": "It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The next day’s APOD image will be a meteor rain.",
+     "source": 1,
+     "quote": "Tomorrow's picture: meteor rain",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "NASA posted the Astronomy Picture of the Day on 26 December 2026 featuring Millet’s painting “Starry Night.”",
+     "source": 1,
+     "quote": "published Sat, 26 Dec 2026 05:05:00 +0000",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+     "published": "Sat, 26 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-26T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+   ],
+   "primary": [
+    {
+     "url": "http://interactive.britishart.yale.edu/critique-of-reason/394/starry-night",
+     "type": "linked official page",
+     "verified": false,
+     "label": "http://interactive.britishart.yale.edu/critique-of-reason/394/starry-night"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote so_what",
+     "editor: number '27' does not appear in any source"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-25-nasa-highlights-x-ray-view-of-young-stars-in-ngc-2264-c09ad",
+    "date": "2026-12-25",
+    "label": "Developing",
+    "score": 46
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "science"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 143,
+  "stories_considered": 8,
+  "published": 3,
+  "outlets": 23
+ }
+}
