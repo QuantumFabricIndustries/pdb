@@ -1,0 +1,509 @@
+{
+ "date": "2026-12-27",
+ "built_at": "2026-12-27T18:30:40.617351+00:00",
+ "stories": [
+  {
+   "id": "2026-12-27-vodafone-confirms-data-breach-affecting-fewer-than-25-000-uk-3febf",
+   "date": "2026-12-27",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Vodafone confirms data breach affecting fewer than 25,000 UK customers",
+   "in_brief": "Vodafone disclosed that an unauthorized third party accessed limited personal and payment information of under 25,000 UK customers on Dec. 22, 2026. The breach did not disrupt services but prompted notifications to customers, regulators and law‑enforcement.",
+   "so_what": "The incident highlights the ongoing risk of cyberattacks targeting telecom operators that store large volumes of personal and financial data. While Vodafone says no PINs, online banking credentials or passwords were taken, the exposure of email addresses, partial payment‑card details, bank account numbers and sort codes could enable phishing or fraud attempts. The breach underscores the importance of robust authentication methods, such as the smartphone app notifications and biometrics promoted by payment providers, and the need for swift incident response and customer communication. Regulators, including the UK Information Commissioner’s Office, are likely to scrutinize Vodafone’s security controls, and customers should monitor accounts for suspicious activity. Future watch points include any indication of data exfiltration and the effectiveness of Vodafone’s anti‑fraud measures.",
+   "what_to_do": "1. Review recent account statements for unauthorized transactions. 2. Enable two‑factor authentication on banking and payment apps. 3. Follow Vodafone’s fraud‑prevention guidance, including changing passwords for affected services.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Vodafone confirmed that fewer than 25,000 UK customers were affected and that limited personal and payment information was accessed.",
+     "source": 1,
+     "quote": "Vodafone told BleepingComputer that fewer than 25,000 customers were affected and that the information varied by customer.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The breach was discovered on December 22, 2026, and the affected systems were taken offline immediately.",
+     "source": 1,
+     "quote": "Vodafone confirmed that it discovered unauthorized access to its systems on December 22, 2026, and immediately took the affected systems offline.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The exposed data did not include PINs, online banking logins, or passwords.",
+     "source": 1,
+     "quote": "The data breach notification states that the exposed data does not include PINs, online banking logins, or passwords.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+     "published_iso": "2026-12-27T16:40:59+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+     "published_iso": "2026-12-26T08:47:44+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "published": "Sun, 27 Dec 2026 17:18:49 +0000",
+     "published_iso": "2026-12-27T17:18:49+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 60,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Yahoo, bleepingcomputer.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-27-north-korean-hackers-used-ai-tools-and-social-engineering-to-5e650",
+   "date": "2026-12-27",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "North Korean hackers used AI tools and social engineering to breach Binance staff and steal crypto",
+   "in_brief": "North Korean actors compromised at least five Binance employees and stole over $400 million in cryptocurrency from more than 1,400 victims, using AI tools and classic social engineering. The FBI’s “FaceStealer” operation highlights the growing role of generative AI in cyber‑crime.",
+   "so_what": "The breach demonstrates that major cryptocurrency platforms face significant risks from coordinated operations blending generative artificial intelligence with traditional social engineering. Attackers utilized various prominent AI models to streamline operations and manipulate communications. Law enforcement's focus on this campaign highlights growing concern over AI-assisted cybercrime. Entities managing digital assets must enhance defenses around AI-related technologies, strictly verify video-communication participants, and watch for unusual access behavior.",
+   "what_to_do": "1. Ensure all software, especially video‑conference and AI‑enabled applications, is updated to the latest security patches. 2. Enable multi‑factor authentication on all crypto‑exchange and financial accounts. 3. Verify the identity of participants in video calls through secondary channels before sharing screens or credentials.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "North Korean hackers compromised the computers of at least five workers at the crypto exchange Binance",
+     "source": 1,
+     "quote": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The FBI’s “FaceStealer” operation has stolen more than $400 million in crypto from over 1,400 victims",
+     "source": 1,
+     "quote": "the FBI says FaceStealer has resulted in more than $400 million in stolen crypto",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The attackers used AI tools including Google’s Gemini, Anthropic’s Claude, OpenAI’s ChatGPT and xAI’s Grok",
+     "source": 1,
+     "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "published": "Sat, 26 Dec 2026 21:30:32 +0000",
+     "published_iso": "2026-12-26T21:30:32+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Hacker News",
+     "owner": "ccc.de",
+     "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+     "published": "Sun, 27 Dec 2026 16:16:26 +0000",
+     "published_iso": "2026-12-27T16:16:26+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, ccc.de"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Copied word-for-word strings from source text regarding AI tools."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-27-prediction-markets-see-record-volume-as-reality-tv-betting-s-ddbc3",
+   "date": "2026-12-27",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Prediction markets see record volume as reality TV betting sparks controversy",
+   "in_brief": "Prediction market platforms reported record trading volumes in 2026, driven in part by new reality‑TV contracts, while regulators and lawmakers grapple with insider‑trading scandals. The surge raises questions about market oversight and the impact on viewers.",
+   "so_what": "The rapid growth of prediction markets has turned fan speculation into tradable contracts, with platforms like Kalshi and Polymarket handling the majority of activity. In 2026, monthly volume peaked at $30 billion in November, a 500 % increase from the previous year, and entertainment‑related markets alone generated more than $813 million through September. At the same time, high‑profile insider‑trading cases—such as a U.S. soldier charged over a $436,759 bet on a political event—have drawn regulatory attention, prompting state lawsuits and new integrity rules. Lawmakers from both parties are calling for stricter oversight, while platforms argue they are merely offering new formats for wagering. Observers will watch how courts and the CFTC address the blurred line between prediction contracts and gambling, and whether tighter rules will curb the influx of speculative betting on entertainment outcomes.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting of multiple sources",
+   "claims": [
+    {
+     "claim": "Prediction market volume hit a record $30 billion in November 2026, up 500 % from November 2025.",
+     "source": 2,
+     "quote": "In November, monthly prediction market volume set an all-time high of $30 billion, according to Prediction.com—that's up 500% from $5 billion in November 2025.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Kalshi’s entertainment markets pulled in more than $813 million in trading volume through September 25, 2026.",
+     "source": 1,
+     "quote": "Kalshi’s entertainment markets, including those for reality TV, pulled in more than $813 million in trading volume through September 25.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A U.S. soldier was charged over a $436,759 Polymarket bet on Maduro’s removal, marking a major insider‑trading scandal.",
+     "source": 2,
+     "quote": "Insider trading became the sector's defining scandal, led by a U.S. soldier charged over a $436,759 Polymarket bet on Maduro's removal.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Wired",
+     "owner": "Condé Nast",
+     "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+     "published": "Sat, 26 Dec 2026 11:00:00 +0000",
+     "published_iso": "2026-12-26T11:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+     "published": "Sun, 27 Dec 2026 15:01:03 +0000",
+     "published_iso": "2026-12-27T15:01:03+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+    "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers"
+   ],
+   "primary": [
+    {
+     "url": "https://www.energy.senate.gov/press/dem/heinrich-merkley-padilla-shaheen-schiff-rosen-cortez-masto-wyden-klobuchar-cftc-must-rein-in-wildfire-bets-on-prediction-markets/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.energy.senate.gov/press/dem/heinrich-merkley-padilla-shaheen-schiff-rosen-cortez-masto-wyden-klobuchar-cftc-must-rein-in-wildfire-bets-on-prediction-markets/"
+    }
+   ],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Condé Nast, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-27-geminid-meteor-shower-captured-over-china-s-mangyu-waterfall-2b641",
+   "date": "2026-12-27",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Geminid Meteor Shower captured over China's Mangyu Waterfall",
+   "in_brief": "NASA’s Astronomy Picture of the Day shows more than a hundred meteors recorded on Dec. 14‑15, 2026, streaking above the Mangyu Waterfall in Yunnan, China. The display is part of the annual Geminid meteor shower, whose particles come from asteroid 3200 Phaethon.",
+   "so_what": "The Geminid meteor shower is one of the most reliable annual celestial events, peaking in mid‑December each year. This year’s APOD image provides a vivid visual record of the shower’s intensity, illustrating how sand‑sized debris from asteroid 3200 Phaethon creates bright fireballs as it enters Earth’s atmosphere. Such observations help both amateur and professional astronomers track the shower’s activity and refine models of meteoroid streams. Future monitoring will focus on any variations in particle density or timing, which could inform studies of the parent asteroid’s composition and orbital evolution.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Over a hundred meteors were captured in successively added exposures taken over the night of December 14 and 15.",
+     "source": 1,
+     "quote": "Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province, China.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The meteors are part of the yearly Geminid Meteor Shower, which occurs in mid‑December.",
+     "source": 1,
+     "quote": "Meteors have been flowing out from the constellation Gemini. This was expected, as mid-December is the time of the yearly Geminid Meteor Shower.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Geminid meteors originate from sand‑sized bits expelled from asteroid 3200 Phaethon.",
+     "source": 1,
+     "quote": "The Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+     "published": "Sun, 27 Dec 2026 05:05:00 +0000",
+     "published_iso": "2026-12-27T05:05:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+    "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.mtu.edu/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.mtu.edu/"
+    },
+    {
+     "url": "http://interactive.britishart.yale.edu/critique-of-reason/394/starry-night",
+     "type": "linked official page",
+     "verified": false,
+     "label": "http://interactive.britishart.yale.edu/critique-of-reason/394/starry-night"
+    },
+    {
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-26-nasa-s-apod-highlights-millet-s-1850-starry-night-painting-92310",
+    "date": "2026-12-26",
+    "label": "Developing",
+    "score": 46
+   }
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 126,
+  "stories_considered": 8,
+  "published": 4,
+  "outlets": 20
+ }
+}

@@ -1,0 +1,87 @@
+[
+ {
+  "section": "threat",
+  "title": "Vodafone confirms data breach affecting fewer than 25,000 UK customers",
+  "verdict": "PUBLISH",
+  "truth": 60,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "North Korean hackers used AI tools and social engineering to breach Binance staff and steal crypto",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word strings from source text regarding AI tools."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Prediction markets see record volume as reality TV betting sparks controversy",
+  "verdict": "PUBLISH",
+  "truth": 47,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "Geminid Meteor Shower captured over China's Mangyu Waterfall",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Salt Substitute Use Remains Low Among U.S. Adults Despite Blood Pressure Benefits",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "Biomimetic coating mimics human skin to repel water and suppress flames",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "AI-generated proof of generalized Riemann hypothesis announced",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "INTERPOL operation seizes $142 million and identifies 5,760 cyber‑fraud suspects",
+  "verdict": "HOLD",
+  "truth": 19,
+  "reasons": [
+   "truth score 19 below publish bar 35"
+  ],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 1
+ }
+]
