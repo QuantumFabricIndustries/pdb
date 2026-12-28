@@ -1,0 +1,120 @@
+[
+ {
+  "section": "threat",
+  "title": "Mistral AI reports unauthorized access to Vibe sandboxes created Nov 3‑4, 2026",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Vodafone confirms data breach affecting under 25,000 UK customers",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Blackboard LMS taken offline after SSO breach, restoration underway",
+  "verdict": "PUBLISH",
+  "truth": 55,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "President Trump Declines to Sign AI Chip Export Bill but Will Let It Become Law",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Singapore charges Megaspeed with two offences over $162 million Nvidia server transfers",
+  "verdict": "PUBLISH",
+  "truth": 65,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Google outlines six ways Search can support 2027 New Year’s resolutions",
+  "verdict": "PUBLISH",
+  "truth": 48,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Included specific date (Dec 28, 2026) not supported by sources",
+   "editor: Investment or speculative analysis in so_what exceeding source facts"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "NASA Reports Record Growth in Artemis Accords Participation in 2026",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Headline mentions 'NASA reports' but the draft stated it as a bare fact; should attribute to NASA per source.",
+   "editor: So_what section includes speculation/hype ('never give up the Moon again', 'observers will watch') not strictly supported as objective analysis."
+  ],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "NASA’s CSDA Program Expands Use of Commercial Satellite Data",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "",
+  "verdict": "HOLD",
+  "truth": 6,
+  "reasons": [
+   "only 0 verified claim(s); need 2"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Anthropic Listed on Fraud Monitoring Site",
+  "verdict": "HOLD",
+  "truth": 6,
+  "reasons": [
+   "only 0 verified claim(s); need 2"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "AI-driven cyberattacks accelerate, prompting consumer safeguards",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

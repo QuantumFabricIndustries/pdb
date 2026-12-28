@@ -1,0 +1,1049 @@
+{
+ "date": "2026-12-28",
+ "built_at": "2026-12-28T23:26:33.152627+00:00",
+ "stories": [
+  {
+   "id": "2026-12-28-mistral-ai-reports-unauthorized-access-to-vibe-sandboxes-cre-da5ab",
+   "date": "2026-12-28",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Mistral AI reports unauthorized access to Vibe sandboxes created Nov 3‑4, 2026",
+   "in_brief": "Mistral AI disclosed that an unidentified third party accessed a limited number of Vibe sandbox environments created on November 3 and 4, 2026. The company says the intrusion was contained within hours and has urged customers to rotate or revoke any credentials stored in those sandboxes.",
+   "so_what": "The breach highlights the risk inherent in temporary cloud workspaces that handle source code, files and AI session data. Because the compromised sandboxes were active only during a narrow two‑day window, the exposure may be limited, but customers cannot be certain which specific assets were accessed. Mistral’s response—revoking stolen system credentials, decommissioning the affected environments and recommending credential rotation—mirrors standard incident‑response practices for cloud‑based development tools. Organizations using similar sandbox or CI/CD environments should review their secret‑management policies, monitor for anomalous activity, and ensure that any temporary credentials are short‑lived. Ongoing scrutiny of Mistral’s independent investigation and any further disclosures will be important for assessing broader supply‑chain implications.",
+   "what_to_do": "1. Rotate or revoke any credentials, API keys, or secrets that were stored in Vibe sandboxes created on Nov 3‑4, 2026. 2. Review account activity for unusual access or changes. 3. Ensure future sandbox sessions use short‑lived, limited‑scope credentials.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual incident report",
+   "claims": [
+    {
+     "claim": "Unauthorized access was confirmed for a limited number of Vibe sandboxes created on 3 and 4 November 2026",
+     "source": 1,
+     "quote": "Our investigation has just confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes created on 3 and 4 November 2026.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The unauthorized access was contained within hours and the compromised sandboxes were decommissioned",
+     "source": 1,
+     "quote": "The unauthorized third‑party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Mistral advised affected users to revoke or replace any credentials or secrets stored in the compromised sandboxes",
+     "source": 2,
+     "quote": "The AI company has advised affected users to replace any credentials and other secrets that may have been stored in compromised environments.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "published": "Mon, 28 Dec 2026 10:45:22 -0500",
+     "published_iso": "2026-12-28T15:45:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+     "published": "Mon, 28 Dec 2026 12:15:22 +0000",
+     "published_iso": "2026-12-28T12:15:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+     "published_iso": "2026-12-28T04:34:56+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-28-vodafone-confirms-data-breach-affecting-under-25-000-uk-cust-d9880",
+   "date": "2026-12-28",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Vodafone confirms data breach affecting under 25,000 UK customers",
+   "in_brief": "Vodafone said an unauthorised third party accessed limited information of fewer than 25,000 UK customers on Dec. 22, 2026. The breach did not disrupt the carrier’s voice or data services, but it may have exposed personal and payment details.",
+   "so_what": "The incident highlights the ongoing risk to large telecom operators that store extensive customer data, even when core communications remain intact. While Vodafone has taken the affected systems offline and reported the breach to UK authorities, the exposure of email addresses, bank account numbers and partial card details could lead to fraud attempts against the affected individuals. Consumers should be vigilant for suspicious activity and follow the company’s fraud‑prevention guidance. Regulators are likely to scrutinise Vodafone’s security controls as the UK faces a record year of cyberattacks, including AI‑driven threats. Watch for any follow‑up disclosures about how the attackers gained entry and whether any data was exfiltrated.",
+   "what_to_do": "1. Review recent account statements for unauthorized transactions. 2. Enable fraud alerts or monitoring with your bank. 3. Change passwords for Vodafone and any linked online accounts.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Fewer than 25,000 UK customers were affected by the breach",
+     "source": 1,
+     "quote": "Vodafone told BleepingComputer that fewer than 25,000 customers were affected and that the information varied by customer.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Unauthorized access was discovered on Dec. 22, 2026",
+     "source": 2,
+     "quote": "The company said it identified on Dec. 22 unauthorized access to limited parts of its digital environment and that it had taken affected services offline.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The incident did not affect Vodafone’s communications services",
+     "source": 2,
+     "quote": "British telecommunications company Vodafone said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo",
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+     "published_iso": "2026-12-27T16:40:59+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+     "published": "Mon, 28 Dec 2026 09:57:23 +0000",
+     "published_iso": "2026-12-28T09:57:23+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "published": "Sun, 27 Dec 2026 17:18:49 +0000",
+     "published_iso": "2026-12-27T17:18:49+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Yahoo, bleepingcomputer.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-27-vodafone-confirms-data-breach-affecting-fewer-than-25-000-uk-3febf",
+    "date": "2026-12-27",
+    "label": "Well-sourced",
+    "score": 60
+   }
+  },
+  {
+   "id": "2026-12-28-blackboard-lms-taken-offline-after-sso-breach-restoration-un-ae969",
+   "date": "2026-12-28",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Blackboard LMS taken offline after SSO breach, restoration underway",
+   "in_brief": "Blackboard shut down its global learning management system on Dec. 26 after an unauthorized party accessed some customer environments through a single sign‑on configuration issue. The company began restoring service on Dec. 27 and expects most users to be back online within 24‑36 hours.",
+   "so_what": "The outage affected nearly 1,000 institutions in more than 70 countries, disrupting online classes, exams and communications for universities and schools worldwide. Blackboard says the breach was limited to a \"limited number\" of customers, but data from those institutions may have been compromised. The incident highlights the risks of misconfigured SSO integrations in cloud‑based education platforms and underscores the need for strong identity‑provider controls. Administrators should review and tighten SSO settings, enable multi‑factor authentication, and monitor for suspicious activity. The situation also arrives as rival ed‑tech providers have faced similar attacks, suggesting broader targeting of the sector. Watch for further updates on the scope of compromised data and any attribution of the attackers.",
+   "what_to_do": "1. Review and correct your SSO configuration settings. 2. Enforce multi‑factor authentication for all users. 3. Monitor authentication logs for unusual activity and rotate any exposed credentials.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "Blackboard took its LMS service offline on December 26 at 2:30 AM EST after a security breach.",
+     "source": 1,
+     "quote": "The service was taken down on December 26 at 2:30 AM EST to limit the attacker's movement, implement security improvements, and investigate the incident.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The unauthorized access stemmed from a single sign‑on (SSO) configuration issue.",
+     "source": 1,
+     "quote": "The company said the unauthorized access stemmed from a single sign-on (SSO) configuration issue.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Restoration of the LMS began on the evening of December 27 with full availability expected within 24‑36 hours.",
+     "source": 1,
+     "quote": "As of December 27 at 6:30 PM ET, Blackboard began restoring services, with full availability expected to return over the following 24-36 hours.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+     "published": "Mon, 28 Dec 2026 16:37:41 -0500",
+     "published_iso": "2026-12-28T21:37:41+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+     "published": "Mon, 28 Dec 2026 09:04:53 +0000",
+     "published_iso": "2026-12-28T09:04:53+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.bu.edu/tech/2026/12/26/blackboard-is-down/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.bu.edu/tech/2026/12/26/blackboard-is-down/"
+    },
+    {
+     "url": "https://statuspage.syr.edu/incidents/2lsj4ctsr4jk",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://statuspage.syr.edu/incidents/2lsj4ctsr4jk"
+    }
+   ],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-28-president-trump-declines-to-sign-ai-chip-export-bill-but-wil-63555",
+   "date": "2026-12-28",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "President Trump Declines to Sign AI Chip Export Bill but Will Let It Become Law",
+   "in_brief": "President Donald Trump announced he will not sign the Export Controls Modernization Act of 2026, which tightens AI chip export limits to China, but will allow it to become law without his signature. The move follows unanimous congressional approval of the bill amid concerns over chip smuggling and national security.",
+   "so_what": "The president’s refusal to sign the legislation underscores the tension between U.S. security objectives and diplomatic relations with China. While the bill aims to prevent advanced AI chips, such as Nvidia’s Blackwell series, from reaching Chinese manufacturers, Trump argues it could damage the bilateral relationship and harm American workers. By allowing the bill to become law automatically, the administration signals a willingness to enforce stricter export controls without direct presidential endorsement, potentially prompting retaliatory measures from Beijing. Observers will watch for China’s response, possible trade restrictions, and how the new location‑verification requirements affect semiconductor companies and allied export policies.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "The Export Controls Modernization Act of 2026 was passed unanimously by Congress",
+     "source": 1,
+     "quote": "The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The bill bans the sale of Nvidia's most advanced Blackwell chips to China",
+     "source": 3,
+     "quote": "while banning the sale of Nvidia's more advanced Blackwell chips to China.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "President Donald Trump said he will not sign the Export Controls Modernization Act of 2026 but will allow it to become law without his signature",
+     "source": 3,
+     "quote": "Trump said in a post on Truth Social that he is refusing to sign the bipartisan legislation tightening export controls \"because it is not necessary, and does serious damage to our relationship with China.\" ... he would allow the Export Controls Modernization Act of 2026 to become law without his signature.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [3]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Business",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+     "published_iso": "2026-12-28T08:29:23+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "published": "2026-12-28T10:13:10-05:00",
+     "published_iso": "2026-12-28T15:13:10+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "published": "Mon, 28 Dec 2026 14:21:13 GMT",
+     "published_iso": "2026-12-28T14:21:13+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "published": "Sun, 27 Dec 2026 22:15:00 +0000",
+     "published_iso": "2026-12-27T22:15:00+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+   ],
+   "primary": [
+    {
+     "url": "https://guides.library.duke.edu/c.php?g=289725&p=1930933",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://guides.library.duke.edu/c.php?g=289725&p=1930933"
+    }
+   ],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Comcast, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-28-singapore-charges-megaspeed-with-two-offences-over-162-milli-1cfa8",
+   "date": "2026-12-28",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Singapore charges Megaspeed with two offences over $162 million Nvidia server transfers",
+   "in_brief": "Singapore prosecutors filed two charges against Megaspeed International for allegedly moving 576 servers containing Nvidia AI chips to another local firm. The case highlights concerns about illicit chip diversion and money‑laundering in the region.",
+   "so_what": "The charges mark the first time Singapore has brought criminal proceedings against a company over the movement of Nvidia chips, underscoring the nation’s tightening enforcement of anti‑corruption and export‑control laws. Authorities allege that Megaspeed conspired with Aperia International to transfer servers worth roughly $162 million to Superphi Pte Ltd, proceeds they say stem from prior fraud. If convicted, the firm could face fines of up to S$1 million per charge or twice the value of the alleged proceeds, a penalty that could significantly impact its operations and financial standing. The case adds to parallel U.S. investigations into chip diversion to China and may prompt further scrutiny of Singapore’s role as a hub for high‑value technology trade. Observers will watch for court outcomes, potential additional charges, and any regulatory changes affecting tech supply chains.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Singapore prosecutors filed two charges against Megaspeed related to the movement of Nvidia chips under anti‑corruption law",
+     "source": 1,
+     "quote": "On Monday, Megaspeed was handed two charges related to the movement of Nvidia chips under an anti-corruption law - making it the first country in the world to bring charges against the company.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Megaspeed is accused of transferring 576 servers containing Nvidia chips to another Singapore firm",
+     "source": 2,
+     "quote": "Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm, making it the seventh company to be charged.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC",
+      "Comcast"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "If convicted, Megaspeed could be fined up to S$1 million or twice the value of the proceeds per charge",
+     "source": 3,
+     "quote": "If convicted, Megaspeed faces a standard maximum fine on each charge of S$1 million or twice the value of the criminal proceeds involved, whichever is higher.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+     "published_iso": "2026-12-28T03:37:58+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "published": "Mon, 28 Dec 2026 01:31:56 -0500",
+     "published_iso": "2026-12-28T06:31:56+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "published": "Mon, 28 Dec 2026 17:16:45 GMT",
+     "published_iso": "2026-12-28T17:16:45+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Comcast, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-28-google-outlines-six-ways-search-can-support-2027-new-year-s-5cf45",
+   "date": "2026-12-28",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Google outlines six ways Search can support 2027 New Year’s resolutions",
+   "in_brief": "Google’s AI Blog outlines six ways its Search service can help users meet 2027 resolutions, from budgeting to travel planning. The post highlights recent spikes in search queries for topics like budgeting and reducing phone screen time.",
+   "so_what": "The guidance highlights Google's promotion of its AI-driven features in Search, including integration with tools like Google Wallet, Plaid, YouTube Music, and Google Calendar to assist users with financial planning, fitness, and offline activities.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward product guidance",
+   "claims": [
+    {
+     "claim": "Search queries for “on a budget” reached an all‑time high in 2026",
+     "source": 1,
+     "quote": "Searches for “on a budget” hit an all-time high in 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Search queries for “how to be on your phone less” were the most frequent in 2026",
+     "source": 1,
+     "quote": "“How to be on your phone less” was searched more than ever in 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Search queries for “language courses” peaked in January 2026",
+     "source": 1,
+     "quote": "Searches for “language courses” hit an all-time high in January 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Google AI Blog",
+     "owner": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "published": "Mon, 28 Dec 2026 16:00:00 +0000",
+     "published_iso": "2026-12-28T16:00:00+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+   ],
+   "primary": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Google AI Blog"
+    }
+   ],
+   "truth": {
+    "total": 48,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: Google"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Included specific date (Dec 28, 2026) not supported by sources",
+     "editor: Investment or speculative analysis in so_what exceeding source facts"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-28-nasa-reports-record-growth-in-artemis-accords-participation-2a898",
+   "date": "2026-12-28",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA Reports Record Growth in Artemis Accords Participation in 2026",
+   "in_brief": "NASA announced that 20 new nations signed the Artemis Accords in 2026, bringing the total to 79 members and raising the proportion of participating global nations to roughly 40%. The expansion supports collaborative lunar exploration, data sharing, interoperability, and debris mitigation.",
+   "so_what": "The increase in signatories expands the international framework for peaceful and responsible lunar activities. With about 40% of the world's nations now participating, NASA is facilitating broader technical cooperation, including the submission of scientific payloads for upcoming 2027 landers and future Artemis missions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straight factual reporting",
+   "claims": [
+    {
+     "claim": "A record 20 nations signed the Artemis Accords in 2026, bringing the total to 79 by year’s end",
+     "source": 1,
+     "quote": "A record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s end with Kazakhstan’s signing in December.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "About 40% of the world’s nations are working with NASA through the Artemis Accords",
+     "source": 1,
+     "quote": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Four CubeSats from signatory countries were launched aboard Artemis II",
+     "source": 1,
+     "quote": "four CubeSats from Artemis Accords signatories Argentina, Germany, the Kingdom of Saudi Arabia, and the Republic of Korea were launched aboard Artemis II",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+     "published": "Mon, 28 Dec 2026 20:58:44 +0000",
+     "published_iso": "2026-12-28T20:58:44+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Headline mentions 'NASA reports' but the draft stated it as a bare fact; should attribute to NASA per source.",
+     "editor: So_what section includes speculation/hype ('never give up the Moon again', 'observers will watch') not strictly supported as objective analysis."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-28-nasa-s-csda-program-expands-use-of-commercial-satellite-data-0ff8d",
+   "date": "2026-12-28",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA’s CSDA Program Expands Use of Commercial Satellite Data",
+   "in_brief": "NASA’s Commercial Satellite Data Acquisition (CSDA) program has awarded contracts to 23 commercial providers and evaluates their data against five quality criteria. The effort aims to integrate higher‑resolution commercial observations into NASA’s Earth‑system science and applications missions.",
+   "so_what": "By formalizing access to commercial Earth‑observing data, NASA seeks to augment its own satellite fleet with higher spatial resolution, more frequent, and taskable observations. The CSDA program’s evaluation framework—covering accessibility, metadata accuracy, product quality, user support, and scientific usefulness—ensures that commercial datasets meet the standards required for research and operational use. This partnership could accelerate climate monitoring, disaster response, and resource management by providing near‑real‑time, validated data. Future watch points include how many additional providers join the program, the outcomes of ongoing data assessments, and any resulting enhancements to NASA’s forecasting and modeling capabilities.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "NASA established the Commercial Satellite Data Acquisition (CSDA) Program to evaluate and use commercial Earth observation data.",
+     "source": 1,
+     "quote": "To further explore commercial satellite data’s potential ... NASA established the Commercial Satellite Data Acquisition (CSDA) Program.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The CSDA Program has awarded contracts to 23 commercial satellite data providers.",
+     "source": 1,
+     "quote": "To date, the CSDA Program has awarded contracts to 23 commercial satellite data providers",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The CSDA Program evaluates commercial data against five criteria: accessibility, metadata accuracy, product quality, user support, and usefulness for Earth system science.",
+     "source": 1,
+     "quote": "the CSDA Program requires commercial providers to submit data products for evaluation to ensure they meet five criteria: Accessibility of vendor-supplied imagery and data; Accuracy and completeness of metadata; Quality of vendor-supplied imagery and/or data; Quality of user support services; Usefulness of data for advancing Earth system science research and applications",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+     "published": "Mon, 28 Dec 2026 15:25:51 +0000",
+     "published_iso": "2026-12-28T15:25:51+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.esa.int/",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.esa.int/"
+    },
+    {
+     "url": "https://earth.esa.int/eogateway/activities/edap",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://earth.esa.int/eogateway/activities/edap"
+    },
+    {
+     "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 237,
+  "stories_considered": 11,
+  "published": 8,
+  "outlets": 32
+ }
+}
