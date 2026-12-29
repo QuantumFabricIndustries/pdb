@@ -1,0 +1,1190 @@
+{
+ "date": "2026-12-29",
+ "built_at": "2026-12-29T20:52:41.017137+00:00",
+ "stories": [
+  {
+   "id": "2026-12-29-papercut-releases-emergency-patches-for-seven-flaws-after-ze-5ed0d",
+   "date": "2026-12-29",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "PaperCut releases emergency patches for seven flaws after zero‑day attacks",
+   "in_brief": "PaperCut issued updates for its NG and MF print‑management software to fix seven vulnerabilities, some of which were used in AI‑assisted zero‑day attacks on internet‑exposed servers. The vendor urges immediate patching and additional hardening for all installations.",
+   "so_what": "The patches address critical and high‑severity bugs that allow remote code execution, privilege escalation, and unauthorized configuration changes. Because the flaws affect all PaperCut NG and MF versions on Windows, Linux and macOS, any organization using these products is potentially exposed, especially if the servers are reachable from the internet. Attackers have been observed chaining up to four of the vulnerabilities to gain full control of the application server. While the updates close the known flaws, PaperCut warns that installing them does not guarantee removal of an existing compromise, recommending verification of servers for signs of intrusion and, if needed, rebuilding from clean backups. Administrators should also block inbound internet traffic to unpatched servers and monitor for the vendor‑provided indicators of compromise.",
+   "what_to_do": "1. Apply the latest PaperCut NG/MF updates (versions 26.0.8 or 25.0.15) on all Windows, Linux, and macOS installations. 2. Block inbound internet access to PaperCut servers until the patches are verified. 3. Scan servers for compromise using the IoCs supplied by PaperCut and, if infection is suspected, rebuild the Application Server from a clean backup.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based vendor advisory with multiple sources",
+   "claims": [
+    {
+     "claim": "PaperCut released emergency updates that fix seven vulnerabilities, some of which were exploited in zero‑day attacks.",
+     "source": 1,
+     "quote": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Attackers chained up to four of the flaws to achieve remote code execution on internet‑facing servers.",
+     "source": 3,
+     "quote": "\"Attacks chained up to 4 vulnerabilities and multiple steps to obtain remote code execution,\" the bulletin says.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "All versions of PaperCut NG and MF on Windows, Linux and macOS are affected and must be upgraded to the 25.x or 26.x branches.",
+     "source": 3,
+     "quote": "All versions of NG and MF on Windows, Linux and macOS are affected.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "published": "Tue, 29 Dec 2026 15:36:45 -0500",
+     "published_iso": "2026-12-29T20:36:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "published": "Tue, 29 Dec 2026 08:42:00 +0000",
+     "published_iso": "2026-12-29T08:42:00+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+     "published": "Tue, 29 Dec 2026 09:06:54 +0530",
+     "published_iso": "2026-12-29T03:36:54+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-160619",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-160619"
+    },
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-160620",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cve.org/CVERecord?id=CVE-2026-160620"
+    }
+   ],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-29-halopsa-zero-day-exploited-vendor-urges-self-hosted-users-of-f7f81",
+   "date": "2026-12-29",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "HaloPSA zero‑day exploited; vendor urges self‑hosted users offline",
+   "in_brief": "A publicly released exploit chain for HaloPSA allows unauthenticated remote code execution with SYSTEM privileges. Halo has taken its hosted service offline and issued patches, while urging self‑hosted customers to disconnect and update.",
+   "so_what": "The Halo2Shell vulnerability exposes a critical flaw in a platform widely used by managed service providers and internal IT teams for ticketing, billing, and client communications. Because the exploit requires no authentication, attackers can create admin API keys, reset passwords and execute code at SYSTEM level, potentially compromising customer data and downstream environments. Halo responded by shutting down its hosted instances across six regions, applying web‑application firewall rules, and releasing patches for both the zero‑day and additional flaws. However, self‑hosted deployments remain at risk until the vendor’s fix is applied, and indicators of compromise have been published. Organizations should verify whether any of their HaloPSA servers are internet‑exposed, monitor for the listed IoCs, and be prepared to isolate any compromised systems.",
+   "what_to_do": "1. Disconnect any self‑hosted HaloPSA servers from the internet until the patch is applied. 2. Apply the latest HaloPSA update that includes the Halo2Shell fix (downloaded from Halo’s official channels). 3. Review Halo’s published indicators of compromise and scan for signs of exploitation.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting from multiple sources",
+   "claims": [
+    {
+     "claim": "The Halo2Shell exploit allows unauthenticated remote code execution with SYSTEM privileges.",
+     "source": 1,
+     "quote": "The exploit requires no authentication and can lead to remote code execution with SYSTEM privileges.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Halo took all hosted instances offline on December 27‑28 as a precaution and began rolling out patches.",
+     "source": 2,
+     "quote": "Halo reacted immediately, applying Web Application Firewall (WAF) rules across hosted instances and then taking them offline while working on a patch.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Huntress observed 223 exploit requests from three IP addresses targeting the vulnerability.",
+     "source": 2,
+     "quote": "Cybersecurity firm Huntress observed Halo2Shell exploitation against one organization. The activity involved 223 exploit requests coming from three IP addresses.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+     "published": "Mon, 28 Dec 2026 14:59:35 -0500",
+     "published_iso": "2026-12-28T19:59:35+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+     "published": "Tue, 29 Dec 2026 10:25:43 +0000",
+     "published_iso": "2026-12-29T10:25:43+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+     "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+     "published_iso": "2026-12-28T03:49:24+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 65,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-29-mistral-ai-reports-unauthorized-access-to-vibe-sandboxes-cre-1f18f",
+   "date": "2026-12-29",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Mistral AI reports unauthorized access to Vibe sandboxes created Nov. 3‑4, 2026",
+   "in_brief": "Mistral AI disclosed that an unidentified third party accessed a limited number of its Vibe sandboxes on November 3 and 4, 2026. The company says the intrusion was contained within hours and has urged customers to rotate any credentials stored in those environments.",
+   "so_what": "The breach highlights the risk inherent in temporary cloud workspaces that handle source code, files, and AI session data. Because the compromised sandboxes were active only during a two‑day window, any code or secrets placed there could have been copied without the customers’ knowledge. Mistral’s response—revoking stolen system credentials, decommissioning the affected sandboxes, and advising users to replace stored secrets—aims to limit further exposure. Organizations using similar sandboxed AI tools should audit their usage patterns, ensure that sensitive data is not left in short‑lived environments, and monitor for unusual activity after such incidents. Ongoing investigations may reveal how the attacker gained initial access, which could inform broader security measures for AI‑driven development platforms.",
+   "what_to_do": "1. Rotate or revoke any credentials, API keys, or secrets that were stored in Vibe sandboxes created on November 3‑4, 2026. 2. Review your Mistral AI account for any suspicious activity or unauthorized sessions. 3. Disable or delete any unused Vibe sandbox environments and limit future use of temporary workspaces for sensitive code.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "An unidentified third party accessed a limited number of Vibe sandboxes created on November 3 and 4, 2026.",
+     "source": 1,
+     "quote": "Our investigation has just confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes created on 3 and 4 November 2026.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The unauthorized access was contained within hours and the compromised sandboxes were decommissioned.",
+     "source": 1,
+     "quote": "The unauthorized third‑party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Mistral AI advised affected customers to revoke or rotate any secrets or credentials stored in the compromised sandboxes.",
+     "source": 1,
+     "quote": "Mistral began emailing affected customers on December 24, urging them to revoke or rotate any secrets or credentials that may have been stored in their temporary Vibe environments.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "published": "Mon, 28 Dec 2026 10:45:22 -0500",
+     "published_iso": "2026-12-28T15:45:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+     "published": "Mon, 28 Dec 2026 12:15:22 +0000",
+     "published_iso": "2026-12-28T12:15:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+     "published_iso": "2026-12-28T04:34:56+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-28-mistral-ai-reports-unauthorized-access-to-vibe-sandboxes-cre-da5ab",
+    "date": "2026-12-28",
+    "label": "Well-sourced",
+    "score": 68
+   }
+  },
+  {
+   "id": "2026-12-29-anthropic-disables-undisclosed-device-fingerprinting-test-in-75c16",
+   "date": "2026-12-29",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic disables undisclosed device‑fingerprinting test in Claude Desktop app",
+   "in_brief": "Anthropic removed a hidden module that collected extensive system data from Claude Desktop after it was uncovered by a researcher. The company says the feature was a limited fraud‑prevention test that ran on a small share of users in mid‑December.",
+   "so_what": "The removal of the Umber Finch module highlights growing scrutiny of AI tools that gather detailed telemetry without clear user notice. While Anthropic frames the code as a short‑lived test aimed at curbing account abuse, the breadth of data—ranging from hardware identifiers to activity counters—exceeds typical application telemetry and raised privacy concerns among users and security analysts. The company has pledged to delete the collected data and to be more transparent in future testing. Observers will watch whether Anthropic’s revised policies and disclosures satisfy regulators and whether similar fingerprinting practices appear in other AI products.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "Anthropic disabled a device‑fingerprinting mechanism in Claude Desktop after it was discovered",
+     "source": 1,
+     "quote": "Anthropic has disabled a device‑fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data‑collection module called Umber Finch.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The scanning component performed 153 native system queries and generated a report containing 136 data fields",
+     "source": 1,
+     "quote": "Wild Variable found that the scanning component (resources/umber-finch.bin) performed 153 native system queries and generated a report containing 136 data fields.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The test ran from December 15 to December 27, 2026 on fewer than 10 percent of Free, Pro, Max and Ultra accounts",
+     "source": 2,
+     "quote": "ran between December 15th and December 27th on fewer than 10 percent of Free, Pro, Max, and Ultra accounts.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+     "published": "Mon, 28 Dec 2026 10:23:54 -0500",
+     "published_iso": "2026-12-28T15:23:54+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "published": "2026-12-29T06:11:29-05:00",
+     "published_iso": "2026-12-29T11:11:29+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+     "published": "Tue, 29 Dec 2026 16:40:41 +0000",
+     "published_iso": "2026-12-29T16:40:41+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Vox Media, Yahoo, bleepingcomputer.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-29-singapore-charges-megaspeed-with-two-counts-over-162-million-e1d8d",
+   "date": "2026-12-29",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Singapore charges Megaspeed with two counts over $162 million Nvidia server transfers",
+   "in_brief": "Singapore prosecutors filed two charges against Megaspeed International for allegedly moving 576 servers containing Nvidia AI chips to another local firm. The case adds to a growing international probe into the company’s dealings with advanced computing hardware.",
+   "so_what": "The charges mark the first time a jurisdiction has brought criminal proceedings against Megaspeed, the Singapore‑based firm at the centre of a wider scandal involving Nvidia CEO Jensen Huang’s personal connections and alleged Chinese espionage. Authorities say the servers, valued at roughly $162 million, were transferred in partnership with Aperia International and sold to Superphi, a move they allege constituted proceeds of fraud. A conviction could impose a fine of up to S$1 million or twice the value of the alleged proceeds, underscoring Singapore’s tough stance on money‑laundering and export‑control evasion. The case runs alongside a U.S. investigation into similar export‑control violations, highlighting the transnational nature of the dispute and prompting closer scrutiny of supply‑chain compliance for AI hardware exporters.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "balanced reporting",
+   "claims": [
+    {
+     "claim": "Megaspeed allegedly conspired with Aperia International in 2024 to move the servers to Superphi",
+     "source": 1,
+     "quote": "Megaspeed and a firm called Aperia International allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "npr.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "A conviction could lead to a fine of up to S$1 million or twice the value of the proceeds",
+     "source": 1,
+     "quote": "A convicted company can face a fine of up to 1m Singapore dollars (£602,000; $770,000) or twice the value of the criminal proceeds if that figure is higher.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Singapore prosecutors filed two charges against Megaspeed for transferring 576 Nvidia‑chip servers worth about $162 million",
+     "source": 2,
+     "quote": "Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm, making it the seventh company to be charged. The servers were worth $161.8 million.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [2]: 162"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+     "published_iso": "2026-12-28T03:37:58+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "NPR Technology",
+     "owner": "npr.org",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "published": "Mon, 28 Dec 2026 01:31:56 -0500",
+     "published_iso": "2026-12-28T06:31:56+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "published": "Mon, 28 Dec 2026 17:16:45 GMT",
+     "published_iso": "2026-12-28T17:16:45+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "TechCrunch",
+     "owner": "Yahoo",
+     "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+     "published": "Mon, 28 Dec 2026 21:24:37 +0000",
+     "published_iso": "2026-12-28T21:24:37+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Comcast, Yahoo, npr.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-28-singapore-charges-megaspeed-with-two-offences-over-162-milli-1cfa8",
+    "date": "2026-12-28",
+    "label": "Well-sourced",
+    "score": 65
+   }
+  },
+  {
+   "id": "2026-12-29-top-ai-ceos-to-testify-before-house-energy-and-commerce-comm-3a1ae",
+   "date": "2026-12-29",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Top AI CEOs to testify before House Energy and Commerce Committee on Feb. 9",
+   "in_brief": "House Democrats announced that CEOs of five leading AI firms will appear at a congressional hearing on February 9. The hearing will focus on AI safety as Democrats seek to shape regulatory rules.",
+   "so_what": "The scheduled testimony marks one of the first major congressional hearings on artificial intelligence after Democrats secured majorities in both chambers in the 2026 midterms. By calling the leaders of Anthropic, Alphabet, Meta, OpenAI and SpaceX, lawmakers aim to gather direct input on safety, cybersecurity and potential legislation, reflecting growing public concern about AI risks. The hearing could influence forthcoming policy, including the House’s AI \"bill of rights\" released by presumptive Speaker Hakeem Jeffries. Stakeholders will watch for any commitments the CEOs make regarding safety standards or support for upcoming bills, as well as how the committee’s questions shape future regulatory frameworks.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "CEOs of Anthropic, Alphabet, Meta, OpenAI and SpaceX will testify before Congress on February 9.",
+     "source": 1,
+     "quote": "Anthropic CEO Dario Amodei, Alphabet CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk will appear on Feb. 9.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Rep. Frank Pallone announced the hearing as incoming chair of the House Energy and Commerce Committee.",
+     "source": 1,
+     "quote": "Rep. Frank Pallone, D-N.J., the incoming chair of the House Energy and Commerce Committee, announced on Tuesday that...",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Democrats have won decisive majorities in both the House and Senate in the 2026 midterms and plan to regulate AI.",
+     "source": 1,
+     "quote": "Since winning decisive majorities in both the House and Senate in the 2026 midterms, Democrats have vowed to check AI leaders and regulate the quickly evolving technology.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The hearing will focus on AI safety and cybersecurity incidents involving the companies' models.",
+     "source": 2,
+     "quote": "Members of Congress are likely to grill the CEOs on AI safety issues and cybersecurity incidents involving their companies' models.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "published": "Tue, 29 Dec 2026 19:01:43 GMT",
+     "published_iso": "2026-12-29T19:01:43+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+     "published": "Tue, 29 Dec 2026 18:23:59 +0000",
+     "published_iso": "2026-12-29T18:23:59+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+   ],
+   "primary": [
+    {
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    }
+   ],
+   "truth": {
+    "total": 64,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      5,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-29-nasa-releases-colorful-image-of-orion-a-highlighting-young-s-0849c",
+   "date": "2026-12-29",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA releases colorful image of Orion A highlighting young stars",
+   "in_brief": "NASA published a new image of the Orion A cloud on Dec. 16, 2026 showing its gas and dust structure. The picture combines visible light with X‑ray data that reveal active young stars within the region.",
+   "so_what": "Orion A is one of the Milky Way’s largest star‑forming clouds, and the new composite image helps scientists study how dense gas collapses into stars. By overlaying X‑ray observations from NASA’s Chandra and ESA’s XMM‑Newton, researchers can pinpoint where young stellar objects are emitting high‑energy radiation and driving powerful winds. This insight improves models of stellar birth and the feedback processes that shape galactic evolution. Future observations will track how these young stars influence their surroundings and may refine estimates of star‑formation rates across the galaxy.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual report",
+   "claims": [
+    {
+     "claim": "NASA released an image of Orion A on Dec. 16, 2026",
+     "source": 1,
+     "quote": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The image combines visible light with X‑ray data from Chandra and XMM‑Newton",
+     "source": 1,
+     "quote": "X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Orion A clouds are ideal locations for star formation",
+     "source": 1,
+     "quote": "Clouds like this are ideal locations for star formation",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+     "published": "Tue, 29 Dec 2026 15:23:02 +0000",
+     "published_iso": "2026-12-29T15:23:02+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-25-nasa-highlights-x-ray-view-of-young-stars-in-ngc-2264-c09ad",
+    "date": "2026-12-25",
+    "label": "Developing",
+    "score": 46
+   }
+  },
+  {
+   "id": "2026-12-29-nasa-reports-record-participation-in-artemis-accords-as-2027-1df50",
+   "date": "2026-12-29",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA reports record participation in Artemis Accords as 2027 approaches",
+   "in_brief": "NASA says 40% of the world’s nations are now partners in the Artemis Accords and a record 20 nations have signed. The growth means about two‑thirds of Outer Space Treaty parties have joined the framework for lunar exploration.",
+   "so_what": "The Artemis Accords provide a set of principles for transparent, peaceful, responsible and safe space activities, and expanding membership strengthens international coordination for lunar missions. With roughly two‑thirds of the nations bound by the 1967 Outer Space Treaty now also adhering to the Accords, the framework could become the de‑facto standard for future lunar and deep‑space projects. This broader participation may facilitate joint technology development, shared infrastructure, and clearer rules for resource use on the Moon, potentially reducing geopolitical friction. Observers will watch how the expanded partnership influences upcoming Artemis missions, commercial lunar ventures, and any future negotiations on space resource governance.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "40% of the world’s nations are working with NASA through the Artemis Accords.",
+     "source": 1,
+     "quote": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "About two‑thirds of the countries that are parties to the 1967 Outer Space Treaty have signed the Artemis Accords.",
+     "source": 1,
+     "quote": "about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "A record 20 nations have signed the Artemis Accords.",
+     "source": 1,
+     "quote": "A record 20 nations",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+     "published": "Mon, 28 Dec 2026 20:58:44 +0000",
+     "published_iso": "2026-12-28T20:58:44+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-28-nasa-reports-record-growth-in-artemis-accords-participation-2a898",
+    "date": "2026-12-28",
+    "label": "Well-sourced",
+    "score": 59
+   }
+  },
+  {
+   "id": "2026-12-29-video-of-2025-philadelphia-crash-misrepresented-as-post-stri-9a8d4",
+   "date": "2026-12-29",
+   "section": "myth",
+   "verdict": "PUBLISH",
+   "headline": "Video of 2025 Philadelphia crash misrepresented as post‑strike Havana footage",
+   "in_brief": "A video circulating online was claimed to show the aftermath of U.S. strikes on Cuba in December 2026. Fact‑checkers identified the footage as a January 2025 airplane crash in Philadelphia.",
+   "so_what": "The misrepresentation illustrates how outdated or unrelated footage can be repurposed to amplify false narratives about geopolitical events. In this case, the claim leveraged heightened tensions after a real U.S. strike on a Cuban naval shipyard, exploiting public anxiety to spread misinformation. Verification methods such as reverse‑image searches, geolocation of background landmarks, and cross‑checking timestamps revealed the video’s true origin. The incident underscores the importance of critical evaluation of visual content, especially when it appears to corroborate dramatic claims. Audiences and platforms should prioritize source verification to prevent the amplification of unverified or deceptive material, which can distort public perception and policy discourse.",
+   "what_to_do": "Check the video’s date, location markers and original source before sharing; use reverse‑image search and geolocation tools to verify authenticity.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual correction",
+   "claims": [
+    {
+     "claim": "The video was falsely linked to the aftermath of U.S. strikes on Cuba in December 2026",
+     "source": 1,
+     "quote": "Old video falsely linked to aftermath of US strikes on Cuba.",
+     "status": "verified",
+     "corroborated_by": [
+      "leadstories.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The footage actually shows an airplane crash in Philadelphia in 2025",
+     "source": 1,
+     "quote": "The video is authentic, but it shows an airplane crash in Philadelphia in 2025, not the streets of Havana following U.S. strikes in December 2026.",
+     "status": "verified",
+     "corroborated_by": [
+      "leadstories.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The video predates the Cuban strike by almost two years, making it impossible to depict that event",
+     "source": 2,
+     "quote": "The footage predates the American military action by almost one year and 11 months.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Snopes",
+     "owner": "snopes.com",
+     "url": "https://www.snopes.com/fact-check/us-strikes-cuba-video/",
+     "published": "Tue, 29 Dec 2026 00:51:00 +0000",
+     "published_iso": "2026-12-29T00:51:00+00:00",
+     "kind": "factcheck",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Lead Stories",
+     "owner": "leadstories.com",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-aftermath-of-us-military-strike-in-cuba-in-december-2026.html",
+     "published": "2026-12-28T17:35:36Z",
+     "published_iso": "2026-12-28T17:35:36+00:00",
+     "kind": "factcheck",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.snopes.com/fact-check/us-strikes-cuba-video/",
+    "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-aftermath-of-us-military-strike-in-cuba-in-december-2026.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 55,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: leadstories.com, snopes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "myth"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 347,
+  "stories_considered": 14,
+  "published": 9,
+  "outlets": 34
+ }
+}
