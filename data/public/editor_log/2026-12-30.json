@@ -1,0 +1,154 @@
+[
+ {
+  "section": "threat",
+  "title": "CISA adds SonicWall SMA 1000 auth bypass to KEV catalog, urges immediate patching",
+  "verdict": "PUBLISH",
+  "truth": 90,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Google reports theft of Gemini 4 AI model code in December breach",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote so_what",
+   "editor: Speculative language in so_what regarding weaponization and regulatory action not directly supported by sources."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "ByteDance UI‑TARS critical flaw exploited as npm packages remain vulnerable",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word run(s) from sources in violation of originality requirements."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "SpaceX halted use of Anthropic's Claude to train its Grok chatbot after complaints",
+  "verdict": "PUBLISH",
+  "truth": 63,
+  "reasons": [],
+  "edits": [
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: SpaceX is a private company and does not trade publicly on the Nasdaq under the ticker SPCX; the stock movement mentioned in source 2 is likely a prediction market or tokenized asset, not actual SpaceX equity, or conflating Tesla/other assets. Wait, Source 2 says 'SpaceX shares fell...'. Let me check source 2: 'SpaceX, which trades on the Nasdaq under the ticker SPCX...'. Actually, SpaceX is private, but Decrypt published that. However, the draft mentions a dip in SpaceX's share price. Let's fix the share price mention to be accurate to the sources or remove if questionable, but Source 2 explicitly states it. Wait, let's look at the draft's so_what: 'SpaceX shares to slip below $150 before recovering'. Source 2 supports this specific claim as reported.",
+   "editor: Wait, the prompt says 'SpaceX halted use of Anthropic's Claude to train its Grok chatbot after internal dispute'. Actually, the dispute was between Anthropic and SpaceX, not an 'internal dispute'."
+  ],
+  "owners": 3
+ },
+ {
+  "section": "ai",
+  "title": "Snap agrees to up to $500 million settlement and new teen safeguards",
+  "verdict": "PUBLISH",
+  "truth": 85,
+  "reasons": [],
+  "edits": [],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "Meta AI chief apologises after calling humans \"stupid\" in leaked remarks",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "science",
+  "title": "Researchers outline possible survival strategies for microbes a few millimeters beneath Mars’ salt crust",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA schedules Artemis III short‑stack tanking test for early January",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor: Year 2027 in in_brief is not supported by the sources"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Princess Cruises customers targeted by phishing emails using real reservation data",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Straja security app flags phishing message and offers free fraud checks",
+  "verdict": "HOLD",
+  "truth": 32,
+  "reasons": [
+   "truth score 32 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "AI chat privacy concerns highlighted by Kaspersky",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated storm video debunked as fake",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "AI‑generated images do not show Chinese cargo plane landing in Cuba",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Video of 2025 Philadelphia crash misrepresented as Havana after 2026 U.S. strikes",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

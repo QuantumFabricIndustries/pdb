@@ -1,0 +1,1204 @@
+{
+ "date": "2026-12-30",
+ "built_at": "2026-12-30T20:20:38.781875+00:00",
+ "stories": [
+  {
+   "id": "2026-12-30-cisa-adds-sonicwall-sma-1000-auth-bypass-to-kev-catalog-urge-52aaf",
+   "date": "2026-12-30",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "CISA adds SonicWall SMA 1000 auth bypass to KEV catalog, urges immediate patching",
+   "in_brief": "CISA confirmed that the SonicWall SMA 1000 authentication bypass (CVE‑2026‑152654) is being exploited and placed it in the Known Exploited Vulnerabilities catalog. The agency ordered federal agencies to apply the SonicWall patch and restrict access by Dec 31, 2026.",
+   "so_what": "The confirmation that CVE‑2026‑152654 is actively exploited raises the risk profile for any organization using SonicWall SMA 1000 appliances, which are common for VPN access in government, large enterprises, and managed‑service providers. Exploitation allows unauthenticated attackers to bypass authentication and potentially hijack the underlying operating system when SSH is reachable. While the binding directive applies only to federal entities, CISA’s recommendation extends to the private sector, emphasizing risk‑based vulnerability management. Administrators should verify that they are running a fixed firmware version and, if patching cannot be completed immediately, limit exposure by blocking inbound SSH and restricting the management interface to trusted networks. Monitoring for signs of compromise, such as unexpected outbound connections from the appliance, will help detect any successful intrusion.",
+   "what_to_do": "1. Update SonicWall SMA 1000 appliances to the fixed release (12.4.3‑03670 or later). 2. If patching is delayed, block inbound SSH and restrict the management console to trusted IPs. 3. Review logs for unauthorized access attempts and verify that the management interface is not exposed publicly.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "CISA confirmed that CVE‑2026‑152654 is now being exploited in attacks and added it to its Known Exploited Vulnerabilities (KEV) Catalog",
+     "source": 1,
+     "quote": "On Monday, CISA confirmed that CVE-2026-152654 is now being exploited in attacks and added it to its Known Exploited Vulnerabilities (KEV) Catalog",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SonicWall advises users running 12.4.3-03670 and 12.4.* older versions to upgrade immediately to the fixed release",
+     "source": 1,
+     "quote": "Users running 12.4.3-03670 (platform-hotfix) and 12.4.* older versions immediately upgrade to the mentioned fixed release version to address these vulnerabilities",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "CISA urged federal agencies to patch the SMA 1000 vulnerability by Dec 31, 2026, per Binding Operational Directive 26‑04",
+     "source": 2,
+     "quote": "CISA urges federal agencies to patch all three security defects by December 31, noting that forensic triage is required for the SonicWall and Six Apart flaws, in line with BOD 26-04 requirements",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+     "published": "Tue, 29 Dec 2026 04:16:32 -0500",
+     "published_iso": "2026-12-29T09:16:32+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+     "published": "Wed, 30 Dec 2026 17:34:33 +0000",
+     "published_iso": "2026-12-30T17:34:33+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+     "published_iso": "2026-12-30T05:18:45+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+   ],
+   "primary": [
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+     "type": "CISA KEV: actively exploited",
+     "verified": true,
+     "label": "CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+    },
+    {
+     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-152654",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://nvd.nist.gov/vuln/detail/cve-2026-152654"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "type": "official record",
+     "verified": true,
+     "label": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "truth": {
+    "total": 90,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-30-google-reports-theft-of-gemini-4-ai-model-code-in-december-b-5686a",
+   "date": "2026-12-30",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Google reports theft of Gemini 4 AI model code in December breach",
+   "in_brief": "Google disclosed that a hacker exploited an employee‑credential flaw to breach a cloud testing environment on Dec. 24‑25, 2026 and stole code for Gemini 4 Hydrogen and Carbon. The company says it blocked the intruder and found no evidence of data tampering or access to other models.",
+   "so_what": "The breach highlights the ongoing risks credential-based attacks pose to cloud testing environments hosting AI assets. Although Google reports no compromise of customer data, training data, or unreleased models, the theft of source code from Gemini 4 Hydrogen and Carbon points to broader efforts by threat actors to target AI intellectual property.",
+   "what_to_do": "1. Review and rotate any employee credentials that have access to AI development or testing environments. 2. Enforce multi‑factor authentication and least‑privilege access for cloud resources. 3. Deploy monitoring to detect unusual code‑exfiltration activity and block suspicious accounts promptly.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "The cyber intrusion took place on December 24 and 25, 2026, exploiting a vulnerability involving an employee credential to breach a testing environment and steal code from Gemini 4 Hydrogen and Carbon.",
+     "source": 1,
+     "quote": "The cyberattack occurred on December 24 and 25... The attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment, stealing code from two publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Google blocked the attacker’s access and found no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+     "source": 1,
+     "quote": "Google's security teams have since blocked the attacker's access to the environment... \"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" read the SEC filing.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Alphabet disclosed the breach as a material cybersecurity incident in a Form 8‑K filing with the SEC.",
+     "source": 3,
+     "quote": "Alphabet disclosed the breach to the SEC as a material cybersecurity incident.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [3]: 8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "published": "Tue, 29 Dec 2026 10:00:16 -0500",
+     "published_iso": "2026-12-29T15:00:16+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "published": "Tue, 29 Dec 2026 21:41:48 +0530",
+     "published_iso": "2026-12-29T16:11:48+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+     "published": "Tue, 29 Dec 2026 20:34:57 +0000",
+     "published_iso": "2026-12-29T20:34:57+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+   ],
+   "primary": [
+    {
+     "url": "https://arxiv.org/abs/2504.13146",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://arxiv.org/abs/2504.13146"
+    }
+   ],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, decrypt.co, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote so_what",
+     "editor: Speculative language in so_what regarding weaponization and regulatory action not directly supported by sources."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-30-bytedance-ui-tars-critical-flaw-exploited-as-npm-packages-re-6c9a1",
+   "date": "2026-12-30",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "ByteDance UI‑TARS critical flaw exploited as npm packages remain vulnerable",
+   "in_brief": "A maximum‑severity vulnerability (CVE‑2026‑81735) in ByteDance’s open‑source UI‑TARS AI agent is being actively exploited, and the fix has not been released to the npm packages that developers download. The issue allows unauthenticated command execution on MCP servers that listen on all network interfaces.",
+   "so_what": "The vulnerability lets attackers execute arbitrary shell commands and manage files on systems running the affected server components. Although the developer addressed the flaw in the GitHub repository, the updated code was omitted from the official package registry, leaving several widely used packages vulnerable. Thousands of downloads continued to serve the insecure software. An additional DNS-rebinding flaw also remains unexposed to proper validation, permitting attacks from internal network pages or rogue browser extensions. Teams should audit their deployments and restrict server accessibility.",
+   "what_to_do": "1. Stop using the vulnerable UI‑TARS npm packages; build from the patched GitHub source or switch to stdio mode. 2. Ensure MCP servers run in stdio mode or bind only to localhost. 3. Isolate or firewall UI‑TARS instances from untrusted networks.",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "CVE‑2026‑81735 is a critical RCE flaw in ByteDance’s UI‑TARS that is being exploited in attacks to execute commands without authentication.",
+     "source": 1,
+     "quote": "Hackers exploit critical RCE flaw in ByteDance AI agent... is being exploited in attacks to execute commands without authentication.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The vulnerable npm packages mcp‑http‑server 1.2.4, @agent‑infra/mcp‑server‑commands 1.2.29 and @agent‑infra/mcp‑server‑filesystem 1.2.29 have not been updated with the fix.",
+     "source": 2,
+     "quote": "The affected NPM packages include mcp-http-server 1.2.4, @agent-infra/mcp-server-commands 1.2.29, and @agent-infra/mcp-server-filesystem 1.2.29.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "ByteDance fixed the code on GitHub on July 1 but never published the fix to npm, and the repository was archived on November 9 2026.",
+     "source": 2,
+     "quote": "On July 1, ByteDance reverted the default... the company merged the fix to GitHub but never pushed it to NPM. On November 9, 2026, the repository was archived, becoming read‑only.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "published": "Tue, 29 Dec 2026 14:17:32 -0500",
+     "published_iso": "2026-12-29T19:17:32+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "published": "Wed, 30 Dec 2026 08:22:42 +0000",
+     "published_iso": "2026-12-30T08:22:42+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+     "published": "Tue, 29 Dec 2026 13:20:25 +0530",
+     "published_iso": "2026-12-29T07:50:25+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Copied word-for-word run(s) from sources in violation of originality requirements."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-30-spacex-halted-use-of-anthropic-s-claude-to-train-its-grok-ch-4c1a9",
+   "date": "2026-12-30",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "SpaceX halted use of Anthropic's Claude to train its Grok chatbot after complaints",
+   "in_brief": "SpaceX shut down projects that used Anthropic’s Claude model to train its Grok AI after Anthropic complained. The move highlights ongoing tensions over AI model distillation between competing firms.",
+   "so_what": "The shutdown underscores a growing conflict in the artificial-intelligence industry over the practice of distillation—using a larger model’s outputs to train a competing system. Anthropic’s terms forbid competitors from leveraging Claude’s responses for their own models, and engineers reportedly used workarounds including personal accounts and third-party services. When Anthropic’s leadership raised the issue in November, SpaceX responded by revoking access for engineers and ending the data-collection effort. The episode illustrates how corporate disputes over AI data can affect market perception.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "SpaceX shut down projects that used Anthropic’s Claude model to train its Grok chatbot after Anthropic complained",
+     "source": 1,
+     "quote": "SpaceX reportedly shut down projects involving hundreds of workers who had been using Anthropic's models to train Grok.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SpaceX shares fell more than 3% and dropped below $150 following the report",
+     "source": 2,
+     "quote": "Shares of Elon Musk’s SpaceX fell more than 3% Wednesday after the New York Times reported that the company shut down projects that used Anthropic’s Claude to train Grok... SpaceX... fell as low as $148.91 before recovering slightly to $149.78, down 3.06% on the day.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic prohibits competitors from using Claude’s outputs to train rival models",
+     "source": 2,
+     "quote": "Anthropic prohibits competitors from using Claude’s answers to train rival models.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+     "published": "Wed, 30 Dec 2026 18:56:55 +0000",
+     "published_iso": "2026-12-30T18:56:55+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+     "published": "Wed, 30 Dec 2026 17:46:32 +0000",
+     "published_iso": "2026-12-30T17:46:32+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Hacker News",
+     "owner": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "published": "Wed, 30 Dec 2026 18:09:34 +0000",
+     "published_iso": "2026-12-30T18:09:34+00:00",
+     "kind": "community",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 63,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: Yahoo, decrypt.co, nytimes.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: SpaceX is a private company and does not trade publicly on the Nasdaq under the ticker SPCX; the stock movement mentioned in source 2 is likely a prediction market or tokenized asset, not actual SpaceX equity, or conflating Tesla/other assets. Wait, Source 2 says 'SpaceX shares fell...'. Let me check source 2: 'SpaceX, which trades on the Nasdaq under the ticker SPCX...'. Actually, SpaceX is private, but Decrypt published that. However, the draft mentions a dip in SpaceX's share price. Let's fix the share price mention to be accurate to the sources or remove if questionable, but Source 2 explicitly states it. Wait, let's look at the draft's so_what: 'SpaceX shares to slip below $150 before recovering'. Source 2 supports this specific claim as reported.",
+     "editor: Wait, the prompt says 'SpaceX halted use of Anthropic's Claude to train its Grok chatbot after internal dispute'. Actually, the dispute was between Anthropic and SpaceX, not an 'internal dispute'."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-30-snap-agrees-to-up-to-500-million-settlement-and-new-teen-saf-0faed",
+   "date": "2026-12-30",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Snap agrees to up to $500 million settlement and new teen safeguards",
+   "in_brief": "Snap Inc. has settled with a coalition of U.S. attorneys general, agreeing to pay up to $500 million and to add a 90‑minute daily screen‑time limit and other protections for users aged 13‑17. The deal, pending court approval, aims to address claims that the platform was designed to be addictive to minors.",
+   "so_what": "The settlement marks the latest in a series of state‑led actions targeting social‑media companies over alleged harms to children’s mental health. By committing $350 million initially, with the potential to rise to $500 million if more states join, Snap will fund youth‑mental‑health programs and implement controls such as daily time caps, nighttime restrictions, algorithmic‑feed options, and a default seven‑day chat‑retention period for teens. These measures could set a de‑facto industry standard, prompting other platforms to adopt similar safeguards to avoid comparable litigation. Watch for court approvals, the rollout of the new features beginning February 1 2027, and whether additional states join the agreement, which would increase the payout and broaden the protections.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based settlement reporting",
+   "claims": [
+    {
+     "claim": "Snap will pay around $350 million initially, with the total potentially rising to $500 million if more states join",
+     "source": 1,
+     "quote": "The firm expects to pay $350m initially, with the figure potentially rising to $500m if additional states join.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Snap agreed to a 90‑minute daily screen‑time limit for teens, reducible to one hour if competitors follow",
+     "source": 1,
+     "quote": "Snap agreed to set the daily time limit to 90 minutes but reduce it to 1 hour if competitors such as TikTok agree to similar terms.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The settlement includes a default seven‑day chat retention period for teen users",
+     "source": 4,
+     "quote": "It’s also making some changes to the platform, like a default seven-day chat retention period for teens.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 18:02:06 GMT",
+     "published_iso": "2026-12-30T18:02:06+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+     "published": "2026-12-30T10:23:46-05:00",
+     "published_iso": "2026-12-30T15:23:46+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+     "published": "Wed, 30 Dec 2026 19:20:59 GMT",
+     "published_iso": "2026-12-30T19:20:59+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+     "published": "Wed, 30 Dec 2026 17:24:54 +0000",
+     "published_iso": "2026-12-30T17:24:54+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+    "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/"
+   ],
+   "primary": [
+    {
+     "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+    }
+   ],
+   "truth": {
+    "total": 85,
+    "label": "Confirmed",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Comcast, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4
+  },
+  {
+   "id": "2026-12-30-meta-ai-chief-apologises-after-calling-humans-stupid-in-leak-458d1",
+   "date": "2026-12-30",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Meta AI chief apologises after calling humans \"stupid\" in leaked remarks",
+   "in_brief": "Meta’s chief AI officer Alexandr Wang was recorded calling humans \"stupid\" and using a slur at a private retreat, then issued an apology on X. The incident highlights internal debates about AI’s societal impact.",
+   "so_what": "Wang’s comments, captured at a private event for startup founders, underscore a growing tension between the optimistic public messaging of major tech firms and more alarmist views held by some AI leaders. By suggesting AI will out‑perform humans in business and reshape wealth distribution, Wang raises questions about future labor markets, regulatory responses, and the concentration of power among a few AI labs. Meta’s swift apology aims to limit reputational damage, but the remarks may fuel scrutiny from policymakers, investors, and the public regarding the company’s AI strategy and its broader economic implications. Observers will watch how Meta frames its AI narrative and whether any policy proposals emerge to address the concerns Wang raised.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting of factual statements",
+   "claims": [
+    {
+     "claim": "Wang called humans \"stupid\" and used a slur in the leaked audio",
+     "source": 1,
+     "quote": "We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Wang apologized on X, describing his language as \"totally dumb\" and \"wrong\"",
+     "source": 1,
+     "quote": "The AI boss apologised for his language, calling it \"totally dumb\" and \"wrong\" on X.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Wang suggested AI could outperform humans in business and change wealth distribution",
+     "source": 1,
+     "quote": "Wang also suggested AI could outperform humans in business, changing how wealth is distributed.",
+     "status": "verified",
+     "corroborated_by": [
+      "Yahoo"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 15:32:19 GMT",
+     "published_iso": "2026-12-30T15:32:19+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "published": "2026-12-29T17:44:41-05:00",
+     "published_iso": "2026-12-29T22:44:41+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+     "published": "Tue, 29 Dec 2026 22:49:58 +0000",
+     "published_iso": "2026-12-29T22:49:58+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: BBC, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-30-researchers-outline-possible-survival-strategies-for-microbe-aa319",
+   "date": "2026-12-30",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "Researchers outline possible survival strategies for microbes a few millimeters beneath Mars’ salt crust",
+   "in_brief": "Scientists propose that any surviving Martian microbes might live just 1–2 mm under a translucent salt crust, becoming active for fewer than 100 hours each Martian year. The idea highlights multiple adaptations—shelter, dormancy, water‑absorbing salts and chemical tolerance—needed to endure the planet’s extreme environment.",
+   "so_what": "The proposal, published in PNAS Nexus, offers a concrete target for future missions seeking present‑day life on Mars, shifting the search from surface sampling to near‑surface habitats such as salt crusts, lava tubes and the deep subsurface. By identifying specific physiological traits—prolonged dormancy, hygroscopic salt use, and resistance to perchlorate brines—the researchers provide testable hypotheses for instrumentation and drilling strategies. If missions can detect biosignatures in these protected niches, it would reshape our understanding of planetary habitability and the resilience of life. Watch for upcoming rover payload designs that may incorporate drills capable of reaching millimeter‑scale depths and sensors tuned to detect metabolic activity during brief active periods.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral scientific speculation",
+   "claims": [
+    {
+     "claim": "Life could exist just one to two millimeters beneath a Martian salt crust and be active for fewer than 100 hours per year",
+     "source": 1,
+     "quote": "If life still exists on Mars, it could be hiding just one or two millimeters beneath a crust of salt, becoming active for fewer than 100 hours each Martian year.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Martian microbes would need to shelter underground or in lava tubes and spend long periods dormant",
+     "source": 1,
+     "quote": "Schulze-Makuch and Finster suggest that Martian microbes could find shelter underground or inside lava tubes. They might also spend long stretches of time dormant, briefly resuming their biological activities when conditions improve.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Survival would require adaptations such as hygroscopic salts and tolerance to concentrated perchlorate brines",
+     "source": 2,
+     "quote": "obtain water from atmospheric water vapor using hygroscopic salts; possess biochemical adaptations to tolerate concentrated chlorate or perchlorate brines or extremely low water availability",
+     "status": "verified",
+     "corroborated_by": [
+      "sciencedaily.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "ScienceDaily",
+     "owner": "sciencedaily.com",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+     "published": "Wed, 30 Dec 2026 10:49:22 EST",
+     "published_iso": "2026-12-30T15:49:22+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+     "published": "Wed, 30 Dec 2026 07:00:08 EST",
+     "published_iso": "2026-12-30T12:00:08+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+    "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: phys.org, sciencedaily.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-30-nasa-schedules-artemis-iii-short-stack-tanking-test-for-earl-db831",
+   "date": "2026-12-30",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA schedules Artemis III short‑stack tanking test for early January",
+   "in_brief": "NASA will conduct a tanking test of the Space Launch System short‑stack configuration no earlier than Jan. 6 at Kennedy Space Center to load the core stage with liquid hydrogen and oxygen and verify new quick‑disconnect interfaces.",
+   "so_what": "The short‑stack tanking test is a critical step before Artemis III, the mission that will send astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA astronaut Luca Parmitano to low‑Earth orbit for rendezvous and docking trials. By exercising the final ten minutes of the countdown and measuring leak rates, NASA aims to confirm that the redesigned propellant interfaces meet safety limits before they are used on future lunar launches. Successful validation will help maintain launch reliability as NASA plans to coordinate multiple large rockets for upcoming lunar missions, reducing risk to crew and schedule. Observers will watch for test results on interface performance and any identified issues that could affect the Artemis III timeline.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "NASA will conduct a tanking test no earlier than Wednesday, Jan. 6, of the SLS rocket in its short‑stack configuration.",
+     "source": 1,
+     "quote": "the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
+     "source": 1,
+     "quote": "The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "NASA rolled the SLS short stack on Dec. 28 from the Vehicle Assembly Building to Launch Pad 39B.",
+     "source": 1,
+     "quote": "NASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+     "published": "Wed, 30 Dec 2026 19:21:39 +0000",
+     "published_iso": "2026-12-30T19:21:39+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor: Year 2027 in in_brief is not supported by the sources"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2026-12-30-ai-chat-privacy-concerns-highlighted-by-kaspersky-129ce",
+   "date": "2026-12-30",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "AI chat privacy concerns highlighted by Kaspersky",
+   "in_brief": "Kaspersky warns that conversations with cloud‑based AI chatbots can be accessed by developers, human moderators, and law enforcement. The lack of true end‑to‑end encryption means personal data shared with bots may be exposed.",
+   "so_what": "The article explains that, unlike traditional messaging apps, AI chat services cannot rely on end‑to‑end encryption because the server must decrypt prompts to generate replies. Consequently, developers may read user inputs, and flagged content can be reviewed by humans. Law‑enforcement requests can also compel companies to hand over chat logs, which may be used as evidence. Users often must adjust privacy settings to opt out of data‑training uses, but many remain unaware of these defaults. This raises broader concerns about the privacy of sensitive information—medical images, financial records, or personal photos—shared with AI. As AI assistants become more integrated into daily workflows, monitoring policy changes and understanding platform privacy controls will be essential to protect personal data.",
+   "what_to_do": "1. Review and adjust the privacy settings of any AI chatbot you use to opt out of data‑training where possible. 2. Avoid sharing highly sensitive personal information (e.g., medical images, financial details) with cloud‑based AI services. 3. Keep your device secure and regularly check for spyware or unauthorized apps that could capture your data.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Chatbot developers can access your conversations and even have real people read them – solely to improve their models, of course.",
+     "source": 1,
+     "quote": "Chatbot developers can access your conversations and even have real people read them – solely to improve their models, of course.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Many services let you opt out of having your data used to train AI models, but you often have to change your privacy settings to do so.",
+     "source": 1,
+     "quote": "Many services let you opt out of having your data used to train AI models, but you often have to change your privacy settings to do so.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "AI companies also share users’ conversations with law enforcement upon request, and those conversations can be used as evidence in court.",
+     "source": 1,
+     "quote": "AI companies also share users’ conversations with law enforcement upon request, and those conversations can be used as evidence in court.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Kaspersky Daily",
+     "owner": "kaspersky.com",
+     "url": "https://www.kaspersky.com/blog/homomorphic-encryption-for-ai-chatbots/58955/",
+     "published": "Mon, 28 Dec 2026 20:29:05 +0000",
+     "published_iso": "2026-12-28T20:29:05+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.kaspersky.com/blog/homomorphic-encryption-for-ai-chatbots/58955/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.cs.cmu.edu/~odonnell/hits09/gentry-homomorphic-encryption.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cs.cmu.edu/~odonnell/hits09/gentry-homomorphic-encryption.pdf"
+    },
+    {
+     "url": "https://www.kaspersky.com/blog/homomorphic-encryption-for-ai-chatbots/58955/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Kaspersky Daily"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: kaspersky.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 342,
+  "stories_considered": 14,
+  "published": 9,
+  "outlets": 33
+ }
+}

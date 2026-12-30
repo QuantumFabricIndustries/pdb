@@ -12249,5 +12249,120 @@
    "https://www.snopes.com/fact-check/us-strikes-cuba-video/",
    "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-aftermath-of-us-military-strike-in-cuba-in-december-2026.html"
   ]
+ },
+ {
+  "id": "2026-12-30-cisa-adds-sonicwall-sma-1000-auth-bypass-to-kev-catalog-urge-52aaf",
+  "date": "2026-12-30",
+  "section": "threat",
+  "headline": "CISA adds SonicWall SMA 1000 auth bypass to KEV catalog, urges immediate patching",
+  "label": "Confirmed",
+  "score": 90,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+  ]
+ },
+ {
+  "id": "2026-12-30-google-reports-theft-of-gemini-4-ai-model-code-in-december-b-5686a",
+  "date": "2026-12-30",
+  "section": "threat",
+  "headline": "Google reports theft of Gemini 4 AI model code in December breach",
+  "label": "Developing",
+  "score": 51,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+  ]
+ },
+ {
+  "id": "2026-12-30-bytedance-ui-tars-critical-flaw-exploited-as-npm-packages-re-6c9a1",
+  "date": "2026-12-30",
+  "section": "threat",
+  "headline": "ByteDance UI‑TARS critical flaw exploited as npm packages remain vulnerable",
+  "label": "Well-sourced",
+  "score": 68,
+  "also_covered_urls": [
+   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+  ]
+ },
+ {
+  "id": "2026-12-30-spacex-halted-use-of-anthropic-s-claude-to-train-its-grok-ch-4c1a9",
+  "date": "2026-12-30",
+  "section": "ai",
+  "headline": "SpaceX halted use of Anthropic's Claude to train its Grok chatbot after complaints",
+  "label": "Well-sourced",
+  "score": 63,
+  "also_covered_urls": [
+   "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+   "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+  ]
+ },
+ {
+  "id": "2026-12-30-snap-agrees-to-up-to-500-million-settlement-and-new-teen-saf-0faed",
+  "date": "2026-12-30",
+  "section": "ai",
+  "headline": "Snap agrees to up to $500 million settlement and new teen safeguards",
+  "label": "Confirmed",
+  "score": 85,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+   "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/"
+  ]
+ },
+ {
+  "id": "2026-12-30-meta-ai-chief-apologises-after-calling-humans-stupid-in-leak-458d1",
+  "date": "2026-12-30",
+  "section": "ai",
+  "headline": "Meta AI chief apologises after calling humans \"stupid\" in leaked remarks",
+  "label": "Well-sourced",
+  "score": 68,
+  "also_covered_urls": [
+   "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+  ]
+ },
+ {
+  "id": "2026-12-30-researchers-outline-possible-survival-strategies-for-microbe-aa319",
+  "date": "2026-12-30",
+  "section": "science",
+  "headline": "Researchers outline possible survival strategies for microbes a few millimeters beneath Mars’ salt crust",
+  "label": "Well-sourced",
+  "score": 57,
+  "also_covered_urls": [
+   "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html"
+  ]
+ },
+ {
+  "id": "2026-12-30-nasa-schedules-artemis-iii-short-stack-tanking-test-for-earl-db831",
+  "date": "2026-12-30",
+  "section": "science",
+  "headline": "NASA schedules Artemis III short‑stack tanking test for early January",
+  "label": "Well-sourced",
+  "score": 59,
+  "also_covered_urls": [
+   "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+  ]
+ },
+ {
+  "id": "2026-12-30-ai-chat-privacy-concerns-highlighted-by-kaspersky-129ce",
+  "date": "2026-12-30",
+  "section": "scam",
+  "headline": "AI chat privacy concerns highlighted by Kaspersky",
+  "label": "Developing",
+  "score": 46,
+  "also_covered_urls": [
+   "https://www.kaspersky.com/blog/homomorphic-encryption-for-ai-chatbots/58955/"
+  ]
  }
 ]
