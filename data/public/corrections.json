@@ -768,5 +768,49 @@
   "from_score": 46,
   "to_score": 59,
   "note": "Rating changed from Developing (46) to Well-sourced (59) as new evidence came in."
+ },
+ {
+  "date": "2026-12-31",
+  "story_id": "2026-12-31-google-gemini-ai-code-breach-investigated-by-fbi-2f4e5",
+  "prior_id": "2026-12-30-google-reports-theft-of-gemini-4-ai-model-code-in-december-b-5686a",
+  "headline": "Google Gemini AI code breach investigated by FBI",
+  "from": "Developing",
+  "to": "Well-sourced",
+  "from_score": 51,
+  "to_score": 56,
+  "note": "Rating changed from Developing (51) to Well-sourced (56) as new evidence came in."
+ },
+ {
+  "date": "2026-12-31",
+  "story_id": "2026-12-31-snap-agrees-to-up-to-500-million-settlement-and-new-teen-saf-0faed",
+  "prior_id": "2026-12-30-snap-agrees-to-up-to-500-million-settlement-and-new-teen-saf-0faed",
+  "headline": "Snap agrees to up to $500 million settlement and new teen safeguards",
+  "from": "Confirmed",
+  "to": "Well-sourced",
+  "from_score": 85,
+  "to_score": 72,
+  "note": "Rating changed from Confirmed (85) to Well-sourced (72) as new evidence came in."
+ },
+ {
+  "date": "2026-12-31",
+  "story_id": "2026-12-31-spacex-shuts-down-internal-projects-using-anthropic-s-claude-57d39",
+  "prior_id": "2026-12-30-spacex-halted-use-of-anthropic-s-claude-to-train-its-grok-ch-4c1a9",
+  "headline": "SpaceX shuts down internal projects using Anthropic's Claude to train Grok chatbot",
+  "from": "Well-sourced",
+  "to": "Developing",
+  "from_score": 63,
+  "to_score": 36,
+  "note": "Rating changed from Well-sourced (63) to Developing (36) as new evidence came in."
+ },
+ {
+  "date": "2026-12-31",
+  "story_id": "2026-12-31-meta-ai-chief-apologises-after-leaked-remarks-on-humans-and-a2dd2",
+  "prior_id": "2026-12-30-meta-ai-chief-apologises-after-calling-humans-stupid-in-leak-458d1",
+  "headline": "Meta AI chief apologises after leaked remarks on humans and AI",
+  "from": "Well-sourced",
+  "to": "Developing",
+  "from_score": 68,
+  "to_score": 54,
+  "note": "Rating changed from Well-sourced (68) to Developing (54) as new evidence came in."
  }
 ]

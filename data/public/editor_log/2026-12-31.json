@@ -1,0 +1,162 @@
+[
+ {
+  "section": "threat",
+  "title": "Zoho reports data breach after social‑engineering attack on employee accounts",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "Google Gemini AI code breach investigated by FBI",
+  "verdict": "PUBLISH",
+  "truth": 56,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: so_what field contained speculative and hype language ('growing risk to advanced machine-learning assets', 'aid adversaries in reverse-engineering', 'national-security dimension', 'Future SEC filings or security-research reports may reveal') which violates rule 4.",
+   "editor: what_to_do field contained generic security advice rather than direct actions based on the news, and included potential investment/trading hints in source texts that must be avoided."
+  ],
+  "owners": 4
+ },
+ {
+  "section": "threat",
+  "title": "Coinbase reports $87.5 million loss from Solana deposit bug, no customer funds affected",
+  "verdict": "PUBLISH",
+  "truth": 43,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking",
+   "editor rewrote headline",
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: Draft includes speculation in so_what and generic advice in what_to_do not strictly supported by sources."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "President Trump signs Death Bets Act banning war and death prediction market contracts",
+  "verdict": "PUBLISH",
+  "truth": 50,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor: Copied word-for-word run from source"
+  ],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Snap agrees to up to $500 million settlement and new teen safeguards",
+  "verdict": "PUBLISH",
+  "truth": 72,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 4
+ },
+ {
+  "section": "ai",
+  "title": "SpaceX shuts down internal projects using Anthropic's Claude to train Grok chatbot",
+  "verdict": "PUBLISH",
+  "truth": 36,
+  "reasons": [],
+  "edits": [
+   "removed 1 claim(s) that failed fact-checking"
+  ],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "California storms force Rose Parade postponement amid record El Niño",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA to conduct Artemis III short‑stack tanking test starting Jan. 6",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: in_brief mentions year 2027 which is not supported by sources",
+   "editor: so_what includes unverified details about the mission crew and flight profile not found in the source text"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "money",
+  "title": "Meta AI chief apologises after leaked remarks on humans and AI",
+  "verdict": "PUBLISH",
+  "truth": 54,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "scam",
+  "title": "Princess Cruises customers targeted by phishing emails with real reservation data",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Physical access risks to embedded devices highlighted by Kaspersky",
+  "verdict": "PUBLISH",
+  "truth": 46,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Pangram AI‑detection platform does not train models on user submissions, fact‑check finds",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: Viral Suitcase Rescue Video Is a Staged Skit",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: Jane Fonda Did Not Say She Is “Truly Ashamed Of America”",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]

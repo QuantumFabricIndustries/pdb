@@ -1,0 +1,1392 @@
+{
+ "date": "2026-12-31",
+ "built_at": "2026-12-31T20:37:30.912095+00:00",
+ "stories": [
+  {
+   "id": "2026-12-31-zoho-reports-data-breach-after-social-engineering-attack-on-1d2f4",
+   "date": "2026-12-31",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Zoho reports data breach after social‑engineering attack on employee accounts",
+   "in_brief": "Zoho confirmed that attackers compromised two employee work accounts and accessed customer records, exposing personal and billing details. The company says it has blocked the attackers, secured the accounts and is notifying affected customers.",
+   "so_what": "The breach highlights the risk of social‑engineering attacks that can bypass technical defenses by targeting employee credentials. While Zoho states that login credentials, passwords, authentication tokens, and payment card numbers were not accessed, exposed information such as names, job titles, email addresses, phone numbers, company details, and billing data could be used for targeted phishing or payment‑fraud schemes. Organizations using Zoho’s suite should be vigilant for fraudulent communications that reference real invoices or renewal dates, and verify any payment‑related requests through independent channels. Ongoing investigations may reveal additional compromised data or further attacker activity, so monitoring for updates from Zoho and relevant authorities is advisable.",
+   "what_to_do": "1. Verify any payment or invoice request that includes Zoho‑related details through a known, trusted contact method. 2. Remind staff to never share passwords, one‑time codes, or backup codes via email or phone, and to report suspicious login prompts. 3. Review and tighten email filtering and multi‑factor authentication for all Zoho accounts.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Zoho confirmed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+     "source": 1,
+     "quote": "Zoho confirms data breach after hackers compromise employee accounts. Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attackers accessed and copied customer records that included names, job titles, email addresses, phone numbers, and company information.",
+     "source": 2,
+     "quote": "The potentially exposed information includes customer names, job titles, email addresses, phone numbers, and company name and address.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Zoho says customer login credentials, business data stored in applications, and payment card or bank account numbers were not compromised.",
+     "source": 3,
+     "quote": "No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications were exposed, the company said.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+     "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+     "published_iso": "2026-12-31T14:45:30+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+     "published": "Thu, 31 Dec 2026 10:11:07 +0000",
+     "published_iso": "2026-12-31T10:11:07+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "published": "Thu, 31 Dec 2026 06:48:44 +0530",
+     "published_iso": "2026-12-31T01:18:44+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3
+  },
+  {
+   "id": "2026-12-31-google-gemini-ai-code-breach-investigated-by-fbi-2f4e5",
+   "date": "2026-12-31",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Google Gemini AI code breach investigated by FBI",
+   "in_brief": "Hackers accessed a cloud testing environment on Dec. 24-25 and copied code from Gemini 4 Hydrogen and Carbon models. Google says no user data or model tampering was detected, and the FBI is probing the incident.",
+   "so_what": "Google disclosed the theft of code from its Gemini 4 Hydrogen and Carbon models to the SEC as a material cybersecurity incident. While the company reports that customer data and model operations were unaffected, the exact extent of the stolen material remains unconfirmed, prompting an ongoing FBI investigation.",
+   "what_to_do": "1. Monitor official updates from Google and law enforcement regarding the scope of the Gemini code breach. 2. Review cloud environment credential management and access controls as highlighted by recent industry security disclosures.",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "The FBI is investigating the cyberattack on Google’s Gemini models.",
+     "source": 1,
+     "quote": "Google’s Gemini AI code breach is being investigated by the FBI.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Google found no evidence of model tampering, insider involvement, or unauthorized access to customer or training data.",
+     "source": 1,
+     "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "decrypt.co",
+      "thehackernews.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Hackers copied code from Gemini 4 Hydrogen and Gemini 4 Carbon by exploiting a vulnerability involving a Google employee credential on Dec. 24‑25.",
+     "source": 1,
+     "quote": "The attack took place on December 24th and 25th... copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "published": "2026-12-30T09:28:47-05:00",
+     "published_iso": "2026-12-30T14:28:47+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+     "published": "Wed, 30 Dec 2026 18:24:15 GMT",
+     "published_iso": "2026-12-30T18:24:15+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+     "published_iso": "2026-12-31T08:51:31+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+     "published": "Tue, 29 Dec 2026 20:34:57 +0000",
+     "published_iso": "2026-12-29T20:34:57+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+    "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 56,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: Comcast, Vox Media, decrypt.co, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: so_what field contained speculative and hype language ('growing risk to advanced machine-learning assets', 'aid adversaries in reverse-engineering', 'national-security dimension', 'Future SEC filings or security-research reports may reveal') which violates rule 4.",
+     "editor: what_to_do field contained generic security advice rather than direct actions based on the news, and included potential investment/trading hints in source texts that must be avoided."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-30-google-reports-theft-of-gemini-4-ai-model-code-in-december-b-5686a",
+    "date": "2026-12-30",
+    "label": "Developing",
+    "score": 51
+   }
+  },
+  {
+   "id": "2026-12-31-coinbase-reports-87-5-million-loss-from-solana-deposit-bug-n-8fe89",
+   "date": "2026-12-31",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Coinbase reports $87.5 million loss from Solana deposit bug, no customer funds affected",
+   "in_brief": "Coinbase said attackers exploited a flaw in its Solana deposit processing on Christmas Day, stealing $87.5 million in corporate funds. The exchange halted the attack, blocked fake deposits and added safeguards, emphasizing that customer assets were untouched.",
+   "so_what": "The incident highlights a vulnerability in cryptocurrency exchange software where token ownership can change within a single on-chain transaction without the platform detecting it. The loss represents about 1% of Coinbase's $8.6 billion cash reserves as of September 30. Coinbase’s response included detecting the anomaly within eight minutes, stopping further deposits, deploying a patch, and working with law enforcement.",
+   "what_to_do": "1. Monitor official communications from Coinbase regarding any required actions. 2. Enable two-factor authentication and review security settings on your crypto accounts.",
+   "hype_flag": "low",
+   "hype_reason": "Fact‑based reporting without promotional language",
+   "claims": [
+    {
+     "claim": "Coinbase lost $87.5 million in corporate funds due to a Solana deposit bug.",
+     "source": 1,
+     "quote": "The loss is estimated at $87.5 million of Coinbase corporate funds.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "No customer funds or accounts were impacted by the attack.",
+     "source": 1,
+     "quote": "No customer funds were impacted; customer assets are held 1:1.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attacker attempted 298 fraudulent deposits across 54 accounts, with $16.2 million blocked and $11 million reversed.",
+     "source": 2,
+     "quote": "By Coinbase’s count, the attacker attempted 298 fraudulent deposits across 54 accounts. The exchange stopped 42 deposits worth $16.2 million from going through and reversed another $11 million in credits.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Coinbase added an automatic safeguard that pauses Solana processing when balance discrepancies are detected.",
+     "source": 1,
+     "quote": "After detecting the attack on Christmas Day, Coinbase deployed a patch, added an automatic safeguard to pause Solana processing if discrepancies occur.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Coinbase detected the fraudulent activity within eight minutes and halted the attack within 34 minutes.",
+     "source": 2,
+     "quote": "The company says its balance monitoring flagged the incident within 8 minutes, and engineers halted fraudulent credits within 34 minutes.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [2]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+     "published": "Wed, 30 Dec 2026 04:16:32 -0500",
+     "published_iso": "2026-12-30T09:16:32+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+     "published": "Wed, 30 Dec 2026 16:36:58 +0000",
+     "published_iso": "2026-12-30T16:36:58+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 43,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: bleepingcomputer.com, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      20,
+      25,
+      "4 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      6,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking",
+     "editor rewrote headline",
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: Draft includes speculation in so_what and generic advice in what_to_do not strictly supported by sources."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-31-president-trump-signs-death-bets-act-banning-war-and-death-p-c6eed",
+   "date": "2026-12-31",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "President Trump signs Death Bets Act banning war and death prediction market contracts",
+   "in_brief": "President Donald Trump signed the Death Bets Act, which bars federally regulated prediction markets from offering contracts tied to war, terrorism, assassinations or an individual's death. The law expands CFTC authority to block such wagers, citing public interest concerns.",
+   "so_what": "The legislation increases federal scrutiny on platforms like Kalshi and Polymarket by outlawing contracts designed to settle primarily around someone dying. By formalizing and expanding the Commodity Futures Trading Commission's authority, the measure seeks to curb gambling that could encourage violence or profit from confidential details. Lawmakers backed the bipartisan proposal due to national security worries. Additionally, the Senate sponsors have proposed a separate bill to target sports and casino-style contracts.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "President Donald Trump signed the Death Bets Act into law, banning prediction market wagers on wars, terrorism, assassinations and deaths of individuals",
+     "source": 2,
+     "quote": "President Donald Trump has signed the Death Bets Act into law. That means prediction markets are now not allowed to offer bets related to war and other military action, terrorism, assassination and the deaths of people.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The act prohibits contracts that are reasonably expected to resolve principally based on a death of an individual",
+     "source": 1,
+     "quote": "adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Senate sponsors Adam Schiff and John Curtis also introduced the Prediction Markets Are Gambling Act to further restrict gambling contracts",
+     "source": 1,
+     "quote": "The Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino‑style gambling contracts",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+     "published": "2026-12-30T13:25:25-05:00",
+     "published_iso": "2026-12-30T18:25:25+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+     "published": "Thu, 31 Dec 2026 05:06:20 +0000",
+     "published_iso": "2026-12-31T05:06:20+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+    "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.supremecourt.gov/DocketPDF/26/26-770/438874/20261229123334619_2026.12.29%20Final%20Kalshi%20CA9%20cert%20reply.pdf",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.supremecourt.gov/DocketPDF/26/26-770/438874/20261229123334619_2026.12.29%20Final%20Kalshi%20CA9%20cert%20reply.pdf"
+    }
+   ],
+   "truth": {
+    "total": 50,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor: Copied word-for-word run from source"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-31-snap-agrees-to-up-to-500-million-settlement-and-new-teen-saf-0faed",
+   "date": "2026-12-31",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Snap agrees to up to $500 million settlement and new teen safeguards",
+   "in_brief": "Snap Inc. has settled with a coalition of U.S. attorneys general, agreeing to pay up to $500 million and impose a 90‑minute daily limit for teen users. The deal also adds parental controls and a default seven‑day chat retention period.",
+   "so_what": "The settlement marks the latest high‑profile resolution of state lawsuits accusing social‑media platforms of designing addictive features for minors. By committing $350 million initially, with the potential to rise to $500 million, Snap joins Meta in a wave of multi‑billion‑dollar agreements aimed at curbing youth mental‑health harms. The imposed limits—90‑minute daily caps, nighttime restrictions, and longer chat retention—are intended to give parents more oversight and reduce exposure to harmful content. Implementation begins on 1 February 2027 and will roll out over eight years, subject to court approval. Observers will watch whether other platforms adopt comparable safeguards and how states allocate settlement funds toward digital‑wellness programs.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward settlement reporting",
+   "claims": [
+    {
+     "claim": "Snap Inc. agreed to pay up to $500 million, with an initial $350 million payment.",
+     "source": 1,
+     "quote": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m, external to settle allegations its platform was deliberately designed to be addictive to young users.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast",
+      "Vox Media",
+      "Yahoo"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Snapchat will add a 90‑minute daily time limit for teens as part of the settlement.",
+     "source": 2,
+     "quote": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement.",
+     "status": "verified",
+     "corroborated_by": [
+      "BBC"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Snap will implement a default seven‑day chat retention period for teen users.",
+     "source": 4,
+     "quote": "default seven-day chat retention period for teens.",
+     "status": "verified",
+     "corroborated_by": [
+      "Comcast"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "The settlement takes effect on 1 February 2027.",
+     "source": 3,
+     "quote": "the settlement ... takes effect Feb. 1.",
+     "status": "number_mismatch",
+     "corroborated_by": [],
+     "problems": [
+      "not in source [3]: 2027"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 18:02:06 GMT",
+     "published_iso": "2026-12-30T18:02:06+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+     "published": "2026-12-30T10:23:46-05:00",
+     "published_iso": "2026-12-30T15:23:46+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+     "published": "Wed, 30 Dec 2026 22:21:39 GMT",
+     "published_iso": "2026-12-30T22:21:39+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 4,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+     "published": "Wed, 30 Dec 2026 17:24:54 +0000",
+     "published_iso": "2026-12-30T17:24:54+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+    "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/"
+   ],
+   "primary": [
+    {
+     "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+    }
+   ],
+   "truth": {
+    "total": 72,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      30,
+      30,
+      "4 independent owners: BBC, Comcast, Vox Media, Yahoo"
+     ],
+     [
+      "Primary evidence",
+      12,
+      25,
+      "Related official record (on the same subject, not this specific event)"
+     ],
+     [
+      "Claims verified",
+      19,
+      25,
+      "3 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      8,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 4,
+   "previously": {
+    "id": "2026-12-30-snap-agrees-to-up-to-500-million-settlement-and-new-teen-saf-0faed",
+    "date": "2026-12-30",
+    "label": "Confirmed",
+    "score": 85
+   }
+  },
+  {
+   "id": "2026-12-31-spacex-shuts-down-internal-projects-using-anthropic-s-claude-57d39",
+   "date": "2026-12-31",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "SpaceX shuts down internal projects using Anthropic's Claude to train Grok chatbot",
+   "in_brief": "SpaceX halted internal efforts that used Anthropic’s Claude model to train its Grok AI after Anthropic complained, causing a dip in SpaceX’s share price. The move highlights ongoing tensions over AI model “distillation” between competing firms.",
+   "so_what": "The shutdown underscores the growing scrutiny of AI model distillation, where companies use outputs from one large language model to improve another. Anthropic’s terms forbid competitors from employing Claude’s responses for training rival systems, and the alleged breach prompted senior leadership complaints and a revocation of access for hundreds of SpaceX engineers. The incident led SpaceX’s stock to fall more than 3% on the day of the report, briefly trading below $150 before recovering. As SpaceX and Anthropic have recently entered a computing‑capacity deal worth billions, the dispute may affect future collaborations and could prompt tighter enforcement of model‑use policies across the industry. Observers will watch whether Anthropic seeks further audits of SpaceX’s AI practices and how the companies navigate their partnership amid competitive pressures.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "SpaceX used Anthropic’s Claude model for more than a year to train its Grok chatbot through a practice known as distillation.",
+     "source": 1,
+     "quote": "SpaceX spent more than a year using Anthropic's AI models to improve the performance of its own Grok chatbot, reports The New York Times. The practice, known as \"distillation,\" involves using the outputs of one large language model to train another.",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "SpaceX’s share price fell more than 3% after the news, dropping below $150 before partially recovering.",
+     "source": 2,
+     "quote": "Shares of Elon Musk’s SpaceX fell more than 3% Wednesday after the New York Times reported that the company shut down projects that used Anthropic’s Claude to train Grok... SpaceX ... fell as low as $148.91 before recovering slightly to $149.78, down 3.06% on the day.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [
+    {
+     "claim": "Anthropic prohibited the use of Claude to train competing systems and complained to SpaceX leadership, leading to a shutdown of projects and permanent loss of access for involved engineers.",
+     "source": 1,
+     "quote": "Anthropic and many other AI labs prohibit customers from using their models to train competing systems without permission. ... After Anthropic learned the extent of SpaceX's distillation efforts, The Times reports the company's senior leadership complained to their counterparts at SpaceX.",
+     "status": "quote_not_found",
+     "corroborated_by": [],
+     "problems": [
+      "quote not found in source [1]"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Engadget",
+     "owner": "Yahoo",
+     "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+     "published": "Wed, 30 Dec 2026 18:56:55 +0000",
+     "published_iso": "2026-12-30T18:56:55+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+     "published": "Wed, 30 Dec 2026 17:46:32 +0000",
+     "published_iso": "2026-12-30T17:46:32+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 36,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Yahoo, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      17,
+      25,
+      "2 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ],
+     [
+      "Writer errors caught",
+      -5,
+      0,
+      "1 draft claim(s) failed checking and were removed"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "removed 1 claim(s) that failed fact-checking"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-30-spacex-halted-use-of-anthropic-s-claude-to-train-its-grok-ch-4c1a9",
+    "date": "2026-12-30",
+    "label": "Well-sourced",
+    "score": 63
+   }
+  },
+  {
+   "id": "2026-12-31-california-storms-force-rose-parade-postponement-amid-record-a1e2a",
+   "date": "2026-12-31",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "California storms force Rose Parade postponement amid record El Niño",
+   "in_brief": "The annual Rose Parade in Pasadena was postponed because extreme rain and flood risks made the event unsafe. The storms are being driven by a record‑breaking El Niño and atmospheric river moisture, prompting widespread weather warnings.",
+   "so_what": "The decision to delay the Rose Parade highlights the immediate public safety concerns posed by an unusually powerful storm system affecting California. Meteorologists attribute the intensity to a record‑breaking El Niño that has warmed Pacific waters, enhancing atmospheric rivers that deliver heavy rain, strong winds, and mountain snow. The National Weather Service has warned of life‑threatening flash flooding, potential tornadoes, and extreme avalanche danger in the Sierra Nevada. These conditions underscore broader climate trends linking warmer oceans to more severe precipitation events, raising questions about future infrastructure resilience and emergency preparedness. Observers will monitor the storm’s progression, the effectiveness of evacuation orders, and any subsequent impacts on transportation, power grids, and coastal communities.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Rose Parade organizers postponed the event because it was not safe or viable to host it that day",
+     "source": 1,
+     "quote": "We have determined that hosting the parade that day is not a safe or viable option,",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The storm system has been supercharged by a record‑breaking El Niño event, which along with climate change has warmed coastal waters",
+     "source": 1,
+     "quote": "The storm system has been supercharged by a record-breaking El Niño event, which — along with climate change — has raised sea levels and warmed waters off the California coast.",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The National Weather Service warned of extreme rainfall that could cause life‑threatening flash flooding and even tornadoes",
+     "source": 1,
+     "quote": "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,",
+     "status": "verified",
+     "corroborated_by": [
+      "phys.org"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Atmospheric rivers are driving the storm systems, bringing intense rain and wind across the state",
+     "source": 2,
+     "quote": "The atmospheric river phenomenon—when narrow bands of moisture flow high in the sky—was driving the storm systems.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The NWS described the storms as \"unrelenting\" and urged residents to prepare for the worst impacts",
+     "source": 2,
+     "quote": "The National Weather Service called the potent storm systems \"unrelenting,\" saying that much of the state should prepare for the worst impacts",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+     "published": "2026-12-31T14:24:54-05:00",
+     "published_iso": "2026-12-31T19:24:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
+     "published": "Wed, 30 Dec 2026 08:00:06 EST",
+     "published_iso": "2026-12-30T13:00:06+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+    "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
+    },
+    {
+     "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+    }
+   ],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Vox Media, phys.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "5 of 5 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      4,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2026-12-31-nasa-to-conduct-artemis-iii-short-stack-tanking-test-startin-6f107",
+   "date": "2026-12-31",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA to conduct Artemis III short‑stack tanking test starting Jan. 6",
+   "in_brief": "NASA will perform a tanking test of the Space Launch System short‑stack configuration beginning no earlier than Jan. 6 to validate propellant loading procedures ahead of the Artemis III mission.",
+   "so_what": "The short‑stack tanking test checks the SLS rocket’s core stage and solid boosters without the Orion spacecraft, allowing engineers to verify new quick‑disconnect interfaces, propellant loading rates, and leak limits. Data gathered will inform procedures for future lunar missions.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "NASA will conduct a tanking test no earlier than Wednesday, Jan. 6, of the SLS rocket in its short stack configuration.",
+     "source": 1,
+     "quote": "the launch team ... will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The SLS short stack consists of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
+     "source": 1,
+     "quote": "The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "NASA rolled the SLS short stack on Dec. 28 from the Vehicle Assembly Building to Launch Pad 39B.",
+     "source": 1,
+     "quote": "NASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+     "published": "Wed, 30 Dec 2026 19:21:39 +0000",
+     "published_iso": "2026-12-30T19:21:39+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: in_brief mentions year 2027 which is not supported by sources",
+     "editor: so_what includes unverified details about the mission crew and flight profile not found in the source text"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-30-nasa-schedules-artemis-iii-short-stack-tanking-test-for-earl-db831",
+    "date": "2026-12-30",
+    "label": "Well-sourced",
+    "score": 59
+   }
+  },
+  {
+   "id": "2026-12-31-meta-ai-chief-apologises-after-leaked-remarks-on-humans-and-a2dd2",
+   "date": "2026-12-31",
+   "section": "money",
+   "verdict": "PUBLISH",
+   "headline": "Meta AI chief apologises after leaked remarks on humans and AI",
+   "in_brief": "Meta's chief AI officer Alexandr Wang apologized for using a slur and calling humans \"stupid\" in a privately recorded retreat. The comments, obtained by The New York Times, suggested AI could out‑perform humans in business and concentrate global wealth.",
+   "so_what": "Wang's remarks, made at a summer retreat for startup founders, have sparked debate over the ethical framing of AI development and its potential economic impact. By describing humans as \"stupid\" and predicting that AI will be \"better at making money than us,\" he highlighted concerns that a small group of AI firms could dominate the global economy, a scenario he likened to a \"siphon\" draining wealth from society. Meta has emphasized that the discussion was a hypothetical exercise and that its labs are working to mitigate such risks. Observers will watch how Meta and other tech leaders address governance, public perception, and regulatory scrutiny of AI's role in reshaping markets and employment.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Wang apologized for his language, calling it \"totally dumb\" and \"wrong\" on X",
+     "source": 1,
+     "quote": "The AI boss apologised for his language, calling it \"totally dumb\" and \"wrong\" on X",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "In the recording Wang said \"Humans are so stupid. AI is definitely going to be better at building businesses than humans\"",
+     "source": 1,
+     "quote": "\"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\"",
+     "status": "verified",
+     "corroborated_by": [
+      "decrypt.co"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Wang warned that a small number of AI companies could become a \"siphon\" that would \"slowly hollow out the entirety of human society and economy\"",
+     "source": 1,
+     "quote": "He went on to suggest that a small number of AI companies could end up controlling the global economy, describing them as a \"siphon\" that would \"slowly hollow out the entirety of human society and economy\".",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BBC Technology",
+     "owner": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "published": "Wed, 30 Dec 2026 15:32:19 GMT",
+     "published_iso": "2026-12-30T15:32:19+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "Decrypt",
+     "owner": "decrypt.co",
+     "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+     "published": "Wed, 30 Dec 2026 20:56:52 +0000",
+     "published_iso": "2026-12-30T20:56:52+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 54,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: BBC, decrypt.co"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      7,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-30-meta-ai-chief-apologises-after-calling-humans-stupid-in-leak-458d1",
+    "date": "2026-12-30",
+    "label": "Well-sourced",
+    "score": 68
+   }
+  },
+  {
+   "id": "2026-12-31-physical-access-risks-to-embedded-devices-highlighted-by-kas-0ce8e",
+   "date": "2026-12-31",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Physical access risks to embedded devices highlighted by Kaspersky",
+   "in_brief": "Kaspersky warns that embedded systems such as EV chargers, ATMs and kiosks are often located in poorly controlled areas, allowing strangers to tamper with them. The firm recommends protective measures, including device‑control software, to mitigate these threats.",
+   "so_what": "Embedded devices are increasingly deployed in public spaces where they can be accessed by anyone, creating opportunities for attackers to attach rogue hardware and compromise the system. Such physical tampering can lead to malware infection, data theft, and lateral movement into corporate networks. Kaspersky’s analysis underscores the need for organizations to treat physical security as a core component of cybersecurity, especially for devices with limited resources and outdated software. Stakeholders should evaluate the placement of critical equipment, enforce strict access controls, and consider specialized security solutions that monitor integrity and block unauthorized peripherals. Future monitoring will focus on the adoption of these controls and any reported incidents of hardware‑based attacks on embedded systems.",
+   "what_to_do": "1. Visually inspect any public‑facing device for signs of tampering before use. 2. Report suspicious modifications or unknown attachments to the operator or security team immediately. 3. Use security software that includes device‑control features to block unrecognized hardware.",
+   "hype_flag": "low",
+   "hype_reason": "neutral reporting",
+   "claims": [
+    {
+     "claim": "Many embedded devices are installed in locations that lack proper physical control, exposing them to strangers.",
+     "source": 1,
+     "quote": "many of these devices sit in places that are poorly controlled or uncontrolled at all.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Attackers often use HID emulators and similar gadgets to compromise embedded systems via plugged‑in peripherals.",
+     "source": 1,
+     "quote": "most often, these are various kinds of human interface device (HID) emulators, remote access tools, and penetration testing gadgets like Bash Bunny.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Kaspersky Embedded Systems Security includes Device Control to stop unrecognized hardware from connecting.",
+     "source": 1,
+     "quote": "All versions also include Device Control, which stops unrecognized hardware from connecting.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Kaspersky Daily",
+     "owner": "kaspersky.com",
+     "url": "https://www.kaspersky.com/blog/embedded-systems-in-open-access-environment/58986/",
+     "published": "Thu, 31 Dec 2026 11:06:20 +0000",
+     "published_iso": "2026-12-31T11:06:20+00:00",
+     "kind": "vendor",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.kaspersky.com/blog/embedded-systems-in-open-access-environment/58986/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.kaspersky.com/blog/embedded-systems-in-open-access-environment/58986/",
+     "type": "subject's own statement",
+     "verified": true,
+     "label": "Kaspersky Daily"
+    }
+   ],
+   "truth": {
+    "total": 46,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: kaspersky.com"
+     ],
+     [
+      "Primary evidence",
+      15,
+      25,
+      "Statement from the organization involved (not independent)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      6,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "money",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 343,
+  "stories_considered": 14,
+  "published": 10,
+  "outlets": 32
+ }
+}
