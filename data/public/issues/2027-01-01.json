@@ -1,0 +1,908 @@
+{
+ "date": "2027-01-01",
+ "built_at": "2027-01-01T20:55:03.928119+00:00",
+ "stories": [
+  {
+   "id": "2027-01-01-zoho-confirms-data-breach-after-social-engineering-compromis-ad1c4",
+   "date": "2027-01-01",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "Zoho confirms data breach after social‑engineering compromise of two employee accounts",
+   "in_brief": "Zoho disclosed that attackers accessed two employee work accounts via social engineering and copied customer records, including contact and billing details. The company says no passwords, payment card numbers or other business data stored in its applications were compromised.",
+   "so_what": "The breach highlights the risk of social‑engineering attacks that target employee credentials to reach internal systems containing sensitive customer information. While Zoho assures that login credentials, password hashes, authentication tokens, and payment data were not exposed, the stolen contact and invoicing details could be used for targeted phishing or payment fraud, as attackers can craft convincing messages that reference real invoices or renewal dates. Organizations using Zoho’s suite should be vigilant for impersonation attempts and verify any payment requests through independent channels. The incident also underscores the importance of robust employee training, multi‑factor authentication, and monitoring for unusual account activity to detect and contain such compromises early. Zoho is notifying affected customers and authorities while investigating for additional suspicious activity.",
+   "what_to_do": "1. Verify any payment or account change requests using known contact information before acting. 2. Enable multi‑factor authentication on all Zoho accounts and enforce strong password policies. 3. Conduct phishing awareness training for employees and review access logs for unusual activity.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Zoho disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+     "source": 1,
+     "quote": "Zoho confirms data breach after hackers compromise employee accounts. Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+     "status": "verified",
+     "corroborated_by": [
+      "securityweek.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The attackers copied customer records that may include names, job titles, email addresses, phone numbers, company names and addresses, and subscription and billing details.",
+     "source": 2,
+     "quote": "The potentially exposed information includes customer names, job titles, email addresses, phone numbers, and company name and address... details related to customers’ Zoho subscriptions, contracts, invoices, payments, and renewals.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Zoho says no customer login credentials, password hashes, authentication tokens, payment card numbers, or bank account numbers were compromised.",
+     "source": 3,
+     "quote": "No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications were exposed, the company said.",
+     "status": "verified",
+     "corroborated_by": [
+      "bleepingcomputer.com",
+      "securityweek.com"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "BleepingComputer",
+     "owner": "bleepingcomputer.com",
+     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+     "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+     "published_iso": "2026-12-31T14:45:30+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+     "published": "Thu, 31 Dec 2026 10:11:07 +0000",
+     "published_iso": "2026-12-31T10:11:07+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 3,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "published": "Thu, 31 Dec 2026 06:48:44 +0530",
+     "published_iso": "2026-12-31T01:18:44+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 68,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      25,
+      30,
+      "3 independent owners: bleepingcomputer.com, securityweek.com, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 3,
+   "previously": {
+    "id": "2026-12-31-zoho-reports-data-breach-after-social-engineering-attack-on-1d2f4",
+    "date": "2026-12-31",
+    "label": "Well-sourced",
+    "score": 68
+   }
+  },
+  {
+   "id": "2027-01-01-us-agencies-urge-upgrade-of-legacy-cryptographic-algorithms-eb829",
+   "date": "2027-01-01",
+   "section": "threat",
+   "verdict": "PUBLISH",
+   "headline": "US agencies urge upgrade of legacy cryptographic algorithms amid AI‑driven risk",
+   "in_brief": "U.S. cybersecurity and intelligence agencies announced that several public‑key algorithms, including DSA and certain Diffie‑Hellman groups, are vulnerable to attacks enabled by recent AI research. They recommend organizations migrate to post‑quantum or approved classical alternatives promptly.",
+   "so_what": "The warning follows disclosures by AI firms that their models have identified mathematical weaknesses in legacy cryptography, prompting a coordinated federal response. While the algorithms cited are not universally deployed, they remain in use in critical infrastructure such as VPNs, TLS, and some cryptocurrency platforms. Agencies stress that attacks could be launched with relatively low resources, making rapid mitigation essential. NIST has already begun deprecating smaller elliptic‑curve standards and plans broader phase‑outs through 2032, signaling a multi‑year transition toward quantum‑resistant security. Organizations should prioritize inventorying affected systems, applying interim approved algorithms, and planning for full post‑quantum migration to safeguard long‑term data confidentiality.",
+   "what_to_do": "1. Inventory all systems that use DSA, deprecated Diffie‑Hellman groups, or elliptic curves smaller than P‑384. 2. Replace vulnerable algorithms with NIST‑approved post‑quantum or interim classical alternatives. 3. Where immediate migration is not possible, isolate affected systems from internet access or apply compensating controls.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "U.S. cybersecurity and intelligence agencies named four cryptographic algorithms that organizations should upgrade from to protect their networks from AI‑driven threats.",
+     "source": 1,
+     "quote": "U.S. cybersecurity and intelligence agencies on Wednesday named four cryptographic algorithms that organizations should upgrade from to protect their networks from threats driven by artificial intelligence.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "OpenAI and Anthropic disclosed that AI models had independently discovered weaknesses in the mathematics underpinning some cryptographic systems.",
+     "source": 2,
+     "quote": "The companies confirmed on December 5 that researchers working with unreleased AI models had independently discovered weaknesses in the mathematics underpinning some cryptographic systems.",
+     "status": "verified",
+     "corroborated_by": [
+      "Recorded Future"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "NIST immediately deprecated elliptic‑curve cryptography based on curves smaller than 384 bits and plans further deprecations through 2032.",
+     "source": 2,
+     "quote": "NIST has revised its cryptographic transition schedule, immediately deprecating elliptic curve cryptography based on curves smaller than 384 bits. Starting in 2028, its use will be prohibited under NIST’s guidelines except for certain legacy operations.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Record",
+     "owner": "Recorded Future",
+     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+     "published": "Wed, 30 Dec 2026 22:00:00 GMT",
+     "published_iso": "2026-12-30T22:00:00+00:00",
+     "kind": "news",
+     "first": true
+    },
+    {
+     "n": 2,
+     "outlet": "SecurityWeek",
+     "owner": "securityweek.com",
+     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+     "published": "Thu, 31 Dec 2026 08:33:19 +0000",
+     "published_iso": "2026-12-31T08:33:19+00:00",
+     "kind": "news",
+     "first": false
+    }
+   ],
+   "also_covered_urls": [
+    "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+   ],
+   "primary": [
+    {
+     "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://csrc.nist.gov/pubs/ir/8547/final"
+    }
+   ],
+   "truth": {
+    "total": 51,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Recorded Future, securityweek.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      3,
+      10,
+      "1 claim also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      8,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2027-01-01-rose-parade-postponed-as-california-storms-intensify-91ffd",
+   "date": "2027-01-01",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "Rose Parade postponed as California storms intensify",
+   "in_brief": "Organizers delayed the annual Rose Parade because severe storms threatened flash flooding and landslides. The decision marks the first postponement in the event’s history and highlights the impact of a record‑breaking El Niño on California’s weather.",
+   "so_what": "The postponement of the Rose Parade, a tradition dating back to 1890, underscores how extreme weather—amplified by a strong El Niño and rising ocean temperatures—can disrupt major public events. Officials warned of life‑threatening flash floods, especially in areas scarred by recent wildfires, and the National Weather Service projected continued severe conditions through at least Friday. The storms also affected transportation, grounding flights at San Francisco International Airport and prompting Waymo to suspend its driverless ride‑hailing service in both the Bay Area and Los Angeles. As California confronts increasingly volatile winter storms, authorities and residents will need to monitor forecasts, prepare for possible debris flows, and adjust travel plans accordingly.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "The Rose Parade was postponed, marking the first delay in its history.",
+     "source": 2,
+     "quote": "The Rose Parade, held every New Year's Day near Los Angeles, would be postponed by at least a day over the powerful storm, the first delay in its history.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The storm system was intensified by a record‑breaking El Niño and warmer ocean temperatures.",
+     "source": 1,
+     "quote": "The storm system has been supercharged by a record-breaking El Niño event, which — along with climate change — has raised sea levels and warmed waters off the California coast.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "Waymo suspended its driverless ride‑hailing service in the Bay Area and Los Angeles because of the storms.",
+     "source": 2,
+     "quote": "The driverless ride-hailing company Waymo, meanwhile, suspended service both in the Bay Area and in Los Angeles over the weather threats",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+     "published": "2026-12-31T14:24:54-05:00",
+     "published_iso": "2026-12-31T19:24:54+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "Phys.org",
+     "owner": "phys.org",
+     "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+     "published": "Thu, 31 Dec 2026 12:40:01 EST",
+     "published_iso": "2026-12-31T17:40:01+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
+   ],
+   "primary": [
+    {
+     "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd"
+    },
+    {
+     "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+    }
+   ],
+   "truth": {
+    "total": 47,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Vox Media, phys.org"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2,
+   "previously": {
+    "id": "2026-12-31-california-storms-force-rose-parade-postponement-amid-record-a1e2a",
+    "date": "2026-12-31",
+    "label": "Developing",
+    "score": 51
+   }
+  },
+  {
+   "id": "2027-01-01-new-york-s-ai-safety-law-takes-effect-jan-1-2027-8abe2",
+   "date": "2027-01-01",
+   "section": "ai",
+   "verdict": "PUBLISH",
+   "headline": "New York's AI Safety Law Takes Effect Jan. 1, 2027",
+   "in_brief": "New York’s Responsible AI Safety and Education (RAISE) Act became law on Jan. 1, 2027, imposing 72‑hour safety‑incident reporting and fines up to $3 million for violations. The rule now applies to major AI developers such as OpenAI, Anthropic, Google, Meta, Microsoft and SpaceX Super Intelligence.",
+   "so_what": "The RAISE Act is one of the nation’s strictest AI‑safety regimes, tightening timelines for reporting critical incidents from California’s 15‑day window to 72 hours and raising the maximum fine to $3 million for repeat offenders. By requiring large frontier developers to register with New York’s Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT), the state aims to improve transparency and rapid response to risks that could cause mass harm or billion‑dollar damages. The law aligns with similar measures in Illinois and builds on California’s SB 53, creating a regional patchwork of state‑level standards while federal regulation remains pending. Watch for how companies adapt their internal safety processes, whether the tighter deadline changes incident monitoring, and if other states adopt comparable frameworks.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "purely factual reporting",
+   "claims": [
+    {
+     "claim": "The RAISE Act went into effect on Jan. 1, 2027",
+     "source": 1,
+     "quote": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "The law requires AI companies to report critical safety incidents within 72 hours",
+     "source": 1,
+     "quote": "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports.",
+     "status": "verified",
+     "corroborated_by": [
+      "Ziff Davis"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Fines for repeat violations can reach $3 million",
+     "source": 2,
+     "quote": "The RAISE Act lifts that ceiling to $3 million after a company’s first violation.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "OpenAI, Anthropic, Google, Meta, Microsoft and SpaceX Super Intelligence have registered as large frontier developers",
+     "source": 1,
+     "quote": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "CNBC Tech",
+     "owner": "Comcast",
+     "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+     "published": "Fri, 01 Jan 2027 17:22:10 GMT",
+     "published_iso": "2027-01-01T17:22:10+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "ZDNET",
+     "owner": "Ziff Davis",
+     "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+     "published": "2026-12-31T18:05:08Z",
+     "published_iso": "2026-12-31T18:05:08+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.binghamton.edu/news/story/6019/binghamton-receives-largest-academic-gift-in-university-history-to-establish-ai-center",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.binghamton.edu/news/story/6019/binghamton-receives-largest-academic-gift-in-university-history-to-establish-ai-center"
+    }
+   ],
+   "truth": {
+    "total": 52,
+    "label": "Developing",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Comcast, Ziff Davis"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "4 of 4 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      5,
+      10,
+      "2 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  },
+  {
+   "id": "2027-01-01-nasa-marks-several-2027-milestones-for-earth-observing-missi-771a2",
+   "date": "2027-01-01",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "NASA marks several 2027 milestones for Earth‑observing missions and environmental treaties",
+   "in_brief": "NASA’s 2027 countdown series ends, highlighting satellite anniversaries and the 40th anniversary of the Montreal Protocol. The story notes Aqua’s 25‑year mark, Landsat 1’s 55‑year anniversary, and the protocol’s milestone.",
+   "so_what": "The highlighted anniversaries underscore the longevity and continued relevance of NASA’s Earth‑observing fleet, which provides critical data for climate and environmental monitoring. Aqua’s quarter‑century in orbit, despite a drift that shifts its overpass time, still supplies valuable observations of the planet’s water cycle. Landsat 1’s 55‑year legacy laid the foundation for a continuous record of land surface changes that informs agriculture, urban planning, and disaster response. The Montreal Protocol’s 40th anniversary reminds policymakers of the treaty’s success in curbing ozone‑depleting substances, a benchmark for future international environmental agreements. Watching how these missions adapt and how the protocol’s goals progress will be key to tracking Earth’s health in the coming decade.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "pure factual reporting",
+   "claims": [
+    {
+     "claim": "May 4 will mark 25 years since the launch of Aqua, the second flagship of NASA’s Earth Observing System.",
+     "source": 1,
+     "quote": "May 4 will mark 25 years since the launch of Aqua, the second flagship of NASA’s Earth Observing System, designed to observe the planet as an interconnected whole.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "On July 23, it will be 55 years since the Landsat 1 satellite lifted off.",
+     "source": 1,
+     "quote": "On July 23, it will be 55 years since the Landsat 1 satellite lifted off.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The Montreal Protocol, a treaty phasing out ozone‑depleting chemicals, turns 40 in September.",
+     "source": 1,
+     "quote": "the Montreal Protocol, a treaty phasing out the consumption and production of ozone-depleting chemicals, turns 40 in September.",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+     "published": "Fri, 01 Jan 2027 05:00:00 +0000",
+     "published_iso": "2027-01-01T05:00:00+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+   ],
+   "primary": [
+    {
+     "url": "https://doi.org/10.1038/315207a0",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://doi.org/10.1038/315207a0"
+    },
+    {
+     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+     "type": "linked official page",
+     "verified": false,
+     "label": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    },
+    {
+     "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1
+  },
+  {
+   "id": "2027-01-01-president-trump-signs-nasa-authorization-act-of-2026-1ef51",
+   "date": "2027-01-01",
+   "section": "science",
+   "verdict": "PUBLISH",
+   "headline": "President Trump Signs NASA Authorization Act of 2026",
+   "in_brief": "On Dec. 30, President Donald J. Trump enacted the bipartisan NASA Authorization Act of 2026, which sets funding levels for fiscal year 2027 and establishes guidelines for lunar and Martian exploration. Additionally, the legislation instructs the agency to launch the inaugural Moon Base-1 mission early next year.",
+   "so_what": "The legislation establishes a legislative and financial framework for NASA's upcoming human spaceflight initiatives. By supporting a permanent lunar base, commercial payload services, and the extension of the International Space Station through 2032, the act aims to foster sustainable space exploration and industry partnerships. Observers will monitor how the agency manages funding allocations and executes the upcoming lunar mission timeline.",
+   "what_to_do": "",
+   "hype_flag": "low",
+   "hype_reason": "straightforward factual reporting",
+   "claims": [
+    {
+     "claim": "President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 on Dec. 30.",
+     "source": 1,
+     "quote": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "The act authorizes funding for NASA for fiscal year 2027 and supports goals for human exploration of the Moon and Mars.",
+     "source": 1,
+     "quote": "providing legislative direction and authorizing funding levels for the agency for fiscal year 2027... advances American leadership in space exploration, science, aeronautics, and space technology... including returning American astronauts to the surface of the Moon and establishing a Moon Base",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    },
+    {
+     "claim": "NASA plans to launch its first Moon Base mission, Moon Base‑1, early next year.",
+     "source": 1,
+     "quote": "Early next year, NASA plans to launch its first Moon Base mission (Moon Base-1) to begin to build America’s enduring presence there",
+     "status": "verified",
+     "corroborated_by": [],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NASA",
+     "owner": "nasa.gov",
+     "url": "https://www.nasa.gov/news-release/nasa/",
+     "published": "Fri, 01 Jan 2027 03:02:03 +0000",
+     "published_iso": "2027-01-01T03:02:03+00:00",
+     "kind": "primary",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.nasa.gov/news-release/nasa/"
+   ],
+   "primary": [
+    {
+     "url": "https://www.whitehouse.gov/presidential-actions/2025/12/ensuring-american-space-superiority/",
+     "type": "related official record",
+     "verified": true,
+     "label": "https://www.whitehouse.gov/presidential-actions/2025/12/ensuring-american-space-superiority/"
+    },
+    {
+     "url": "https://www.nasa.gov/news-release/nasa/",
+     "type": "official record",
+     "verified": true,
+     "label": "NASA"
+    }
+   ],
+   "truth": {
+    "total": 59,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      0,
+      30,
+      "1 independent owner: nasa.gov"
+     ],
+     [
+      "Primary evidence",
+      25,
+      25,
+      "Official record matching this story (official record)"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      0,
+      10,
+      "0 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      9,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote in_brief",
+     "editor rewrote so_what",
+     "editor: Copied word-for-word run from source in in_brief",
+     "editor: so_what mentions specific details like lunar surface reactor and experimental aircraft programs not found in the source text provided"
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 1,
+   "previously": {
+    "id": "2026-12-31-president-trump-signs-death-bets-act-banning-war-and-death-p-c6eed",
+    "date": "2026-12-31",
+    "label": "Developing",
+    "score": 50
+   }
+  },
+  {
+   "id": "2027-01-01-anthropic-acknowledges-unintended-data-sharing-with-fraud-pr-d8e63",
+   "date": "2027-01-01",
+   "section": "scam",
+   "verdict": "PUBLISH",
+   "headline": "Anthropic acknowledges unintended data sharing with fraud‑prevention firm Sift",
+   "in_brief": "Anthropic said it unintentionally sent Claude chat titles and limited location data to Sift for over two years. The company is working to delete the data and has advised users to update their apps.",
+   "so_what": "The disclosure reveals that Anthropic shared user-generated chat titles, project and artifact titles, and occasional location information with a third-party fraud detection service, Sift. While the data consisted mainly of automatically generated chat titles, it could occasionally quote prompts word-for-word. Anthropic has pledged to remove the data, audit its vendor relationships, and publish new privacy principles.",
+   "what_to_do": "1. Update your Claude mobile app to version 1.260709 or later. 2. Refresh any open Claude web tabs and restart the desktop app.",
+   "hype_flag": "low",
+   "hype_reason": "neutral factual reporting",
+   "claims": [
+    {
+     "claim": "Anthropic unintentionally sent chat, project, and artifact titles to Sift for over two years",
+     "source": 1,
+     "quote": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+     "status": "verified",
+     "corroborated_by": [
+      "thehackernews.com"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Limited mobile location data was also shared with Sift",
+     "source": 2,
+     "quote": "In some limited cases, we also shared mobile location data.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    },
+    {
+     "claim": "Anthropic is working with Sift to delete the shared data and has advised users to update their apps",
+     "source": 2,
+     "quote": "the company said it's fixing the issue for all users, and is working with Sift to promptly delete the relevant data from their systems.",
+     "status": "verified",
+     "corroborated_by": [
+      "Vox Media"
+     ],
+     "problems": []
+    }
+   ],
+   "rejected_claims": [],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "The Verge",
+     "owner": "Vox Media",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "published": "2027-01-01T11:56:47-05:00",
+     "published_iso": "2027-01-01T16:56:47+00:00",
+     "kind": "news",
+     "first": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Hacker News",
+     "owner": "thehackernews.com",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "published": "Fri, 01 Jan 2027 16:02:44 +0530",
+     "published_iso": "2027-01-01T10:32:44+00:00",
+     "kind": "news",
+     "first": true
+    }
+   ],
+   "also_covered_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+   ],
+   "primary": [],
+   "truth": {
+    "total": 57,
+    "label": "Well-sourced",
+    "parts": [
+     [
+      "Independent outlets",
+      15,
+      30,
+      "2 independent owners: Vox Media, thehackernews.com"
+     ],
+     [
+      "Primary evidence",
+      0,
+      25,
+      "No primary or official source found for this specific story yet"
+     ],
+     [
+      "Claims verified",
+      25,
+      25,
+      "3 of 3 claims matched their cited source"
+     ],
+     [
+      "Claims confirmed elsewhere",
+      10,
+      10,
+      "3 claims also supported by another independent outlet"
+     ],
+     [
+      "Outlet track record",
+      7,
+      10,
+      "Average reliability rating of the outlets"
+     ]
+    ]
+   },
+   "editor": {
+    "reasons": [],
+    "edits": [
+     "editor rewrote so_what",
+     "editor rewrote what_to_do",
+     "editor: So_what section includes a date range (June 2024 through December 2026) which is in the future and likely a typo or unsupported future projection in the context of real-world current dates, but more importantly, the what_to_do section includes specific app version numbers and advice not fully detailed in the exact source snippet for general action beyond what was provided, though version 1.260709 is in source 2. Wait, source 2 says 'Users of Claude's mobile apps are advised to update to version 1.260709 or later.' Let's check the date: source 1 and 2 say June 2024 to December 2026. However, the so_what contains speculative/hype-adjacent language ('raising privacy concerns'). Let's clean up the so_what and what_to_do to strictly adhere to facts without editorializing."
+    ],
+    "disputed": false,
+    "dispute_note": "",
+    "model": "gemini/gemini-flash-lite-latest"
+   },
+   "writer_model": "groq/openai/gpt-oss-120b",
+   "owners_count": 2
+  }
+ ],
+ "sections": [
+  "threat",
+  "ai",
+  "science",
+  "scam"
+ ],
+ "section_names": {
+  "threat": "Threat Watch",
+  "ai": "AI & Tech",
+  "science": "Science & Space",
+  "money": "Money & Markets",
+  "scam": "Scam Alert",
+  "myth": "Myth Busted"
+ },
+ "editor_note": "",
+ "stats": {
+  "items_scanned": 276,
+  "stories_considered": 9,
+  "published": 7,
+  "outlets": 31
+ }
+}

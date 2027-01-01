@@ -1,0 +1,96 @@
+[
+ {
+  "section": "threat",
+  "title": "Zoho confirms data breach after social‑engineering compromise of two employee accounts",
+  "verdict": "PUBLISH",
+  "truth": 68,
+  "reasons": [],
+  "edits": [],
+  "owners": 3
+ },
+ {
+  "section": "threat",
+  "title": "US agencies urge upgrade of legacy cryptographic algorithms amid AI‑driven risk",
+  "verdict": "PUBLISH",
+  "truth": 51,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "Rose Parade postponed as California storms intensify",
+  "verdict": "PUBLISH",
+  "truth": 47,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "ai",
+  "title": "New York's AI Safety Law Takes Effect Jan. 1, 2027",
+  "verdict": "PUBLISH",
+  "truth": 52,
+  "reasons": [],
+  "edits": [],
+  "owners": 2
+ },
+ {
+  "section": "science",
+  "title": "NASA marks several 2027 milestones for Earth‑observing missions and environmental treaties",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "science",
+  "title": "President Trump Signs NASA Authorization Act of 2026",
+  "verdict": "PUBLISH",
+  "truth": 59,
+  "reasons": [],
+  "edits": [
+   "editor rewrote in_brief",
+   "editor rewrote so_what",
+   "editor: Copied word-for-word run from source in in_brief",
+   "editor: so_what mentions specific details like lunar surface reactor and experimental aircraft programs not found in the source text provided"
+  ],
+  "owners": 1
+ },
+ {
+  "section": "scam",
+  "title": "Anthropic acknowledges unintended data sharing with fraud‑prevention firm Sift",
+  "verdict": "PUBLISH",
+  "truth": 57,
+  "reasons": [],
+  "edits": [
+   "editor rewrote so_what",
+   "editor rewrote what_to_do",
+   "editor: So_what section includes a date range (June 2024 through December 2026) which is in the future and likely a typo or unsupported future projection in the context of real-world current dates, but more importantly, the what_to_do section includes specific app version numbers and advice not fully detailed in the exact source snippet for general action beyond what was provided, though version 1.260709 is in source 2. Wait, source 2 says 'Users of Claude's mobile apps are advised to update to version 1.260709 or later.' Let's check the date: source 1 and 2 say June 2024 to December 2026. However, the so_what contains speculative/hype-adjacent language ('raising privacy concerns'). Let's clean up the so_what and what_to_do to strictly adhere to facts without editorializing."
+  ],
+  "owners": 2
+ },
+ {
+  "section": "myth",
+  "title": "Pangram AI‑Detection Platform Does Not Use User Submissions for Model Training",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ },
+ {
+  "section": "myth",
+  "title": "Fact Check: Video of Mother Rescuing Daughter from Suitcase Is Staged Skit",
+  "verdict": "HOLD",
+  "truth": 33,
+  "reasons": [
+   "truth score 33 below publish bar 35"
+  ],
+  "edits": [],
+  "owners": 1
+ }
+]
